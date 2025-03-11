@@ -1,3 +1,3 @@
-Welcome to the UNetyEmu wiki!
+# UNetyEmu: Unity-based simulator for aerial and non-aerial vehicles with network emulator integration
 
-UNetyEmu is a Unity and Mininet-WiFi-based framework for simulating multiple vehicles while emulating real-time networks. By combining Unity’s high-fidelity mobility simulation with Mininet-WiFi’s network emulation, UNetyEmu enables comprehensive analysis of future smart city applications, including 5G-enabled vehicular communication and edge computing.
+**UNetyEmu** is a novel simulation framework combining Unity and Mininet-WiFi, enabling realistic multi-vehicle experiments with both aerial and ground mobility alongside network emulation. Researchers can study smart city applications like 5G vehicular communication, edge computing, and UAV coordination. By integrating Unity’s 3D simulation and Mininet-WiFi’s real-time network emulation, UNetyEmu provides an environment for evaluating UAV navigation, network performance, and collaborative autonomy in urban settings.
