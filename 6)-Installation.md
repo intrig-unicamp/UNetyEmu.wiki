@@ -40,8 +40,6 @@ To run the third scenario, follow, in addition to the subsections mentioned abov
 
 ![ContinueInstallation](https://github.com/intrig-unicamp/UNetyEmu/blob/main/ImagesDoc/ContinueInstallation.jpeg)
 
-![WaitInstallation](https://github.com/intrig-unicamp/UNetyEmu/blob/main/ImagesDoc/WaitInstallation.jpeg)
-
 
 
 ## UNetyEmu Basic Setup using Unity
