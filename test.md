@@ -1,5 +1,6 @@
+```
 .
-├── Assets/  
+├── Assets/.   
 │   ├── DepthCameraImages  
 │   ├── MissionsLogs  
 │   ├── Models  
@@ -25,3 +26,4 @@
 ├── Assembly-CSharp.csproj  
 ├── LICENSE  
 └── README  
+```
