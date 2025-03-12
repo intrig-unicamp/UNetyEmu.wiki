@@ -7,7 +7,7 @@ While the simulation continues to `run`, we will hide some `Gizmos` from the `Ga
 
 > If you don't see the `Gizmos` button in the `Game` window, simply try adjusting the width of the `Game` window by increasing its size.
 
-![Gizmos1](https://hackmd.io/_uploads/SJ2qspHs1e.png)
+![Gizmos1](https://github.com/intrig-unicamp/UNetyEmu/blob/main/ImagesDoc/Gizmos1.png)
 
 
 
@@ -32,7 +32,7 @@ The goal of this Demo is to understand sensor functionality, PID control, and dr
 
 Once you have opened **UNetyEmu** in the `Unity Editor`, go to `Projects` window, find the `Assets / Scenes` and open the `Second Scenario` scene by double clicking.
 
-![Scenario2](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/main/ImagesDoc/Scenario2.png)
+![Scenario2](https://github.com/intrig-unicamp/UNetyEmu/blob/main/ImagesDoc/Scenario2.png)
 
 The second scenario features four blue DronePads, each hosting a drone equipped with unique sensors, algorithms, and route planning strategies. This scenario showcases UNetyEmu’s capability to simulate multiple drones with distinct behaviors simultaneously.
 
@@ -48,7 +48,7 @@ The third drone, equipped with a depth camera, follows a predefined path while c
 
 Once you have opened **UNetyEmu** in the `Unity Editor`, go to `Projects` window, find the `Assets / Scenes` and open the `Third Scenario` scene by double clicking.
 
-![Scenario3](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/main/ImagesDoc/Scenario3.png)
+![Scenario3](https://github.com/intrig-unicamp/UNetyEmu/blob/main/ImagesDoc/Scenario3.png)
 
 
 
@@ -65,7 +65,7 @@ sudo python mininet_topo.py
 
 2. The script will create the topology and wait for Unity messages;
 
-![listen](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/main/ImagesDoc/listen.png)
+![listen](https://github.com/intrig-unicamp/UNetyEmu/blob/main/ImagesDoc/listen.png)
 
 > NOTE: After executing the following step on the first execution attempt, an error may occur because the image `ramonfontes/socket_position:python35` is not found and, consequently, downloaded automatically. If you want to avoid this, please download the docker images manually from DockerHub with `docker pull ramonfontes/socket_position:python35`. Otherwise, simply re-run  the above command after the automatic download procedure.
 
@@ -74,11 +74,9 @@ sudo python mininet_topo.py
 
 3. Press **Start** in Unity:
 
-![Start3](https://hackmd.io/_uploads/rJjbahSo1e.png)
+![Start3](https://github.com/intrig-unicamp/UNetyEmu/blob/main/ImagesDoc/Start3.png)
 
 
 ### In Mininet-WiFi VM:
 
 4. Observe virtual drones appearing in the VM, with its positioning being dinamically modified as they move at Unity-side
-
-![unetyemu3](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/main/ImagesDoc/unetyemu3.png)
