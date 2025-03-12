@@ -74,7 +74,7 @@ sudo python mininet_topo.py
 
 3. Press **Start** in Unity:
 
-![Start3](https://github.com/intrig-unicamp/UNetyEmu/blob/main/ImagesDoc/Start3.png)
+![Start3](https://github.com/intrig-unicamp/UNetyEmu/blob/main/ImagesDoc/start3.png)
 
 
 ### In Mininet-WiFi VM:
