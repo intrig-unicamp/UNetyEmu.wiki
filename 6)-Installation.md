@@ -18,6 +18,8 @@ To run the third scenario, follow, in addition to the subsections mentioned abov
 
 ![UnityHub](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/main/ImagesDoc/UnityHub.png)
 
+![UnityHub](ImagesDoc/UnityHub.png)
+
 3. If this is your first time in `Unity Hub`, you will probably see a recommendation to install the latest version of Unity that we don't need it, therefore, simply select `Skip installation`;
 
 ![UnityHubInstall](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/main/ImagesDoc/UnityHubInstall.jpeg)
