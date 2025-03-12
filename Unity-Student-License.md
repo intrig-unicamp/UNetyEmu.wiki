@@ -1,1 +1,0 @@
-Before anything, we need to make sure to have a Unity license. Unity has free [student plans](https://unity.com/products/unity-student) for secondary and post-secondary students.
