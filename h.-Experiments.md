@@ -83,21 +83,13 @@ There is also the `ObjectsSetup`, which is one of the main objects of **UNetyEmu
 > You can identify what happens if you do not add the collision components to a city object. Surely, the drone will be able to pass through them, which would not be ideal in the real world. You can also test what happens if you change the colliders from box to mesh. To better observe this difference, you can reactivate the `Gizmo` called `BoxCollider`.
 
 
-### About Unity's operation
-
-All C# scripts attached to an object will be executed in parallel during the simulation. The `void Start()` function is called before the first frame update. The `void FixedUpdate()` function is called at fixed time intervals and is ideal for physical changes in objects. And the `void Update()` function is called once per frame. 
-
-In this way, adding several components (Scripts) to the same object (i.e., a drone) is possible. By doing so, we can divide the actions performed by the drone (dynamics, sensors, algorithms) into independent Scripts and then call the variables or functions of other Scripts as needed.
-
-
-
-
-
 ### Start simulation
 
 1. Once the simulation has started, click on the `Menu` in the lower right corner of the `Game` window. This will open a series of important functionalities for this scenario. This will show the possible actions with the keyboard keys, both to move the target object of the drone and to pan the image of the Main Camera;
 
 ![drone1Menu](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/drone1Menu.png)
+
+> NOTE: All UNetyEmu scenarios contain a Menu that shows different functionalities and supports before and during the execution of the scenarios. You will be able to click on the Menu anytime a simulation has been started
 
 2. In addition, the `Menu` displays guidelines for enabling the operation of the sensors. For instance, to display the LiDAR sensor's detection rays, go to the `Hierarchy` window, find the `DRO001A` object, expand its child objects, and select the `LidarHolder` object;
 
@@ -111,33 +103,31 @@ In this way, adding several components (Scripts) to the same object (i.e., a dro
 
 ![dro1Lidar3](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/dro1Lidar3.png)
 
-
-
-
+5. Additionally, we can identify the functionality of the depth camera sensor. To do so, go to the `Hierarchy` window, find the `DRO001A` object, expand its child objects, and select the `DepthCameraHolder` object;
 
 ![dro1Camera](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/dro1Camera.png)
 
+6. Then, go to the `Inspector` window and activate the `Capture Image` variable. You should see a message in the `Console` window showing the path where the drone image capture you just made was saved;
 
 ![dro1Camera3](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/dro1Camera3.png)
 
+7. For quick access to the captured image, you can go to `Assets -> DepthCameraImages` and then select the name of the Drone currently in the scene. In this case, the images of the First Scenario will be stored in a folder with the name DRO001A:
 
 ![dro1Camera2](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/dro1Camera2.png)
-
-
-
-
-
-
-![allDroneComponents1](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/allDroneComponents1.png)
-
-
 
 
 This scenario aims to understand sensor functionality, PID control, and drone maneuvering by landing on red DronePads. Replacing the keyboard keys, and with a trajectory and speed defined by the drone, think of the research possibilities in this simple scenario, such as obstacle avoidance and path tracking. 
 
 
-> NOTE: All UNetyEmu scenarios contain a Menu that shows different functionalities and supports before and during the execution of the scenarios. You will be able to click on the Menu anytime a simulation has been started
+### About Unity's operation
 
+It is important to mention that all C# scripts attached to an object will be executed in parallel during the simulation. The `void Start()` function is called before the first frame update. The `void FixedUpdate()` function is called at fixed time intervals and is ideal for physical changes in objects. And the `void Update()` function is called once per frame. 
+
+In this way, adding several components (Scripts) to the same object (i.e., a drone) is possible. By doing so, we can divide the actions performed by the drone (dynamics, sensors, algorithms) into independent Scripts and then call the variables or functions of other Scripts as needed.
+
+The following Figure shows all the Scripts attached to the Drone DRO001A object, once the simulation has started. As you can see, the object has several components such as the Transform, which contains the object's position, rotation and scale information. The Rigidbody component is used to add physical characteristics to the object, such as weight and gravity. The Animator object is used to see the effects of the drone's propellers. And after several colliders added to the Prefab object, we find all the Scripts attached to the object, according to the features added in the initial configuration JSON file:
+
+![allDroneComponents1](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/allDroneComponents1.png)
 
 
 
