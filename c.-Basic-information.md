@@ -16,6 +16,6 @@ Additionally, the basic `software` requirements are as follows:
 |---------------|-----------------------------|--------------------------------|
 | Version | 2022.3.22f1 | Latest version available [here](https://github.com/intrig-unicamp/mininet-wifi) |
 
-Continued to Page [4. Dependencies](https://github.com/intrig-unicamp/UNetyEmu/wiki/4.-Dependencies), for a more detailed description of the software required to enable both the simulation in `Unity` and the emulation in `Mininet-WiFi`.
+Continued to Page [d. Dependencies](https://github.com/intrig-unicamp/UNetyEmu/wiki/d.-Dependencies), for a more detailed description of the software required to enable both the simulation in `Unity` and the emulation in `Mininet-WiFi`.
 
 In this first version of **UNetyEmu**, we present three different scenarios. The scenarios include a simple version to discover different features of **UNetyEmu** (such as different types of drones, different sensors, different algorithms), to a complex one covering a logistical packet delivery scenario using the Mininet-WiFi network emulator.
