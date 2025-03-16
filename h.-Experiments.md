@@ -99,7 +99,7 @@ There is also the `ObjectsSetup`, which is one of the main objects of **UNetyEmu
 
 ![dro1Lidar2](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/dro1Lidar2.png)
 
-4. As shown in the following figure, the 360-degree LiDAR sensor operates by showing green rays when it does not find a detected object and red rays when it detects an object:
+4. As shown in the following Figure, the 360-degree LiDAR sensor operates by showing green rays when it does not find a detected object and red rays when it detects an object:
 
 ![dro1Lidar3](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/dro1Lidar3.png)
 
@@ -136,8 +136,12 @@ The following Figure shows all the Scripts attached to the Drone DRO001A object,
 
 ## Second Scenario Demo (also only in Unity)
 
+The second scenario features four blue DronePads, where drones with different sensors, algorithms, and tasks will be instantiated. It uses only Unity and showcases UNetyEmu’s capability to simultaneously simulate multiple drones with distinct behaviors. 
+
+The first two drones handle package deliveries by receiving random locations for pickup and delivery, a predefined route, and speed/altitude constraints. They follow their assigned paths autonomously without using sensor feedback. The third drone, equipped with a depth camera, follows a predefined path while capturing images every 30 seconds. Finally, using a 360-degree LiDAR sensor, the fourth drone follows a trajectory while performing real-time obstacle avoidance by shifting right when it detects objects in any direction at a distance of less than 10 meters. 
 
 ### Drones Configuration JSON File
+
 
 
 ```
