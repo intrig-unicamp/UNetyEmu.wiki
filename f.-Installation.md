@@ -3,7 +3,7 @@ To install **UNetyEmu** and run the first two scenarios, follow the next subsect
 - ***Getting started with Unity*** 
 - ***UNetyEmu Basic Setup using Unity*** 
 
-After that, you can continue to Page [7. Minimum test](https://github.com/intrig-unicamp/UNetyEmu/wiki/7.-Minimum-test), and then Page [8. Experiments](https://github.com/intrig-unicamp/UNetyEmu/wiki/8.-Experiments)
+After that, you can continue to Page [g. Minimum test](https://github.com/intrig-unicamp/UNetyEmu/wiki/g.-Minimum-test), and then Page [h. Experiments](https://github.com/intrig-unicamp/UNetyEmu/wiki/h.-Experiments)
 
 To run the third scenario, follow the next subsections:
 
