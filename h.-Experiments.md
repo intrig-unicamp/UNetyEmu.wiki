@@ -125,7 +125,7 @@ It is important to mention that all C# scripts attached to an object will be exe
 
 In this way, adding several components (Scripts) to the same object (i.e., a drone) is possible. By doing so, we can divide the actions performed by the drone (dynamics, sensors, algorithms) into independent Scripts and then call the variables or functions of other Scripts as needed.
 
-The following Figure shows all the Scripts attached to the Drone DRO001A object, once the simulation has started. As you can see, the object has several components such as the Transform, which contains the object's position, rotation and scale information. The Rigidbody component is used to add physical characteristics to the object, such as weight and gravity. The Animator object is used to see the effects of the drone's propellers. And after several colliders added to the Prefab object, we find all the Scripts attached to the object, according to the features added in the initial configuration JSON file:
+The following Figure shows all the Scripts attached to the Drone `DRO001A` object, once the simulation has started. As you can see, the object has several components such as the `Transform`, which contains the object's position, rotation and scale information. The `Rigidbody` component is used to add physical characteristics to the object, such as weight and gravity. The `Animator` object is used to see the effects of the drone's propellers. And after several `colliders` added to the Prefab object, we find all the `Scripts` attached to the object, according to the features added in the initial configuration JSON file:
 
 ![allDroneComponents1](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/allDroneComponents1.png)
 
@@ -142,7 +142,11 @@ The first two drones handle package deliveries by receiving random locations for
 
 ### Drones Configuration JSON File
 
+Below is the initial configuration JSON file for the second scenario, which can be found at `UNetyEmu\Assets\Resources\SecondScenario.json`. 
 
+Unlike the first scenario, more features have been added to the group `A` drone, such as `maximum flight time`, `maximum battery capacity`, `initial battery percentage`, among others. In addition, new algorithms are used to perform `route planning` stages and handle internal tasks to perform the `pickup` and `delivery` of a package autonomously. Finally, a `communication` script was added to simulate the sending and receiving of messages with a base station.
+
+Another important aspect in this JSON file is that 4 different groups of drones have been added (groups A, B, C, and D), with different 3D models, different weight and allowed flight height characteristics, and different Scripts. Later, this information will be used to instantiate different drones in the scene, performing different tasks:
 
 ```
 {
@@ -333,11 +337,14 @@ Once you have opened **UNetyEmu** in the `Unity Editor`, go to `Projects` window
 
 ![Scenario2](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/Scenario2.png)
 
-The second scenario features four blue DronePads, each hosting a drone equipped with unique sensors, algorithms, and route planning strategies. This scenario showcases UNetyEmu’s capability to simulate multiple drones with distinct behaviors simultaneously.
 
-A logistics center assigns missions to the drones through simulated message exchanges, enabling dynamic coordination and task management. Two drones handle package deliveries, receiving pickup and drop-off locations, a predefined route, and speed/altitude constraints. They follow their assigned paths autonomously without using sensor feedback. The logistics center randomly selects pickup and delivery points. 
 
-The third drone, equipped with a depth camera, follows a predefined path while capturing images every 30 seconds. Using a 360-degree LiDAR sensor, the fourth drone follows a trajectory while performing real-time obstacle avoidance by shifting right when detecting objects. 
+
+Figure X shows the first drone picking up a package and the last drone avoiding an obstacle. UNetyEmu provides real-time indicators such as signal strength, battery level, time, speed, altitude, drone name, and mission status. Battery consumption increases with motor usage, causing the drone to lose all motor power when the battery runs out. This scenario enables research on route planning, obstacle avoidance, dynamic object detection, depth image analysis, and battery optimization. Adding more drones is simple by editing in the Hierarchy and Inspector toolbar in Unity.
+
+
+
+
 
 
 
