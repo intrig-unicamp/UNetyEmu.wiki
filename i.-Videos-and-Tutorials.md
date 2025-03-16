@@ -16,7 +16,7 @@ Below are a series of videos to help better understand the initial configuration
 
 [![Scenario 1 Video](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/scenario1Video.png)](https://drive.google.com/file/d/16ZBhUAti659bQh3IR_0s_TT6xBANPX9x/view?usp=sharing)
 
-### New scenario in testing stage
+### New scenario under testing
 
 Finally, the following video is a new scenario that is still in the testing phase, but we would like to share it to show the potential of UNetyEmu:
 
