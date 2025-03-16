@@ -4,7 +4,9 @@
 
 ### Drones Configuration JSON File
 
-Below is the initial configuration JSON file for the first scenario, which can be found at `UNetyEmu\Assets\Resources\FirstScenario.json`. First, there is a reference to a prefabricated 3D object named `prefabDrone1CameraLidar`, which will be instantiated. Then, there is only one group of drones (group `A`), which contains essential features to perform its movement during the scene (`unladenWeight`, `maxThrust`, etc.). In addition, it uses a `target object` (white sphere in the scene), a script dedicated to its dynamics of movement (`DroneDynamics`), and another one that provides the functionalities to use the keyboard keys (`MoveDroneFromKeyboard`). In addition to other Scripts for `animations`, the characteristics of the `LiDAR` and `Depth Camera` sensors are also detailed:
+Below is the initial configuration JSON file for the first scenario, which can be found at `UNetyEmu\Assets\Resources\FirstScenario.json`. 
+
+First, there is a reference to a prefabricated 3D object named `prefabDrone1CameraLidar`, which will be instantiated. Then, there is only one group of drones (group `A`), which contains essential features to perform its movement during the scene (`unladenWeight`, `maxThrust`, etc.). In addition, it uses a `target object` (white sphere in the scene), a script dedicated to its dynamics of movement (`DroneDynamics`), and another one that provides the functionalities to use the keyboard keys (`MoveDroneFromKeyboard`). In addition to other Scripts for `animations`, the characteristics of the `LiDAR` and `Depth Camera` sensors are also detailed:
 
 ```
 {
@@ -52,18 +54,35 @@ Below is the initial configuration JSON file for the first scenario, which can b
 }
 ```
 
-> All the scripts mentioned in this and other scenarios are in subfolders within `Assets -> Scripts`
+> All the scripts/algorithms mentioned in this and other scenarios are in subfolders within `Assets -> Scripts`
 
 > The prefabricated models are available in `Assets -> Resources -> Prefabs`. In addition, all 3D objects belonging to the scene can be found in `Assets -> Models`
 
 
+
 ### Scene Configuration in Unity
 
+In order to identify the scene configurations in Unity, we must pay attention to the `Hierarchy` and `Inspector` windows. In the `Hierarchy`, we can find all the created objects (GameObjects in Unity) that are part of the scene. Each of them fulfills a specific function within the simulation:
+- `UISettings`, for instance, is the object assigned to display the Menu at the bottom right corner; 
+- Other objects such as `Main Camera`, `CityViewObject`, `CityLight` and `Ground`, are objects destined to display the 3D objects in the `Game` window;
+- Also, the `City` object contains all the 3D objects in the scene, except the drones, which will be instantiated with the characteristics defined in the JSON file.
 
+There is also the `ObjectsSetup`, which is one of the main objects of **UNetyEmu**. This object has attached to it the script named `Object Setup Script` available at `UNetyEmu\Assets\Scripts\GeneralSettings\ObjectSetupScript.cs`, which is responsible for identifying and loading all the features from the configuration JSON file as well as instantiating the drones in the scene. The following Figure identifies the key variables that are used to configure the scene:
+
+- JSON Setup File Name / `JSON File`: This variable must contain the name of the `JSON` configuration file belonging to this scene.
+- Objects to add Box or Mesh Collider / `Parent Object Name To Add Collider`: This is a list of parent objects containing individual objects that need a `Collision` Component to be detected by other objects.
+- Objects to add Box or Mesh Collider / `True For Box Collider False For Mesh Collider`: It is a list of `bool` variables that relates one by one to the previous list. That is, the first value of this list identifies if the first group of objects mentioned in the last list needs a `Box Collider` or if it needs a `Mesh Collider`. Likewise, the second value of this list aggregates the collisions for the second group of objects mentioned in the previous list.
+- Object General Features / `Player Group Names`: This variable is very important as it must match the `group` name that was set in the JSON file. In the following scenarios, this variable helps to separate the characteristics of the different groups mentioned in the `JSON` file.
+- Object General Features / `Number Of Players Per Group`: This variable stores the `number` of drones that will be instantiated according to their group characteristics. In the following scenarios, you will notice that more than one drone can be in the scene.
+- Object General Features / `Parent Object Name To Instantiate Players Per Group`: This is the name of the `parent` object where all DronePads for instantiating drones are located. In the following scenarios, you can identify more than one DronePad to instantiate several drones in the same scene.
 
 ![hierarchyInspector1](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/hierarchyInspector1.png)
 
+> IMPORTANT NOTE ABOUT UNITY OPERATION: All C# scripts attached to an object will be executed in parallel during the simulation. The `void Start()` function is called before the first frame update. The `void FixedUpdate()` function is called at fixed time intervals and is ideal for physical changes in objects. And the `void Update()` function is called once per frame. In this way, adding several components (Scripts) to the same object (i.e., a drone) is possible. By doing so, we can divide the actions performed by the drone (dynamics, sensors, algorithms) into independent Scripts and then call the variables or functions of other Scripts as needed.
 
+> All public variables of a Script can be observed and edited from the Unity Inspector, before and during simulation time.
+
+> You can identify what happens if you do not add the collision components in the city objects. Surely, the drone will be able to pass through them, which would not be ideal in the real world. You can also test what happens if you change the colliders from box to mesh. To better observe the difference, you can reactivate the `Gizmo` called `BoxCollider`.
 
 
 
