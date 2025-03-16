@@ -61,6 +61,10 @@ Below is the initial configuration JSON file for the first scenario, which can b
 
 
 
+![hierarchyInspector1](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/hierarchyInspector1.png)
+
+
+
 
 
 
@@ -96,6 +100,11 @@ Below is the initial configuration JSON file for the first scenario, which can b
 ![dro1Camera2](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/dro1Camera2.png)
 
 
+
+
+
+
+![allDroneComponents1](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/allDroneComponents1.png)
 
 
 
