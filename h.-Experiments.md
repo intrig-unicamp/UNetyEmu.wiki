@@ -78,19 +78,24 @@ There is also the `ObjectsSetup`, which is one of the main objects of **UNetyEmu
 
 ![hierarchyInspector1](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/hierarchyInspector1.png)
 
-> IMPORTANT NOTE ABOUT UNITY OPERATION: All C# scripts attached to an object will be executed in parallel during the simulation. The `void Start()` function is called before the first frame update. The `void FixedUpdate()` function is called at fixed time intervals and is ideal for physical changes in objects. And the `void Update()` function is called once per frame. In this way, adding several components (Scripts) to the same object (i.e., a drone) is possible. By doing so, we can divide the actions performed by the drone (dynamics, sensors, algorithms) into independent Scripts and then call the variables or functions of other Scripts as needed.
-
 > All public variables of a Script can be observed and edited from the Unity `Inspector`, before and during simulation time.
 
 > You can identify what happens if you do not add the collision components to a city object. Surely, the drone will be able to pass through them, which would not be ideal in the real world. You can also test what happens if you change the colliders from box to mesh. To better observe this difference, you can reactivate the `Gizmo` called `BoxCollider`.
+
+
+### About Unity's operation
+
+All C# scripts attached to an object will be executed in parallel during the simulation. The `void Start()` function is called before the first frame update. The `void FixedUpdate()` function is called at fixed time intervals and is ideal for physical changes in objects. And the `void Update()` function is called once per frame. 
+
+In this way, adding several components (Scripts) to the same object (i.e., a drone) is possible. By doing so, we can divide the actions performed by the drone (dynamics, sensors, algorithms) into independent Scripts and then call the variables or functions of other Scripts as needed.
+
 
 
 
 
 ### Start simulation
 
-
-1. While the simulation continues to `run`, click on the `Menu` in the lower right corner of the `Game` window. This will open a series of important functionalities for this scenario. This will show the possible actions with the keyboard keys, both to move the target object of the drone and to pan the image of the Main Camera;
+1. Once the simulation has started, click on the `Menu` in the lower right corner of the `Game` window. This will open a series of important functionalities for this scenario. This will show the possible actions with the keyboard keys, both to move the target object of the drone and to pan the image of the Main Camera;
 
 ![drone1Menu](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/drone1Menu.png)
 
