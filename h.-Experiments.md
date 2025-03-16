@@ -87,7 +87,7 @@ There is also the `ObjectsSetup`, which is one of the main objects of **UNetyEmu
 
 
 
-### During simulation
+### Start simulation
 
 
 1. While the simulation continues to `run`, click on the `Menu` in the lower right corner of the `Game` window. This will open a series of important functionalities for this scenario. This will show the possible actions with the keyboard keys, both to move the target object of the drone and to pan the image of the Main Camera;
@@ -324,7 +324,7 @@ This scenario aims to understand sensor functionality, PID control, and drone ma
 
 
 
-### During simulation
+### Start simulation
 
 
 
@@ -468,7 +468,11 @@ The third drone, equipped with a depth camera, follows a predefined path while c
 
 
 
-### During simulation
+
+### Start emulation in Mininet-WiFi
+
+
+
 
 
 
@@ -497,7 +501,16 @@ sudo python mininet_topo.py
 > NOTE: After executing the following step on the first execution attempt, an error may occur because the image `ramonfontes/socket_position:python35` is not found and, consequently, downloaded automatically. If you want to avoid this, please download the docker images manually from DockerHub with `docker pull ramonfontes/socket_position:python35`. Otherwise, simply re-run  the above command after the automatic download procedure.
 
 
-### In Unity:
+
+
+
+
+
+### Start simulation in Unity
+
+
+
+
 
 3. Press **Start** in Unity:
 
