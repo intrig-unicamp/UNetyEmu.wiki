@@ -371,11 +371,13 @@ This scenario enables research on route planning, obstacle avoidance, dynamic ob
 
 ## Third Scenario Demo (Unity + Mininet-WiFi)
 
-
-
+The third scenario uses Unity and integrates network emulation into a package delivery simulation involving two drones in a city. It includes new static objects in the scene, such as benches, a car, and a base station. The experiment begins with the `mininet_topo.py` script running in the virtual machine. `Unity` then sends the base station and drone positions to `Mininet-WiFi`, which processes the data and returns the coverage radius. After Unity receives the coverage signal from Mininet-WiFi, the drones are notified of their missions and start delivering packages throughout the city.
 
 ### Drones Configuration JSON File
 
+Below is the initial configuration JSON file for the third scenario, which can be found at `UNetyEmu\Assets\Resources\ThirdScenario.json`. 
+
+In this scenario, we are using the same characteristics as the first two drones of the second scenario, with some small differences because in this case we use Scripts that use `communication` with the base station, and then send this information to `Mininet-WiFi`:
 
 ```
 {
@@ -487,60 +489,114 @@ This scenario enables research on route planning, obstacle avoidance, dynamic ob
 
 ### Scene Configuration in Unity
 
-
-
-
-
-
-
-### Start emulation in Mininet-WiFi
-
-
-
-
-
-
-
-Once you have opened **UNetyEmu** in the `Unity Editor`, go to `Projects` window, find the `Assets / Scenes` and open the `Third Scenario` scene by double clicking.
+Once the `JSON` file has been configured, open **UNetyEmu** in the `Unity Editor`, go to `Projects` window, find the `Assets / Scenes` and open the `Third Scenario` scene by double clicking.
 
 ![Scenario3](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/Scenario3.png)
 
+This configuration is very similar to the second scenario, except that we have only two groups, `A` and `B`. In the `Hierarchy` and `Scene` windows it is possible to distinguish four `DronePads`. Although we are only using two of them, it is possible to add four drones in the scene, for that, simply edit the number of drones in the scene and place 2 for group `A` and 2 for group `B`. However, when doing this, we recommend increasing the size of RAM memory occupied by `Mininet-WiFi` VM, since the initial 2 GB will not be enough for the communication of more than 2 drones. We recommend keeping only two drones in the scene for the first tests.
+
+![hierarchyInspector3](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/hierarchyInspector3.png)
 
 
 
 
 
+### Start emulation
 
-### In Mininet-WiFi VM:
 
-1. Run;
+### In Mininet-WiFi:
+
+1. Once the `Mininet-WiFi` VM is started, open a `Terminal`, go to the folder where the Script `mininet_topo.py` is located, and `run` the following command:
+
 ```
 sudo python mininet_topo.py
 ```
 
-2. The script will create the topology and wait for Unity messages;
+> Remember that the password for this virtual machine is: `wifi`
 
-![listen](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/listen.png)
+2. The `mininet_topo.py` script will create the topology and wait for `Unity` messages:
 
-> NOTE: After executing the following step on the first execution attempt, an error may occur because the image `ramonfontes/socket_position:python35` is not found and, consequently, downloaded automatically. If you want to avoid this, please download the docker images manually from DockerHub with `docker pull ramonfontes/socket_position:python35`. Otherwise, simply re-run  the above command after the automatic download procedure.
+![listen](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/main/ImagesDoc/listen.png)
 
+### In Unity:
 
+3. Run the simulation by clicking the `Start button` above the `Game` window;
 
+![Start3](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/Start3.png)
 
-
-
-
-### Start simulation in Unity
-
-
-
-
-
-3. Press **Start** in Unity:
-
-![Start3](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/start3.png)
+> NOTE: After finishing these steps, on the first execution attempt, an error may occur because the image `ramonfontes/socket_position:python35` is not found and, consequently, downloaded automatically. So, stop the simulation in `Unity`, wait until all files have been downloaded in `Mininet-WiFi` (it may take a few minutes), close all open windows, and enter `Exit` to end the execution of the script. Then, re-run the `mininet_topo.py` script. Otherwise, download the docker images manually from DockerHub with `docker pull ramonfontes/socket_position:python35`.  
 
 
 ### In Mininet-WiFi VM:
 
-4. Observe virtual drones appearing in the VM, with its positioning being dinamically modified as they move at Unity-side
+4. Once the Docker images are downloaded and the emulation has been started, `Mininet-WiFi` will create the corresponding nodes and start the network consisting of the base station and the two drones. Then, Observe virtual drones appearing in the VM, with its positioning being dinamically modified as they move at `Unity` side. Here, `ap1` is the base station from `Unity`, represented as an access point object in `Mininet-WiFi`, while `DRO001A` and `DRO002B` are container objects representing the drones.
+
+5. The image below shows the first message that is received from `Unity` after the objects are created with their initial positions for deployment.
+
+> The `Mininet-WiFi` containernet objects are not created until this message with label `FirstSpecialMessage` is received.
+
+![firstSpecialMessage](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/firstSpecialMessage.png)
+
+6. As a result, the telemetry library from Mininet-WiFi is set to monitor the positions, as shown below:
+
+![telemetry](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/telemetry.png)
+
+7. Go to `Assets/Scripts/Network/mininet/mininet_topo.py` and look for the lines:
+
+```python=
+# Compute max distance from AP to drones
+max_distance = calculate_max_distance(ap_position, drone_positions)
+
+# Set power dynamically based on max distance
+power_dbm = 10 + (10 * 1.5 * math.log10(max_distance + 10))  # Adjusted power
+ap1.wintfs[0].txpower = min(power_dbm, 30)  # Cap at 30 dBm (max WiFi power)
+
+info(f"Updated AP power to {ap1.wintfs[0].txpower} dBm for range {max_distance + 50}m\n")
+
+# Send coverage radius back to Unity
+send_coverage_range(max_distance + 10, client_socket)
+```
+
+The code section above shows the coverage radius computation. We leverage existing functions and attributes in `Mininet-WiFi` (e.g., `wintfs[0].txpower`) to compute the maximum initial distance from the drones to the base station and compute an appropriate coverage radius for the base station.
+
+> NOTE: The way we compute is not mandatory, but it ensures (most of time) an appropriate value so the drones are still covered. Otherwise, they will not receive incoming messages.
+
+
+### In Unity:
+
+8. The first message sent to Mininet-WiFi always return the coverage radius to `Unity`, that is visually seen as an wired sphere -- see function `OnDrawGizmos()` in `BaseStationMininetWifi`.
+
+![scenario3Coverage](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/scenario3Coverage.png)
+
+```csharp=
+void OnDrawGizmos()
+{
+    Gizmos.color = gizmoColor; // Set the color of the gizmo
+    Gizmos.DrawWireSphere(transform.position, radius); // Draw the wire sphere
+}
+```
+
+### Results:
+
+
+
+
+
+
+
+
+
+
+
+In summary, this scenario shows a drone delivering a package within its coverage area. At the same time, `Mininet-WiFi` emulates the positions of the Base Station and drones, in which each drone operates in an independent container, receiving real-time movement updates.
+
+In both `Unity` and `Mininet-WiFi`, relevant information over time is stored. For instance, Figure~\ref{fig:Results2_2} shows the altitude variations and the Received Signal Strength Indication~(RSSI) for each drone over time. It can be noticed that before the second 25, despite flying at the same altitude, the drone DRO002B maintains a stronger and more stable signal than the other drone DRO001A, indicating that DRO002B was flying closer to the communication source (base station). Likewise, the opposite can be noted between the second 125 and 150, in which DRO001A flew closer to the base station. On the other hand, thanks to other stored data, it is possible to analyze the variations in battery consumption over time, depending on the type of task, such as taking off, moving to the target, landing, etc. (see more details of these results in the Appendix, Section B).
+
+
+
+
+
+
+
+
+This scenario combines physical simulation with network emulation to enable realistic comparisons and consistent result validation. This reproducibility accelerates research while enhancing reliability and robustness. The work significantly contributes to validating algorithms for future smart cities, particularly in logistics, planning, and air traffic management within 5G-enabled environments.
