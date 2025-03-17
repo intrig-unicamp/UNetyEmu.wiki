@@ -337,21 +337,25 @@ Additionally, it is possible to observe other groups of `DronePads` with other c
 
 ### Start simulation
 
-1. Once the simulation has started, the first two drones (`DRO001A` and `DRO002B`) will receive, with a delay of 5 seconds, their respective missions to pick up and deliver a package. During the simulation, you can follow the different states during the mission (take-off, move to the target, pick-up, delivery, and return to hub, among others). Also, **UNetyEmu **provides real-time indicators such as `signal strength`, `battery level`, `time`, `speed`, `altitude`, `drone name`, and `mission status`;
+1. Run the simulation by clicking the `Start button` above the `Game` window;
+
+![Start2](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/Start2.png)
+
+2. Once the simulation has started, the first two drones (`DRO001A` and `DRO002B`) will receive, with a delay of 5 seconds, their respective missions to pick up and deliver a package. During the simulation, you can follow the different states during the mission (take-off, move to the target, pick-up, delivery, and return to hub, among others). Also, **UNetyEmu **provides real-time indicators such as `signal strength`, `battery level`, `time`, `speed`, `altitude`, `drone name`, and `mission status`;
 
 ![scenario2DroneDelivery](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/scenario2DroneDelivery.png)
 
 > The battery consumption increases with motor usage, causing the drone to lose all motor power when the battery runs out. Then, you can find the function `UpdateBatteryConsumption()` responsible for the battery consumption at the Script `UNetyEmu\Assets\Scripts\PlayersDynamics\DroneDynamics.cs` 
 
-2. Additionally, you can check the position and orientation of `DronePads`, intended for picking up and delivering packages, by observing these objects in the `Scene` window. Also, you will notice that the object group named `Packages` now contains two child objects that were instantiated by the Script `LogisticCenter`; 
+3. Additionally, you can check the position and orientation of `DronePads`, intended for picking up and delivering packages, by observing these objects in the `Scene` window. Also, you will notice that the object group named `Packages` now contains two child objects that were instantiated by the Script `LogisticCenter`; 
 
 ![scenario2Logistic](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/scenario2Logistic.png)
 
-3. Furthermore, the `DRO003C` drone follows a set trajectory while taking pictures of the scene. Finally, the `DRO004D` drone continues to use an obstacle avoidance algorithm;
+4. Furthermore, the `DRO003C` drone follows a set trajectory while taking pictures of the scene. Finally, the `DRO004D` drone continues to use an obstacle avoidance algorithm;
 
 ![scenario2DronePicturesAviodCollision](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/scenario2DronePicturesAviodCollision.png)
 
-3. Remember that, like the first scenario, the second scenario also has a `Menu` with important information on changing the camera to observe each drone in the `Game` window.
+5. Remember that, like the first scenario, the second scenario also has a `Menu` with important information on changing the camera to observe each drone in the `Game` window.
 
 ![drone2Menu](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/drone2Menu.png)
 
