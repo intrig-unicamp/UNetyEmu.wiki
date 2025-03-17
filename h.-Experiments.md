@@ -144,9 +144,9 @@ The first two drones handle package deliveries by receiving random locations for
 
 Below is the initial configuration JSON file for the second scenario, which can be found at `UNetyEmu\Assets\Resources\SecondScenario.json`. 
 
-Unlike the first scenario, more features have been added to the group `A` drone, such as `maximum flight time`, `maximum battery capacity`, `initial battery percentage`, among others. In addition, new algorithms are used to perform `route planning` stages and handle internal tasks to perform the `pickup` and `delivery` of a package autonomously. Finally, a `communication` script was added to simulate the sending and receiving of messages with a base station.
+Unlike the first scenario, more features have been added to the drone group `A`, such as `maximum flight time`, `maximum battery capacity`, `initial battery percentage`, among others. In addition, new algorithms are used to perform `route planning` stages and handle `internal` tasks to perform the `pickup` and `delivery` of a package autonomously. Finally, a `communication` script was added to simulate the sending and receiving messages with a base station.
 
-Another important aspect in this JSON file is that 4 different groups of drones have been added (groups A, B, C, and D), with different 3D models, different weight and allowed flight height characteristics, and different Scripts. Later, this information will be used to instantiate different drones in the scene, performing different tasks:
+Another important aspect in this `JSON` file is that four different groups of drones have been added (groups `A`, `B`, `C`, and `D`), with different 3D models, different weight and allowed flight altitude characteristics, and different algorithm Scripts. In this way, we enable two drones (belonging to group `A` and `B`, respectively) to deliver packages autonomously, while another drone (group `C`) is taking pictures for further processing, and another drone (group `D`) is following a trajectory while performing obstacle avoidance:
 
 ```
 {
