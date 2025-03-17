@@ -322,25 +322,30 @@ Another important aspect in this `JSON` file is that four different groups of dr
 
 ### Scene Configuration in Unity
 
+Once the `JSON` file has been configured, open **UNetyEmu** in the `Unity Editor`, go to `Projects` window, find the `Assets / Scenes` and open the `Second Scenario` scene by double clicking.
 
+![Scenario2](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/Scenario2.png)
+
+Following the explanation in the first scenario, the second scenario also uses the `Object Setup Script` to read the information from the `JSON` file corresponding to this scenario. The following Figure shows some of the differences; for instance, in the `Hierarchy`, it can be identified that four groups of objects (`PlayerStartGroup` A, B, C, and D) have been created with their respective blue `DronePads`. These object groups are added in the `Inspector`, so that the drones are instantiated there according to the group to which they belong.
+
+Additionally, it is possible to observe other groups of `DronePads` with other colors (`orange` and `red`) that are inside of the objects `PlayerPickUpPackage` and `Customers`. These objects are used by Script `LogisticCenter` to create the packages to be delivered and to identify the position and orientation of the customer. At the end, there is an invisible object named `Packages`. This object is also used by Script `LogisticCenter` to group the objects of the packages once they are instantiated.
+
+![hierarchyInspector2](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/hierarchyInspector2.png)
 
 
 
 
 ### Start simulation
 
+1. Once the simulation has started, the first two drones (DRO001A and DRO002B) will receive, with a delay of 5 seconds, their respective missions to pick up and deliver a package;
 
 
 
 
-Once you have opened **UNetyEmu** in the `Unity Editor`, go to `Projects` window, find the `Assets / Scenes` and open the `Second Scenario` scene by double clicking.
 
-![Scenario2](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/Scenario2.png)
+Figure X shows the first drone picking up a package and the last drone avoiding an obstacle. UNetyEmu provides real-time indicators such as signal strength, battery level, time, speed, altitude, drone name, and mission status. Battery consumption increases with motor usage, causing the drone to lose all motor power when the battery runs out. This scenario enables research on route planning, obstacle avoidance, dynamic object detection, depth image analysis, and battery optimization. 
 
-
-
-
-Figure X shows the first drone picking up a package and the last drone avoiding an obstacle. UNetyEmu provides real-time indicators such as signal strength, battery level, time, speed, altitude, drone name, and mission status. Battery consumption increases with motor usage, causing the drone to lose all motor power when the battery runs out. This scenario enables research on route planning, obstacle avoidance, dynamic object detection, depth image analysis, and battery optimization. Adding more drones is simple by editing in the Hierarchy and Inspector toolbar in Unity.
+> Adding more drones is simple by editing in the Hierarchy and Inspector toolbar in Unity.
 
 
 
