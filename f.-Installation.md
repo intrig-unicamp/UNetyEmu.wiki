@@ -76,7 +76,7 @@ To run the third scenario, follow the next subsections:
 
 ![OpenScenarios](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/OpenScenarios.png)
 
-**Congratulations**, **UNetyEmu **is installed on Windows. That means you can now run the first two scenarios.
+**Congratulations**, **UNetyEmu** is installed on Windows. That means you can now run the first two scenarios.
 
 
 
