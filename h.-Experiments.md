@@ -138,13 +138,13 @@ The following Figure shows all the Scripts attached to the Drone `DRO001A` objec
 
 The second scenario features four blue DronePads, where drones with different sensors, algorithms, and tasks will be instantiated. It uses only Unity and showcases UNetyEmu’s capability to simultaneously simulate multiple drones with distinct behaviors. 
 
-The first two drones handle package deliveries by receiving random locations for pickup and delivery, a predefined route, and speed/altitude constraints. They follow their assigned paths autonomously without using sensor feedback. The third drone, equipped with a depth camera, follows a predefined path while capturing images every 30 seconds. Finally, using a 360-degree LiDAR sensor, the fourth drone follows a trajectory while performing real-time obstacle avoidance by shifting right when it detects objects in any direction at a distance of less than 10 meters. 
+The first two drones handle package deliveries by receiving locations for pickup and delivery, a predefined route, and speed/altitude constraints. They follow their assigned paths autonomously without using sensor feedback. The third drone, equipped with a depth camera, follows a predefined path while capturing images every 30 seconds. Finally, using a 360-degree LiDAR sensor, the fourth drone follows a trajectory while performing real-time obstacle avoidance by shifting right when it detects objects in any direction at a distance of less than 10 meters. 
 
 ### Drones Configuration JSON File
 
 Below is the initial configuration JSON file for the second scenario, which can be found at `UNetyEmu\Assets\Resources\SecondScenario.json`. 
 
-Unlike the first scenario, more features have been added to the drone group `A`, such as `maximum flight time`, `maximum battery capacity`, `initial battery percentage`, among others. In addition, new algorithms are used to perform `route planning` stages and handle `internal` tasks to perform the `pickup` and `delivery` of a package autonomously. Finally, a `communication` script was added to simulate the sending and receiving messages with a base station.
+Unlike the first scenario, more features have been added to the drone group `A`, such as `maximum flight time`, `maximum battery capacity`, and `initial battery percentage`, among others. In addition, new algorithms are used to perform `route planning` stages and handle `internal` tasks to perform the `pickup` and `delivery` of a package autonomously. Finally, a `communication` script was added to simulate the sending and receiving messages with a base station.
 
 Another important aspect in this `JSON` file is that four different groups of drones have been added (groups `A`, `B`, `C`, and `D`), with different 3D models, different weight and allowed flight altitude characteristics, and different algorithm Scripts. In this way, we enable two drones (belonging to group `A` and `B`, respectively) to deliver packages autonomously, while another drone (group `C`) is taking pictures for further processing, and another drone (group `D`) is following a trajectory while performing obstacle avoidance:
 
@@ -345,13 +345,15 @@ Additionally, it is possible to observe other groups of `DronePads` with other c
 
 2. Additionally, you can check the position and orientation of `DronePads`, intended for picking up and delivering packages, by observing these objects in the `Scene` window. Also, you will notice that the object group named `Packages` now contains two child objects that were instantiated by the Script `LogisticCenter`; 
 
+![scenario2Logistic](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/scenario2Logistic.png)
+
+3. Furthermore, the `DRO003C` drone follows a set trajectory while taking pictures of the scene. Finally, the `DRO004D` drone continues to use an obstacle avoidance algorithm;
+
 ![scenario2DronePicturesAviodCollision](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/scenario2DronePicturesAviodCollision.png)
 
-3. 
+3. Remember that, like the first scenario, the second scenario also has a `Menu` with important information on changing the camera to observe each drone in the `Game` window.
 
-
-
-
+![drone2Menu](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/drone2Menu.png)
 
 
 This scenario enables research on route planning, obstacle avoidance, dynamic object detection, depth image analysis, and battery optimization. 
