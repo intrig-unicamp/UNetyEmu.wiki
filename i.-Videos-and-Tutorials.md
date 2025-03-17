@@ -18,7 +18,7 @@ Below are a series of videos to help better understand the initial configuration
 
 ### Scenario 2 Video
 
-[![Scenario 2 Video](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/scenario2Video.png)](https://drive.google.com/file/d/16ZBhUAti659bQh3IR_0s_TT6xBANPX9x/view?usp=sharing)
+[![Scenario 2 Video](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/scenario2Video.png)](https://drive.google.com/file/d/1N3_DMFN2B2JJavu1VajSF_WvZa_i0CeX/view?usp=sharing)
 
 ### Scenario 3 Video
 
