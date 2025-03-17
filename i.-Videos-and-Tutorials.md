@@ -22,7 +22,7 @@ Below are a series of videos to help better understand the initial configuration
 
 ### Scenario 3 Video
 
-[![Scenario 3 Video](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/scenario3Video.png)](https://drive.google.com/file/d/16ZBhUAti659bQh3IR_0s_TT6xBANPX9x/view?usp=sharing)
+[![Scenario 3 Video](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/scenario3Video.png)](https://drive.google.com/file/d/18yqCbzED_H9MR-PKZ7Ri4imRvHL9sclz/view?usp=sharing)
 
 ### New scenario under testing
 
