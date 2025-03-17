@@ -337,17 +337,24 @@ Additionally, it is possible to observe other groups of `DronePads` with other c
 
 ### Start simulation
 
-1. Once the simulation has started, the first two drones (DRO001A and DRO002B) will receive, with a delay of 5 seconds, their respective missions to pick up and deliver a package;
+1. Once the simulation has started, the first two drones (`DRO001A` and `DRO002B`) will receive, with a delay of 5 seconds, their respective missions to pick up and deliver a package. During the simulation, you can follow the different states during the mission (take-off, move to the target, pick-up, delivery, and return to hub, among others). Also, **UNetyEmu **provides real-time indicators such as `signal strength`, `battery level`, `time`, `speed`, `altitude`, `drone name`, and `mission status`;
+
+![scenario2DroneDelivery](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/scenario2DroneDelivery.png)
+
+> The battery consumption increases with motor usage, causing the drone to lose all motor power when the battery runs out. Then, you can find the function `UpdateBatteryConsumption()` responsible for the battery consumption at the Script `UNetyEmu\Assets\Scripts\PlayersDynamics\DroneDynamics.cs` 
+
+2. Additionally, you can check the position and orientation of `DronePads`, intended for picking up and delivering packages, by observing these objects in the `Scene` window. Also, you will notice that the object group named `Packages` now contains two child objects that were instantiated by the Script `LogisticCenter`; 
+
+![scenario2DronePicturesAviodCollision](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/scenario2DronePicturesAviodCollision.png)
+
+3. 
 
 
 
 
 
-Figure X shows the first drone picking up a package and the last drone avoiding an obstacle. UNetyEmu provides real-time indicators such as signal strength, battery level, time, speed, altitude, drone name, and mission status. Battery consumption increases with motor usage, causing the drone to lose all motor power when the battery runs out. This scenario enables research on route planning, obstacle avoidance, dynamic object detection, depth image analysis, and battery optimization. 
 
-> Adding more drones is simple by editing in the Hierarchy and Inspector toolbar in Unity.
-
-
+This scenario enables research on route planning, obstacle avoidance, dynamic object detection, depth image analysis, and battery optimization. 
 
 
 
