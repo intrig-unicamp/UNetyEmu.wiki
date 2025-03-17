@@ -341,7 +341,7 @@ Additionally, it is possible to observe other groups of `DronePads` with other c
 
 ![Start2](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/Start2.png)
 
-2. Once the simulation has started, the first two drones (`DRO001A` and `DRO002B`) will receive, with a delay of 5 seconds, their respective missions to pick up and deliver a package. During the simulation, you can follow the different states during the mission (take-off, move to the target, pick-up, delivery, and return to hub, among others). Also, **UNetyEmu **provides real-time indicators such as `signal strength`, `battery level`, `time`, `speed`, `altitude`, `drone name`, and `mission status`;
+2. Once the simulation has started, the first two drones (`DRO001A` and `DRO002B`) will receive, with a delay of 5 seconds, their respective missions to pick up and deliver a package. During the simulation, you can follow the different states during the mission (take-off, move to the target, pick-up, delivery, and return to hub, among others). Also, **UNetyEmu** provides real-time indicators such as `signal strength`, `battery level`, `time`, `speed`, `altitude`, `drone name`, and `mission status`;
 
 ![scenario2DroneDelivery](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/scenario2DroneDelivery.png)
 
