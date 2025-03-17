@@ -522,7 +522,7 @@ sudo python mininet_topo.py
 
 3. Run the simulation by clicking the `Start button` above the `Game` window;
 
-![Start3](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/Start3.png)
+![start3](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/start3.png)
 
 > NOTE: After finishing these steps, on the first execution attempt, an error may occur because the image `ramonfontes/socket_position:python35` is not found and, consequently, downloaded automatically. So, stop the simulation in `Unity`, wait until all files have been downloaded in `Mininet-WiFi` (it may take a few minutes), close all open windows, and enter `Exit` to end the execution of the script. Then, re-run the `mininet_topo.py` script. Otherwise, download the docker images manually from DockerHub with `docker pull ramonfontes/socket_position:python35`.  
 
@@ -578,25 +578,41 @@ void OnDrawGizmos()
 
 ### Results:
 
+Once the two drones have delivered their packages and returned to their starting blue DronePads, you can stop the simulation in `Unity` and end the emulation in `Mininet-WiFi` by entering `Exit` in the command line.
 
+In both `Unity` and `Mininet-WiFi`, relevant information over time is stored. Here is how to display the results:
 
+#### In Mininet-WiFi VM:
 
+1. Go to the main folder where the `mininet_topo.py` file was executed. There, you will find new files created after running the experiment. The files named `DRO001A_rssi_XXXXXX_XXXXXX.csv` and `DRO002B_rssi_XXXXXX_XXXXXX.csv` store the Received Signal Strength Indication (RSSI) of each drone during its packet delivery trajectory;
 
+![results1mf](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/results1mf.png)
 
+2. To display this data in a plot over time, open the `generate_rssi_graph.py` file and edit the `csv_filenames` variable to match the names of the `.csv` files that were just created;
 
+![results2mf](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/results2mf.png)
 
+3. Run the `generate_rssi_graph.py` Script, and as a result, you will get an image like the one shown below:
 
+![results3mf](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/results3mf.png)
 
+#### In Unity:
 
-In summary, this scenario shows a drone delivering a package within its coverage area. At the same time, `Mininet-WiFi` emulates the positions of the Base Station and drones, in which each drone operates in an independent container, receiving real-time movement updates.
+4. Go to folder `UNetyEmu\Assets\MissionsLogs`. Here, you will see the `MissionsLogs_XXXXXX_XXXXXX.csv` file that contains several indicators over time that were saved, such as Player Name, Current Time, Latitude, Longitude, and Altitude, among others;
 
-In both `Unity` and `Mininet-WiFi`, relevant information over time is stored. For instance, Figure~\ref{fig:Results2_2} shows the altitude variations and the Received Signal Strength Indication~(RSSI) for each drone over time. It can be noticed that before the second 25, despite flying at the same altitude, the drone DRO002B maintains a stronger and more stable signal than the other drone DRO001A, indicating that DRO002B was flying closer to the communication source (base station). Likewise, the opposite can be noted between the second 125 and 150, in which DRO001A flew closer to the base station. On the other hand, thanks to other stored data, it is possible to analyze the variations in battery consumption over time, depending on the type of task, such as taking off, moving to the target, landing, etc. (see more details of these results in the Appendix, Section B).
+![results1un](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/results1un.png)
 
+5. To display this data, open the `plotMissionsLogsResult.py` file and edit the `csv_filename` variable to match the name of the `.csv` file that were just created;
 
+![results2un](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/results2un.png)
 
+6. Run the `plotMissionsLogsResult.py` Script, and as a result, you will get the following graphs:
 
+![results3un](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/results3un.png)
 
+![results4un](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/results4un.png)
 
+![results5un](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/results5un.png)
 
 
 This scenario combines physical simulation with network emulation to enable realistic comparisons and consistent result validation. This reproducibility accelerates research while enhancing reliability and robustness. The work significantly contributes to validating algorithms for future smart cities, particularly in logistics, planning, and air traffic management within 5G-enabled environments.
