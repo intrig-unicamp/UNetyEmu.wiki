@@ -1,1 +1,0 @@
-The execution of this artifact is risk-free for evaluators. **UNetyEmu** uses as its core operation documented frameworks and openly available online, such as [Unity](https://unity.com/) and [Mininet-WiFi](https://mininet-wifi.github.io/).
