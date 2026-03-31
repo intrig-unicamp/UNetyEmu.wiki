@@ -1,17 +1,37 @@
-# UNetyEmu: Unity-based simulator for aerial and non-aerial vehicles with integrated network emulation
+# UNetyEmu Ecosystem: From Networked Simulation and UAV Planning Validation to ROS2 Integration
 
-As drones and autonomous vehicles become integral to smart city infrastructures, there is a growing need for tools that can accurately evaluate their behavior under realistic communication and mobility conditions. Existing frameworks often lack support for scalable scenarios, realistic wireless emulation, or the integration of heterogeneous vehicle types. This work presents UNetyEmu as a novel framework that combines real-time network emulation with high-fidelity mobility simulation, enabling realistic experimentation with both aerial and non-aerial autonomous vehicles. This integration allows researchers to evaluate vehicle coordination under dynamic communication conditions typical of smart city scenarios using 5G (and beyond) networks. Unlike existing experimental platforms, UNetyEmu provides online and offline control connectivity states, supports network emulation, and allows evaluating algorithms related to multiple drones, such as obstacle avoidance, path planning, logistics, and coordination, among others.
+UNetyEmu is an extensible simulation framework designed to support realistic experimentation with heterogeneous aerial and ground vehicles in urban environments. It combines high-fidelity 3D simulation in Unity with real-time network emulation, enabling the evaluation of communication-aware algorithms and multi-vehicle coordination. Across its different branches, the framework has evolved to include scalable multi-vehicle experimentation, integration with ROS2 through standardized sensor interfaces, and physically-grounded drone dynamics. Additionally, UNetyEmu has been used as a validation platform for large-scale UAV preflight planning algorithms in dynamic and constrained airspaces. This wiki organizes the different branches of the project, each corresponding to a specific research contribution and use case.
 
-## Team
+## Branches | Documentation | Publications
 
-Mauricio Rodriguez Cesen ([m272321@dac.unicamp.br](mailto:m272321@dac.unicamp.br)) | School of Electrical and Computer Engineering (FEEC), Universidade Estadual de Campinas (UNICAMP), São Paulo, Brazil
+- ### **SBRC26 – UNetyEmuROS: A Unity-Based Multi-Vehicle Simulator with Physically-Grounded Dynamics and ROS2 Sensor Integration**  
+  
+  - [Documentation](SBRC26)
+  
+  - https://github.com/intrig-unicamp/UNetyEmu/
 
-Ariel Góes de Castro ([a272319@dac.unicamp.br](mailto:a272319@dac.unicamp.br)) | School of Electrical and Computer Engineering (FEEC), Universidade Estadual de Campinas (UNICAMP), São Paulo, Brazil
+  - Submitted to the 44rd Brazilian Symposium on Computer Networks and Distributed Systems (SBRC 2026)
 
-Ibini A. Santana ([206466@dac.unicamp.br](mailto:206466@dac.unicamp.br)) | School of Electrical and Computer Engineering (FEEC), Universidade Estadual de Campinas (UNICAMP), São Paulo, Brazil
+- ### **AAMAS26 – Multi UAVs Preflight Planning in a Shared and Dynamic Airspace**  
+  
+  - [Documentation](AAMAS26)
+  
+  - https://github.com/intrig-unicamp/UNetyEmu/tree/aamas26
 
-Ramon R. Fontes ([ramon.fontes@ufrn.br](mailto:ramon.fontes@ufrn.br)) | Leading Advanced Technologies Center of Excellence (LANCE), Universidade Federal do Rio Grande do Norte (UFRN), Rio Grande do Norte, Brazil
+  - *Sow, A.; Rodriguez, M.; de Oliveira, F.; Wzorek, M.; de Leng, D.; Tiger, M.; Heintz, F.; Rothenberg, C. (2026). Multi UAVs Preflight Planning in a Shared and Dynamic Airspace. In Proceedings of the 25th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2026). Accepted for publication.* Pre-print version: [https://doi.org/10.48550/arXiv.2602.12055](https://doi.org/10.48550/arXiv.2602.12055)
 
-Fabricio R. Cesen ([fabricio.rodriguezcesen@telefonica.com](mailto:fabricio.rodriguezcesen@telefonica.com)) | Telefónica Research, Barcelona, Spain
+- ### **SIGCOMM25 – An Integrated Framework for Network Emulation and Multi-vehicle Algorithm Testing**
+  
+  - [Documentation](SIGCOMM25)
+  
+  - https://github.com/intrig-unicamp/UNetyEmu/tree/sigcomm25
 
-Christian Esteve Rothenberg ([chesteve@unicamp.br](mailto:chesteve@unicamp.br)) | School of Electrical and Computer Engineering (FEEC), Universidade Estadual de Campinas (UNICAMP), São Paulo, Brazil
+  - *Rodriguez, M.; Góes de Castro, A.; Fontes, R.; Rodriguez, F.; Rothenberg, C. (2025). An Integrated Framework for Network Emulation and Multi-vehicle Algorithm Testing. In Proceedings of the ACM SIGCOMM 2025 Posters and Demos (SIGCOMM ’25).* DOI: [https://doi.org/10.1145/3744969.3748436](https://doi.org/10.1145/3744969.3748436)
+
+- ### **SBRC25 – UNetyEmu: Unity-based simulator for aerial and non-aerial vehicles with integrated network emulation**
+  
+  - [Documentation](SBRC25)
+  
+  - https://github.com/intrig-unicamp/UNetyEmu/tree/sbrc25
+  
+  - *Rodriguez Cesen, M.; Góes de Castro, A.; Santana, I.; Fontes, R. R.; R. Cesen, F.; Esteve Rothenberg, C. (2025). UNetyEmu: Unity-based simulator for aerial and non-aerial vehicles with integrated network emulation.In 43rd Brazilian Symposium on Computer Networks and Distributed Systems (SBRC 2025), Natal/RN, Brazil.* DOI: [https://doi.org/10.5753/sbrc_estendido.2025.7122](https://doi.org/10.5753/sbrc_estendido.2025.7122)
