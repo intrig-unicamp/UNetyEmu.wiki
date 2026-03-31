@@ -37,9 +37,3 @@ This wiki organizes the different branches of the project, each corresponding to
   - https://github.com/intrig-unicamp/UNetyEmu/tree/sbrc25
   
   - *Rodriguez Cesen, M.; Góes de Castro, A.; Santana, I.; Fontes, R. R.; R. Cesen, F.; Esteve Rothenberg, C. (2025). UNetyEmu: Unity-based simulator for aerial and non-aerial vehicles with integrated network emulation.In 43rd Brazilian Symposium on Computer Networks and Distributed Systems (SBRC 2025), Natal/RN, Brazil.* DOI: [https://doi.org/10.5753/sbrc_estendido.2025.7122](https://doi.org/10.5753/sbrc_estendido.2025.7122)
-
-
-
-- [[Branches/Main]]
-- [[Branches/Vision]]
-- [[Branches/Swarm]]
