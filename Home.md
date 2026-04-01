@@ -16,7 +16,7 @@ This wiki organizes the different branches of the project, each corresponding to
 
 - ### **AAMAS26 – Multi UAVs Preflight Planning in a Shared and Dynamic Airspace**  
   
-  - [Documentation](AAMAS26)
+  - [Documentation](AAMAS26-Home)
   
   - Repository: https://github.com/intrig-unicamp/UNetyEmu/tree/aamas26
 
