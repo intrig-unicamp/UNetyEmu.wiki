@@ -44,6 +44,12 @@ After running `launchDemo.sh`, two main windows will open:
   <img src="https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/demoLaunched.png" height="500" alt="demoLaunched.png">
 </p>
 
+**RViz2** typically displays only one `Image` when you open the layout (even if both images are saved in the **Displays**).
+
+Browse the list of **Displays** and identify which `Image` you are currently viewing (it could be just the RGB camera or just the depth camera). Click on the one you cannot see and remove it. Then, create a new visualization by clicking **Add / By display type** and search for `Image` in the `rviz_default_plugins` folder, then press **OK**.
+
+Now, in the **Displays**, locate the newly created Image, open its internal options, and locate **Topic**. Select the missing camera (it could be either `/drone003Camera_camera` or `/drone002Camera_depth_camera`). After that, you'll be able to view the output from both cameras at the same time in **RViz**, along with the point clouds from the 360-Lidar sensor.
+
 
 
 
