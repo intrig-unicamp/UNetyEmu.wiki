@@ -21,7 +21,7 @@ https://github.com/intrig-unicamp/UNetyEmu/tree/sbrc25
 
 | Page |
 |------|
-| [Repository Structure](SBRC25‐Repository‐Structure) | 
+| [Repository Structure](SBRC25-Repository-Structure) | 
 | [Basic Information](SBRC25-Basic-Information) | 
 | [Dependencies](SBRC25-Dependencies) | 
 | [Installation](SBRC25-Installation) |
