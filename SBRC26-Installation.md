@@ -239,4 +239,4 @@ Unity Hub requires a **Unity account** to install and run the editor. You can cr
 
 [↑ Back to top](#)
 
-The full installation is now complete. Proceed to [Minimum Test](SBRC26-Minimum-Test) to view the list of commands needed to enable communication and run the simulation.
+The full installation is now complete. Proceed to [Experiments](SBRC26-Experiments) to run the four interactive experiments.
