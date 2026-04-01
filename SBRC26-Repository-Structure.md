@@ -89,13 +89,13 @@ UNetyEmu-main/
 ## Key Directories Explained
 
 ### `UNetyEmuROS/Assets/Scripts/Components/Drone/Dynamic/`
-Contains `DroneDynamics.cs`, the core of the physically-grounded flight simulation. This is the script that applies independent forces per motor to Unity's `Rigidbody` via PhysX. See [g. System Architecture](g.-System-Architecture) for details.
+Contains `DroneDynamics.cs`, the core of the physically-grounded flight simulation. This is the script that applies independent forces per motor to Unity's `Rigidbody` via PhysX. See [System Architecture](SBRC26-System-Architecture) for details.
 
 ### `UNetyEmuROS/Assets/Scripts/ROS2/`
-Contains all publisher and subscriber components. Each script is a self-contained `MonoBehaviour` that registers its own ROS2 topic automatically when attached to a vehicle. See [h. ROS2 Interface](h.-ROS2-Interface) for the full topic reference.
+Contains all publisher and subscriber components. Each script is a self-contained `MonoBehaviour` that registers its own ROS2 topic automatically when attached to a vehicle. See [ROS2-Interface](SBRC26-ROS2-Interface) for the full topic reference.
 
 ### `ros2_ws/src/examplePackage/`
-Contains the Python ROS2 nodes used in the four demo experiments. Each node is executable independently with `ros2 run examplePackage <node_name> <vehicle_id>`. See [f. Experiments](f.-Experiments) for usage.
+Contains the Python ROS2 nodes used in the four demo experiments. Each node is executable independently with `ros2 run examplePackage <node_name> <vehicle_id>`. See [Experiments](SBRC26-Experiments) for usage.
 
 ### `missions/mission.json`
-Defines the step sequence for the autonomous delivery mission executed by Drone 1 in the demo. See [f. Experiments](f.-Experiments) for the full mission breakdown.
+Defines the step sequence for the autonomous delivery mission executed by Drone 1 in the demo. See [Experiments](SBRC26-Experiments) for the full mission breakdown.
