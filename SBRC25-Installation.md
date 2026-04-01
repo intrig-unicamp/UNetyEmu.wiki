@@ -1,1 +1,1 @@
-SBRC25 Installation
+[Wiki Documentation Home](Home) > [SBRC25 Home](SBRC25-Home) > Installation
