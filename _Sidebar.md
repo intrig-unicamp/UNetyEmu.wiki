@@ -8,7 +8,7 @@
 - [Repository Structure](SBRC26-Repository-Structure)
 - [Basic Information](SBRC26-Basic-Information)
 - [Dependencies](SBRC26-Dependencies)
-- [Installation](SBRC26-Installation
+- [Installation](SBRC26-Installation)
 - [Minimum Test](SBRC26-Minimum-Test)
 - [Experiments](SBRC26-Experiments)
 - [System Architecture](SBRC26-System-Architecture) 
