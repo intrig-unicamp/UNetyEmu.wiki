@@ -1,1 +1,1 @@
-AAMAS26 Basic Information
+[Wiki Documentation Home](Home) > [AAMAS26 Home](AAMAS26-Home) > Basic Information
