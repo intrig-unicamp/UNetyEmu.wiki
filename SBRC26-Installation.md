@@ -103,7 +103,7 @@ sudo apt update
 sudo apt install gnome-terminal python3-pip
 ```
 
-
+[↑ Back to top](#)
 
 
 
@@ -117,7 +117,7 @@ cd UNetyEmu
 
 Alternatively, download the [zipped project](https://github.com/intrig-unicamp/UNetyEmu/archive/refs/heads/main.zip) and navigate to the project's root folder `UNetyEmu-main/`.
 
-
+[↑ Back to top](#)
 
 
 
@@ -138,7 +138,7 @@ This installs: `ultralytics` (YOLOv8), `numpy`, and `readchar`.
 
 The installation is now complete for the quick demo. Proceed to [Minimum Test](SBRC26-Minimum-Test) to run `launchDemo.sh`.
 
-
+[↑ Back to top](#)
 
 
 ---
@@ -185,7 +185,7 @@ unityhub
 ```
 or launch from Applications menu.
 
-
+[↑ Back to top](#)
 
 
 
@@ -198,6 +198,8 @@ Unity Hub requires a **Unity account** to install and run the editor. You can cr
 2. If this is your first time in `Unity Hub`, you will probably see a recommendation to install the latest version of Unity that we don't need it, therefore, simply select `Skip installation`;
 
 3. Go to **Licenses** section and make sure you have [activated your license](https://support.unity.com/hc/en-us/articles/211438683-How-do-I-activate-my-license) to be able to install the correct version of the **Unity Editor** that **UNetyEmuROS** simulator requires.
+
+[↑ Back to top](#)
 
 
 
@@ -215,9 +217,7 @@ Unity Hub requires a **Unity account** to install and run the editor. You can cr
 
 5. Start the installation and wait for it to finish (it may take a few minutes).
 
-
-
-
+[↑ Back to top](#)
 
 
 
@@ -237,5 +237,6 @@ Unity Hub requires a **Unity account** to install and run the editor. You can cr
 > **Note:** The ROS-TCP-Connector package is already included in the Unity project's `Packages/` folder. No separate installation is needed.
 > In the top bar, you will find the `Robotics / ROS Settings` tab. Here, you can see the preconfigured protocol as **ROS2**, as well as the local **IP address** and the **port** used for communication.
 
+[↑ Back to top](#)
 
 The full installation is now complete. Proceed to [Minimum Test](SBRC26-Minimum-Test) to view the list of commands needed to enable communication and run the simulation.
