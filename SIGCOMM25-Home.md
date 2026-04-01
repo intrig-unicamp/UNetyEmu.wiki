@@ -20,7 +20,7 @@ https://github.com/intrig-unicamp/UNetyEmu/tree/sigcomm25
 
 | Page |
 |------|
-| [Repository Structure](SIGCOMM25‐Repository‐Structure) | 
+| [Repository Structure](SIGCOMM25-Repository-Structure) | 
 | [Basic Information](SIGCOMM25-Basic-Information) | 
 | [Dependencies](SIGCOMM25-Dependencies) | 
 | [Installation](SIGCOMM25-Installation) |
