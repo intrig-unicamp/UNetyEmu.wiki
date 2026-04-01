@@ -1,1 +1,0 @@
-AAMAS26-Minimum-test
