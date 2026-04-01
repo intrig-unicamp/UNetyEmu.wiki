@@ -2,7 +2,9 @@
 
 ## Running the Quick Demo
 
-Make sure you are in the project root directory (`UNetyEmu/`) and that all dependencies from [Dependencies](SBRC26-Dependencies) are installed.
+First, make sure that all [Dependencies](SBRC26-Dependencies) have been installed, and that you completed the [Installation](SBRC26-Installation) process correctly.
+
+After that, open a terminal, go to the project root directory `UNetyEmu`, and run the following:
 
 ```bash
 ./launchDemo.sh
