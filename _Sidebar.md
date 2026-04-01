@@ -4,11 +4,11 @@
 
 ### SBRC26
 
-- [Overview](SBRC26)
+- [Overview](SBRC26-Home)
 
 ### AAMAS26
 
-- [Overview](AAMAS26)
+- [Overview](AAMAS26-Home)
 - [Repository Structure](AAMAS26-Repository-Structure)
 - [Basic Information](AAMAS26-Basic-Information)
 - [Dependencies](AAMAS26-Dependencies)
@@ -17,7 +17,7 @@
 
 ### SIGCOMM25
 
-- [Overview](SIGCOMM25)
+- [Overview](SIGCOMM25-Home)
 - [Repository Structure](SIGCOMM25-Repository-Structure)
 - [Basic Information](SIGCOMM25-Basic-Information)
 - [Dependencies](SIGCOMM25-Dependencies)
