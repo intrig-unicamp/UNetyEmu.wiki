@@ -8,7 +8,7 @@ Follow these steps to run the full demo using the pre-built Unity executable. No
 
 ### Step 1 — Install ROS2 Humble
 
-If ROS2 Humble is not yet installed, follow the [official ROS2 installation guide](https://docs.ros.org/en/humble/Installation.html) or use the commands below:
+If ROS2 Humble is not yet installed, follow the [official ROS2 installation guide](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html) or use the commands below:
 
 ```bash
 sudo apt install software-properties-common
@@ -71,7 +71,7 @@ This installs: `ultralytics` (YOLOv8), `numpy`, and `readchar`.
 
 ---
 
-The installation is now complete for the quick demo. Proceed to [e. Minimum Test](e.-Minimum-Test) to run `launchDemo.sh`.
+The installation is now complete for the quick demo. Proceed to [Minimum Test](SBRC26-Minimum-Test) to run `launchDemo.sh`.
 
 ---
 
@@ -83,7 +83,7 @@ Follow the steps above, then complete the additional steps below to open and mod
 
 ### Step 5 — Install Unity Hub
 
-Download and install [Unity Hub](https://unity.com/download) for Linux:
+Download and install [Unity Hub](https://docs.unity.com/en-us/hub/install-hub-linux) for Linux:
 
 ```bash
 # Add Unity package repository
@@ -138,7 +138,7 @@ Once the project is open in Unity Editor:
    - **ROS Port:** `10000` (default for ROS-TCP-Endpoint)
 3. Press **Play** in Unity Editor to start the simulation
 
-> The ROS-TCP-Endpoint must be running on the ROS2 side before pressing Play. See [e. Minimum Test](e.-Minimum-Test) for the correct startup order.
+> The ROS-TCP-Endpoint must be running on the ROS2 side before pressing Play. See [Minimum Test](SBRC26-Minimum-Test) for the correct startup order.
 
 ---
 
