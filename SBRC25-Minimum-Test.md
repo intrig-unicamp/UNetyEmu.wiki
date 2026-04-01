@@ -1,1 +1,1 @@
-SBRC25 Minimum Test
+[Wiki Documentation Home](Home) > [SBRC25 Home](SBRC25-Home) > Minimum Test
