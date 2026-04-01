@@ -1,1 +1,78 @@
 [Wiki Documentation Home](Home) > [SBRC26 Home](SBRC26-Home) > Basic Information
+
+## Demo Scenario
+
+To validate both contributions of UNetyEmuROS, the demo uses an urban delivery scenario that simultaneously tests the flight dynamics engine and the ROS2 sensor integration. The scene represents a simple urban environment with roads, buildings, and trees, in which **4 ground vehicles** and **3 drones** of different types operate simultaneously within the same Unity scene.
+
+The first three ground vehicles are parked and remain stationary, using their dynamic components to interact with the scene (they respond physically to collisions). The fourth ground vehicle is teleoperated from ROS2 using keyboard inputs.
+
+---
+
+## Vehicle Configurations
+
+| Vehicle | Size | Sensor (Unity → ROS2) | Control (ROS2 → Unity) | ROS2 Topic |
+|---------|------|----------------------|------------------------|------------|
+| **Drone 1** | Medium | 360-LiDAR | `LoadMission()` | `PointCloud2` |
+| **Drone 2** | Large | Depth Camera | `SetTarget()` | `Image (32FC1)` |
+| **Drone 3** | Small | RGB Camera | Keyboard teleop | `Image (rgb8)` |
+| **Car 1** | Medium | GPS + IMU | Keyboard teleop | `NavSatFix, Imu` |
+
+### Drone 1 — Autonomous delivery with 360-LiDAR
+A medium-sized blue quadcopter that receives a complete mission plan via `LoadMission()` from a ROS2 node. The mission consists of: picking up a package, taking off, cruising through waypoints, landing at the delivery point, delivering the package, flying back, and landing at the origin. Payload pickup is the key physical demonstration: when the drone picks up the package, the increase in total mass reduces vertical acceleration, and the altitude PID compensates by increasing the throttle as an emergent behavior of the physical motor. Simultaneously, the LiDAR sensor publishes a `PointCloud2` stream visualized live in RViz2.
+
+### Drone 2 — Depth camera and position control
+A large, heavier green quadcopter that receives individual position targets via `SetTarget()` from a ROS2 terminal. Its greater mass results in a noticeably slower attitude response compared to the other drones, perceived as a more gradual turn between targets. Its depth camera streams `32FC1` frames in real time to RViz2.
+
+### Drone 3 — RGB camera, object detection, and teleoperation
+A small, lightweight brown quadcopter without a package-carrying mechanism, controlled through ROS2 using keyboard teleoperation. Its low mass gives it the highest acceleration response of the three drones. The RGB camera stream is processed by a YOLOv8 node trained on a custom dataset of 470 simulated images of trees and ground vehicles (mAP50 = 0.986 over 100 training epochs). Detection results are visualized in real-time.
+
+### Car 1 — Ground vehicle teleoperation
+A medium-sized blue truck equipped with GPS and IMU sensors publishing `sensor_msgs/NavSatFix` and `sensor_msgs/Imu` to ROS2. It is teleoperated in real-time via keyboard commands, demonstrating that the same sensor and control pipeline available for drones also applies to ground vehicles.
+
+---
+
+## Execution Modes
+
+| Mode | Description | Unity Editor required? |
+|------|-------------|----------------------|
+| **Quick demo** | Uses a pre-built Linux executable downloaded automatically on first run | No |
+| **Full project** | Opens the Unity project for editing and recompiling | Yes — Unity 2022.3.62f2 |
+
+---
+
+## Hardware Requirements
+
+| Component | Minimum | Recommended |
+|-----------|---------|-------------|
+| CPU | 4 cores | 8 cores |
+| RAM | 8 GB | 16 GB |
+| GPU | Integrated | Dedicated (NVIDIA or AMD) |
+| Disk | 5 GB free | 10 GB free |
+
+> A dedicated GPU is recommended for smooth rendering of the Unity scene with multiple active vehicles and sensors running concurrently.
+
+---
+
+## Operating System
+
+- **Ubuntu 22.04 LTS (Linux x86_64)**
+- `gnome-terminal` must be available, as `launchDemo.sh` uses it to open separate terminal windows.
+
+```bash
+sudo apt update
+sudo apt install gnome-terminal
+```
+
+---
+
+## In-Scene Keyboard Shortcuts (Unity)
+
+Once the Unity scene is running, press the **menu button** in the bottom-right corner of the Unity window to display available shortcuts. Key shortcuts include:
+
+| Key | Action |
+|-----|--------|
+| `C` | Cycle camera to the next vehicle |
+| `V` | Cycle camera to the previous vehicle |
+| Menu button | Show / hide the keyboard shortcut panel |
+
+Use `C` or `V` to switch the view to a specific drone or car before running the corresponding ROS2 experiment.
