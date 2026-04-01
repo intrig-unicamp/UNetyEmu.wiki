@@ -1,6 +1,6 @@
 [Wiki Documentation Home](Home) > [SBRC26 Home](SBRC26-Home) > Experiments
 
-This page describes the four interactive experiments available in the UNetyEmuROS demo. All experiments run with the demo already started via `./launchDemo.sh` (see [e. Minimum Test](e.-Minimum-Test)).
+This page describes the four interactive experiments available in the UNetyEmuROS demo. All experiments run with the demo already started via `./launchDemo.sh` (see [Minimum Test](SBRC26-Minimum-Test)).
 
 Before running any experiment, add ROS2 to your `.bashrc` so that RViz2 and `ros2 run` work in any terminal:
 
