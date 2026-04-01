@@ -33,9 +33,9 @@ After running `launchDemo.sh`, two main windows will open:
 
 **Unity window (right side of Figure below):**
 - The urban scene with 3 drones and 4 ground vehicles
-- All vehicles are idle, waiting for commands from ROS2
 - Click the **menu button** (bottom-right) to see available keyboard shortcuts
 - Use `C` / `V` keys to switch the camera between vehicles
+- All vehicles are idle, waiting for commands from ROS2
 
 **RViz2 window (left side of Figure below):**
 - The pre-configured layout shows panels for PointCloud2 (360-Lidar), Image (rgb8), and Image (32FC1)
