@@ -223,3 +223,4 @@ Unity Hub requires a **Unity account** to install and run the editor. You can cr
 > In the top bar, you will find the `Robotics / ROS Settings` tab. Here, you can see the preconfigured protocol as **ROS2**, as well as the local **IP address** and the **port** used for communication.
 
 
+The full installation is now complete. Proceed to [Minimum Test](SBRC26-Minimum-Test) to view the list of commands needed to enable communication and run the simulation.
