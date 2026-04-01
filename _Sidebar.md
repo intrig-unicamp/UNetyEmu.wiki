@@ -36,6 +36,6 @@
 - [Minimum-test](SBRC25-Minimum-test)
 - [Experiments](SBRC25-Experiments)
 
-### Videos and Tutorials
+### VIDEOS AND TUTORIALS
 
 - [Overview](Videos-and-Tutorials)
