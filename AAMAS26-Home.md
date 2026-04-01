@@ -25,7 +25,7 @@ https://github.com/amathsow/4DPlanning
 
 | Page |
 |------|
-| [Repository Structure](AAMAS26‐Repository‐Structure) 
+| [Repository Structure](AAMAS26-Repository-Structure) 
 | [Basic Information](AAMAS26-Basic-Information) | 
 | [Dependencies](AAMAS26-Dependencies) | 
 | [Installation](AAMAS26-Installation) |
