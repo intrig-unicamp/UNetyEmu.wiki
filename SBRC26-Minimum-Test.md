@@ -12,14 +12,20 @@ After that, open a terminal, go to the project root directory `UNetyEmu`, and ru
 
 This script will:
 
-1. **Build the ROS2 workspace** using `colcon build` (only on first run or after changes)
-2. **Open Terminal 1** — Downloads (on first run) and launches the pre-built Unity executable
-3. **Open Terminal 2** — Starts the ROS2–Unity TCP bridge (`ros-tcp-endpoint`)
+1. **Build the ROS2 workspace** — Runs `colcon build` inside `ros2_ws/` compiling both the `ROS-TCP-Endpoint` bridge and the `examplePackage` nodes.
+
+2. **Open Terminal 1** — Downloads (on first run) and launches the pre-built Unity executable, which will open the **SmallCity1** scene.
+
+3. **Open Terminal 2** — Starts the ROS2–Unity TCP bridge
+
 4. **Open Terminal 3** — Launches RViz2 with the pre-configured sensor visualization layout
 
 > **Note:** The first run will download the pre-built Unity binary automatically. Subsequent runs will skip the download and launch directly.
 
----
+
+
+
+
 
 ## What You Should See
 
