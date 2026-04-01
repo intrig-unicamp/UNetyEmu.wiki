@@ -1,1 +1,1 @@
-AAMAS26 Repository Structure
+[Wiki Documentation Home](Home) > [AAMAS26 Home](AAMAS26-Home) > Repository Structure
