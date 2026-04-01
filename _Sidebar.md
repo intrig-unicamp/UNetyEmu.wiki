@@ -9,7 +9,7 @@
 ### AAMAS26
 
 - [Overview](AAMAS26)
-- [Repository-Structure](AAMAS26-Repository-Structure)
+- [Repository Structure](AAMAS26-Repository-Structure)
 - [Basic Information](AAMAS26-Basic-Information)
 - [Dependencies](AAMAS26-Dependencies)
 - [Installation](AAMAS26-Installation)
@@ -18,7 +18,7 @@
 ### SIGCOMM25
 
 - [Overview](SIGCOMM25)
-- [Repository-Structure](SIGCOMM25-Repository-Structure)
+- [Repository Structure](SIGCOMM25-Repository-Structure)
 - [Basic Information](SIGCOMM25-Basic-Information)
 - [Dependencies](SIGCOMM25-Dependencies)
 - [Installation](SIGCOMM25-Installatio)
@@ -27,7 +27,7 @@
 ### SBRC25
 
 - [Overview](SBRC25-Home)
-- [Repository-Structure](SBRC25-Repository-Structure)
+- [Repository Structure](SBRC25-Repository-Structure)
 - [Basic Information](SBRC25-Basic-Information)
 - [Dependencies](SBRC25-Dependencies)
 - [Installation](SBRC25-Installation)
