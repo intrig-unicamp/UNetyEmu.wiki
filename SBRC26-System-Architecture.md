@@ -171,7 +171,7 @@ The connection address and port are configured in Unity's `ROSConnectionPrefab` 
 - Default IP: `127.0.0.1` (localhost)
 - Default port: `10000`
 
-For the full topic reference, see [h. ROS2 Interface](h.-ROS2-Interface).
+For the full topic reference, see [ROS2 Interface](SBRC26-ROS2-Interface).
 
 ---
 
