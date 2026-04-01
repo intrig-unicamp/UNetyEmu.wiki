@@ -5,7 +5,7 @@ On this page, you will find the following information:
 | Table of Contents |
 |------|
 | [Running the Quick Demo](#running-the-quick-demo) | 
-| [What You Should See](#what-you-should-see) | 
+| [What You Should See (Unity + RViz)](#what-you-should-see) | 
 | [Adding the visualization of both cameras in RViz](#adding-the-visualization-of-both-cameras-in-rviz) | 
 | [Verifying the ROS2 Connection](#verifying-the-ros2-connection) | 
 
@@ -39,7 +39,7 @@ This script will:
 
 
 
-## What You Should See
+## What You Should See (Unity + RViz)
 
 After running `launchDemo.sh`, two main windows will open:
 
