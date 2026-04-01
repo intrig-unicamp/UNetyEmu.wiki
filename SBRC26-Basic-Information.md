@@ -76,3 +76,44 @@ Once the Unity scene is running, press the **menu button** in the bottom-right c
 | Menu button | Show / hide the keyboard shortcut panel |
 
 Use `C` or `V` to switch the view to a specific drone or car before running the corresponding ROS2 experiment.
+
+
+
+
+
+
+
+
+---
+
+## Startup Order
+
+If you're going to run the project from the Unity Editor, we recommend starting the components in this order:
+
+1. Build the ROS2 workspace:
+
+```bash
+./buildWorkspace.sh
+```
+
+2. Start ROS-TCP-Endpoint
+
+```bash
+fuser -k $TCP_PORT/tcp || true
+source /opt/ros/humble/setup.bash
+source $PWD/$ROS_WS/install/setup.bash
+cd $PWD
+./runROS.sh;
+```
+
+3. Start Unity simulation: Press the **Play** button in `Unity Editor`.
+
+4. Start RViz2:
+
+```bash
+source /opt/ros/humble/setup.bash
+source $PWD/$ROS_WS/install/setup.bash
+cd $PWD/$ROS_WS
+source install/setup.bash;
+rviz2 -d ../$RVIZ_CONFIG;
+```
