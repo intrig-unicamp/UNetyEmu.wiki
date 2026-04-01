@@ -55,13 +55,13 @@ Only needed if you want to open, edit, or recompile the Unity scene.
 | Unity Editor | **2022.3.62f2** | Must be this exact version for compatibility |
 | ROS-TCP-Connector | Included in Unity packages | Unity-side TCP bridge package (already in the project) |
 
-> See [d. Installation](d.-Installation) for step-by-step instructions on installing Unity Hub and Unity Editor.
+> See [Installation](SBRC26-Installation) for step-by-step instructions on installing Unity Hub and Unity Editor.
 
 ---
 
 ## ROS2 Humble Installation
 
-If ROS2 Humble is not yet installed on your system, follow the official guide or use the step-by-step instructions in [d. Installation](d.-Installation).
+If ROS2 Humble is not yet installed on your system, follow the official guide or use the step-by-step instructions in [Installation](SBRC26-Installation).
 
 A quick reference:
 ```bash
