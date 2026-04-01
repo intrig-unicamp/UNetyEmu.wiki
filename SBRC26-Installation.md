@@ -217,47 +217,9 @@ Unity Hub requires a **Unity account** to install and run the editor. You can cr
 
 > If this is the first time you open a `Unity` project, you will notice that `Unity Editor` contains important toolbars and windows. On the left side is the `Hierarchy`, in the center are the `Scene` and `Game` windows, while on the right side is the `Inspector`. Also, at the bottom left are the `Project` folders, and to the right is the `Console` where messages will be displayed.
 
-4. In the `Project` window, find the `Assets / Scenes` folder and open scene “SmallCity1” by double-clicking.
-
-
-
-
-
+4. In the `Project` window, find the `Assets / Scenes` folder and open scene **SmallCity1** by double-clicking.
 
 > **Note:** The ROS-TCP-Connector package is already included in the Unity project's `Packages/` folder. No separate installation is needed.
+> In the top bar, you will find the `Robotics / ROS Settings` tab. Here, you can see the preconfigured protocol as **ROS2**, as well as the local **IP address** and the **port** used for communication.
 
 
-
-
-
-
-
-### Step 9 — Configure the ROS2 connection in Unity
-
-Once the project is open in Unity Editor:
-
-1. In the **Hierarchy**, find the `ROSConnectionPrefab` GameObject (or create one if missing)
-2. In the **Inspector**, set:
-   - **ROS IP Address:** `127.0.0.1` (localhost, or the IP of your ROS2 machine)
-   - **ROS Port:** `10000` (default for ROS-TCP-Endpoint)
-3. Press **Play** in Unity Editor to start the simulation
-
-> The ROS-TCP-Endpoint must be running on the ROS2 side before pressing Play. See [Minimum Test](SBRC26-Minimum-Test) for the correct startup order.
-
-
-
-
----
-
-## Startup Order (important)
-
-Always start the components in this order to avoid connection errors:
-
-```
-1. Start ROS-TCP-Endpoint   →   ./runROS.sh  (or connect.sh inside ros2_ws)
-2. Start Unity simulation   →   Press Play in Unity Editor, or run the pre-built executable
-3. Start RViz2              →   rviz2 -d rviz/UNetyEmuROS_sensors.rviz
-4. Run ROS2 experiment nodes →  ros2 run examplePackage <node> <vehicle_id>
-```
-
-If using `launchDemo.sh`, steps 1–3 are handled automatically.
