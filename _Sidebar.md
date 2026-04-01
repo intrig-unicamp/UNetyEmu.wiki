@@ -22,7 +22,6 @@
 - [Basic Information](SIGCOMM25-Basic-Information)
 - [Dependencies](SIGCOMM25-Dependencies)
 - [Installation](SIGCOMM25-Installatio)
-- [Minimum-test](SIGCOMM25-Minimum-test)
 - [Experiments](SIGCOMM25-Experiments)
 
 ### SBRC25
