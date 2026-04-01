@@ -25,6 +25,9 @@ https://github.com/intrig-unicamp/UNetyEmu/tree/sbrc25
 | [Basic Information](SBRC25-Basic-Information) | 
 | [Dependencies](SBRC25-Dependencies) | 
 | [Installation](SBRC25-Installation) |
+| [Download First and Second Scenarios](SBRC25‐Download‐First‐and‐Second‐Scenarios) | 
+| [Download Preconfigured Virtual Machines](SBRC25‐Download‐Preconfigured‐Virtual‐Machines) | 
+| [Minimum Test](SBRC25‐Minimum‐test) | 
 | [Experiments](SBRC25-Experiments)
 | [Videos and Tutorials](Videos-and-Tutorials) 
 
