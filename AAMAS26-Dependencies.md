@@ -1,1 +1,1 @@
-AAMAS26 Dependencies
+[Wiki Documentation Home](Home) > [AAMAS26 Home](AAMAS26-Home) > Dependencies
