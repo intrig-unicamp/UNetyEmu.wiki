@@ -2,7 +2,7 @@
 
 ## Running the Quick Demo
 
-Make sure you are in the project root directory (`UNetyEmu/`) and that all dependencies from [c. Dependencies](c.-Dependencies) are installed.
+Make sure you are in the project root directory (`UNetyEmu/`) and that all dependencies from [Dependencies](SBRC26-Dependencies) are installed.
 
 ```bash
 ./launchDemo.sh
@@ -51,7 +51,7 @@ You should see topics like:
 /parameter_events
 ```
 
-> Topics only appear when the corresponding sensor component is actively publishing. Run one of the experiments in [f. Experiments](f.-Experiments) to see the sensor topics appear.
+> Topics only appear when the corresponding sensor component is actively publishing. Run one of the experiments in [Experiments](SBRC26-Experiments) to see the sensor topics appear.
 
 You can also verify the TCP bridge is running:
 ```bash
@@ -67,7 +67,7 @@ The `ros_tcp_endpoint` node should be listed.
 | Problem | Likely cause | Solution |
 |---------|-------------|----------|
 | Unity window does not open | Download failed or missing permissions | Run `python3 loadUNetyEmu.py` manually and check for errors |
-| RViz2 shows "No data" | Experiment not started yet | Run one of the experiments from [f. Experiments](f.-Experiments) |
+| RViz2 shows "No data" | Experiment not started yet | Run one of the experiments from [Experiments](SBRC26-Experiments) |
 | `ros2 topic list` shows nothing | Bridge not connected | Ensure Unity is running before or at the same time as the bridge; check Terminal 2 for errors |
 | `gnome-terminal: command not found` | Missing dependency | Run `sudo apt install gnome-terminal` |
 | Python node not found | Workspace not built | Run `./buildWorkspace.sh` manually, then `source ros2_ws/install/setup.bash` |
@@ -77,4 +77,4 @@ The `ros_tcp_endpoint` node should be listed.
 
 ## Next Steps
 
-Once the demo is running, proceed to [f. Experiments](f.-Experiments) to run the four interactive experiments.
+Once the demo is running, proceed to [Experiments](SBRC26-Experiments) to run the four interactive experiments.
