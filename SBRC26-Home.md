@@ -29,7 +29,7 @@ https://github.com/intrig-unicamp/UNetyEmu/
 | [Dependencies](SBRC26-Dependencies) | 
 | [Installation](SBRC26-Installation) |
 | [Minimum Test](SBRC26-Minimum-Test) | 
-| [Experiments](SBRC26-Experiments)
+| [Experiments](SBRC26-Experiments) |
 | [System Architecture](SBRC26-System-Architecture) | 
 | [ROS2 Interface](SBRC26-ROS2-Interface) | 
 
