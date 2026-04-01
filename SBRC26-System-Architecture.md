@@ -1,1 +1,1 @@
-SBRC26 System Architecture
+[Wiki Documentation Home](Home) > [SBRC26 Home](SBRC26-Home) > System Architecture
