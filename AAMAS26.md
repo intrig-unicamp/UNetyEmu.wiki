@@ -1,4 +1,4 @@
-[Wiki Documentation](Home) > AAMAS26
+[Wiki Documentation Home](Home) > AAMAS26 Home
 
 # Multi UAVs Preflight Planning in a Shared and Dynamic Airspace
 
