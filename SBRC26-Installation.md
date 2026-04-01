@@ -1,5 +1,20 @@
 [Wiki Documentation Home](Home) > [SBRC26 Home](SBRC26-Home) > Installation
 
+On this page, you will find the following information:
+
+| Table of Contents |
+|------|
+| [1. Quick Demo Installation (no Unity Editor required)](#quick-demo-installation-no-unity-editor-required) | 
+| [1.1. Step 1 — Install ROS2 Humble](#step-1--install-ros2-humble) | 
+| [1.2. Step 1 — Install gnome-terminal and pip](step-2--install-gnome-terminal-and-pip) | 
+| [1.3. Step 3 — Clone the repository](#step-3--clone-the-repository) | 
+| [1.4. Step 4 — Install Python libraries](#step-4--install-python-libraries) | 
+| [2. Full Project Installation (with Unity Editor)](#full-project-installation-with-unity-editor) | 
+| [2.1. Step 5 — Install Unity Hub](#step-5--install-unity-hub) | 
+| [2.2. Step 6 — Creating a new user and activating the license](#step-6--creating-a-new-user-and-activating-the-license) | 
+| [2.3. Step 7 — Install Unity Editor 2022.3.62f2](#step-7--install-unity-editor-2022362f2) | 
+| [2.4. Step 8 — Open the Unity project](#step-8--open-the-unity-project) | 
+
 ## Quick Demo Installation (no Unity Editor required)
 
 Follow these steps to run the demo using the pre-built Unity executable. *No Unity installation is needed*.
