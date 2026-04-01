@@ -19,19 +19,20 @@ We present UNetyEmuROS, a Unity-based multi-vehicle simulator that extends our p
 https://github.com/intrig-unicamp/UNetyEmu/
 
 
-<!--
+
 ## Wiki Documentation
 
 | Page |
 |------|
-| [Repository Structure](SBRC26‐Repository‐Structure) | 
+| [Repository Structure](SBRC26-Repository-Structure) | 
 | [Basic Information](SBRC26-Basic-Information) | 
 | [Dependencies](SBRC26-Dependencies) | 
 | [Installation](SBRC26-Installation) |
-| [Minimum Test](SBRC26‐Minimum‐test) | 
+| [Minimum Test](SBRC26-Minimum-Test) | 
 | [Experiments](SBRC26-Experiments)
-| [Videos and Tutorials](Videos-and-Tutorials) 
--->
+| [System Architecture](SBRC26-System-Architecture) | 
+| [ROS2 Interface](SBRC26-ROS2-Interface) | 
+
 
 
 ## License
