@@ -1,5 +1,17 @@
 [Wiki Documentation Home](Home) > [SBRC26 Home](SBRC26-Home) > Minimum Test
 
+On this page, you will find the following information:
+
+| Table of Contents |
+|------|
+| [Running the Quick Demo](#running-the-quick-demo) | 
+| [What You Should See](#what-you-should-see) | 
+| [Adding the visualization of both cameras in RViz](#adding-the-visualization-of-both-cameras-in-rviz) | 
+| [Verifying the ROS2 Connection](#verifying-the-ros2-connection) | 
+
+
+
+
 ## Running the Quick Demo
 
 First, make sure that all [Dependencies](SBRC26-Dependencies) have been installed, and that you completed the [Installation](SBRC26-Installation) process correctly.
@@ -22,7 +34,7 @@ This script will:
 
 > **Note:** The first run will download the pre-built Unity binary automatically. Subsequent runs will skip the download and launch directly.
 
-
+[↑ Back to top](#)
 
 
 
@@ -44,11 +56,20 @@ After running `launchDemo.sh`, two main windows will open:
   <img src="https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/demoLaunched.png" height="500" alt="demoLaunched.png">
 </p>
 
+[↑ Back to top](#)
+
+
+
+
+## Adding the visualization of both cameras in RViz
+
 **RViz2** typically displays only one `Image` when you open the layout (even if both images are saved in the **Displays**).
 
 Browse the list of **Displays** and identify which `Image` you are currently viewing (it could be just the RGB camera or just the depth camera). Click on the one you cannot see and remove it. Then, create a new visualization by clicking **Add / By display type** and search for `Image` in the `rviz_default_plugins` folder, then press **OK**.
 
 Now, in the **Displays**, locate the newly created Image, open its internal options, and locate **Topic**. Select the missing camera (it could be either `/drone003Camera_camera` or `/drone002Camera_depth_camera`). After that, you'll be able to view the output from both cameras at the same time in **RViz**, along with the point clouds from the 360-Lidar sensor.
+
+[↑ Back to top](#)
 
 
 
@@ -88,7 +109,7 @@ ros2 node list
 
 The `ros_tcp_endpoint` node should be listed.
 
-
+[↑ Back to top](#)
 
 
 
