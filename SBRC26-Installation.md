@@ -2,47 +2,95 @@
 
 ## Quick Demo Installation (no Unity Editor required)
 
-Follow these steps to run the full demo using the pre-built Unity executable. No Unity installation is needed.
-
----
+Follow these steps to run the demo using the pre-built Unity executable. *No Unity installation is needed*.
 
 ### Step 1 — Install ROS2 Humble
 
-If ROS2 Humble is not yet installed, follow the [official ROS2 installation guide](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html) or use the commands below:
+If ROS2 Humble is not yet installed, follow the [Official ROS2 Installation Guide](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html) or use the commands below.
+
+1. Set locale:
+
+```bash
+locale  # check for UTF-8
+
+sudo apt update && sudo apt install locales
+sudo locale-gen en_US en_US.UTF-8
+sudo update-locale LC_ALL=en_US.UTF-8 LANG=en_US.UTF-8
+export LANG=en_US.UTF-8
+
+locale  # verify settings
+```
+
+2. Setup Sources — Enable the Ubuntu Universe repository:
 
 ```bash
 sudo apt install software-properties-common
 sudo add-apt-repository universe
-sudo apt update && sudo apt install curl -y
-sudo curl -sSL https://raw.githubusercontent.com/ros/rosdistro/master/ros.key \
-    -o /usr/share/keyrings/ros-archive-keyring.gpg
-echo "deb [arch=$(dpkg --print-architecture) \
-    signed-by=/usr/share/keyrings/ros-archive-keyring.gpg] \
-    http://packages.ros.org/ros2/ubuntu \
-    $(. /etc/os-release && echo $UBUNTU_CODENAME) main" \
-    | sudo tee /etc/apt/sources.list.d/ros2.list > /dev/null
-sudo apt update
-sudo apt install ros-humble-desktop python3-colcon-common-extensions
 ```
 
-Add ROS2 to your shell permanently:
+3. Setup Sources — Install the ros2-apt-source:
+
+```bash
+sudo apt update && sudo apt install curl -y
+export ROS_APT_SOURCE_VERSION=$(curl -s https://api.github.com/repos/ros-infrastructure/ros-apt-source/releases/latest | grep -F "tag_name" | awk -F'"' '{print $4}')
+curl -L -o /tmp/ros2-apt-source.deb "https://github.com/ros-infrastructure/ros-apt-source/releases/download/${ROS_APT_SOURCE_VERSION}/ros2-apt-source_${ROS_APT_SOURCE_VERSION}.$(. /etc/os-release && echo ${UBUNTU_CODENAME:-${VERSION_CODENAME}})_all.deb"
+sudo dpkg -i /tmp/ros2-apt-source.deb
+```
+
+4. Install ROS2 packages — Update apt repository:
+
+```bash
+sudo apt update
+sudo apt upgrade
+```
+
+5. Install ROS2 packages — Desktop Install (this includes RViz2):
+
+```bash
+sudo apt install ros-humble-desktop
+```
+
+6. Install ROS2 packages — ROS-Base Install:
+
+```bash
+sudo apt install ros-humble-ros-base
+```
+
+7. Install ROS2 packages — Development tools:
+
+```bash
+sudo apt install ros-dev-tools
+```
+
+8. Environment setup:
+
+```bash
+source /opt/ros/humble/setup.bash
+```
+
+9. Add ROS2 to your shell permanently:
 ```bash
 echo "source /opt/ros/humble/setup.bash" >> ~/.bashrc
 source ~/.bashrc
 ```
 
----
+
+
+
 
 ### Step 2 — Install gnome-terminal and pip
 
-`launchDemo.sh` uses `gnome-terminal` to open separate windows for Unity, the ROS2 bridge, and RViz2.
+`./launchDemo.sh` uses `gnome-terminal` to open separate windows for Unity, the ROS2 bridge, and RViz2. Then, install these packages with the following command:
 
 ```bash
 sudo apt update
 sudo apt install gnome-terminal python3-pip
 ```
 
----
+
+
+
+
 
 ### Step 3 — Clone the repository
 
@@ -51,9 +99,12 @@ git clone https://github.com/intrig-unicamp/UNetyEmu.git
 cd UNetyEmu
 ```
 
-Alternatively, download the [zipped project](https://github.com/intrig-unicamp/UNetyEmu/archive/refs/heads/main.zip) and navigate to `UNetyEmu-main/`.
+Alternatively, download the [zipped project](https://github.com/intrig-unicamp/UNetyEmu/archive/refs/heads/main.zip) and navigate to the project's root folder `UNetyEmu-main/`.
 
----
+
+
+
+
 
 ### Step 4 — Install Python libraries
 
@@ -68,8 +119,6 @@ This installs: `ultralytics` (YOLOv8), `numpy`, and `readchar`.
 > echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.bashrc
 > source ~/.bashrc
 > ```
-
----
 
 The installation is now complete for the quick demo. Proceed to [Minimum Test](SBRC26-Minimum-Test) to run `launchDemo.sh`.
 
