@@ -69,6 +69,7 @@ source /opt/ros/humble/setup.bash
 ```
 
 9. Add ROS2 to your shell permanently:
+
 ```bash
 echo "source /opt/ros/humble/setup.bash" >> ~/.bashrc
 source ~/.bashrc
@@ -122,62 +123,116 @@ This installs: `ultralytics` (YOLOv8), `numpy`, and `readchar`.
 
 The installation is now complete for the quick demo. Proceed to [Minimum Test](SBRC26-Minimum-Test) to run `launchDemo.sh`.
 
+
+
+
 ---
 
 ## Full Project Installation (with Unity Editor)
 
 Follow the steps above, then complete the additional steps below to open and modify the Unity project.
 
----
-
 ### Step 5 — Install Unity Hub
 
-Download and install [Unity Hub](https://docs.unity.com/en-us/hub/install-hub-linux) for Linux:
+Follow the [Official Unity Hub Installation Guide for Linux](https://docs.unity.com/en-us/hub/install-hub-linux) or use the commands below.
+
+1. Install dependencies:
 
 ```bash
-# Add Unity package repository
-wget -qO - https://hub.unity3d.com/linux/keys/unity.asc \
-    | gpg --dearmor | sudo tee /usr/share/keyrings/Unity_Technologies_ApS.gpg > /dev/null
-sudo sh -c 'echo "deb [signed-by=/usr/share/keyrings/Unity_Technologies_ApS.gpg] \
-    https://hub.unity3d.com/linux/repos/deb stable main" \
-    > /etc/apt/sources.list.d/unityhub.list'
+sudo apt update
+sudo apt install curl
+```
+
+2. Add the public signing key:
+
+```bash
+sudo install -d /etc/apt/keyrings
+curl -fsSL https://hub.unity3d.com/linux/keys/public | sudo gpg --dearmor -o /etc/apt/keyrings/unityhub.gpg
+```
+
+3. Add the Unity Hub repository:
+
+```bash
+echo "deb [arch=amd64 signed-by=/etc/apt/keyrings/unityhub.gpg] https://hub.unity3d.com/linux/repos/deb stable main" | sudo tee /etc/apt/sources.list.d/unityhub.list
+```
+
+4. Install Unity Hub:
+
+```bash
 sudo apt update
 sudo apt install unityhub
 ```
 
-Launch Unity Hub:
+5. Launch Unity Hub:
+
 ```bash
 unityhub
 ```
+or launch from Applications menu.
 
----
 
-### Step 6 — Install Unity Editor 2022.3.62f2
+
+
+
+### Step 6 — Creating a new user and activating the license
+
+Unity Hub requires a **Unity account** to install and run the editor. You can create a free Unity Personal license during the first login. If you already have an account, **Sign in** and proceed to Step 7.
+
+1. Click the **Create account** button in the **Unity Hub** welcome screen and continue with the account creation process. If you encounter any issues, you can refer to the [Unity documentation](https://docs.unity.com/en-us/cloud/accounts/create-account). After that, go back to **Unity Hub** and **Sign in** with your account.
+
+2. If this is your first time in `Unity Hub`, you will probably see a recommendation to install the latest version of Unity that we don't need it, therefore, simply select `Skip installation`;
+
+3. Go to **Licenses** section and make sure you have [activated your license](https://support.unity.com/hc/en-us/articles/211438683-How-do-I-activate-my-license) to be able to install the correct version of the **Unity Editor** that **UNetyEmuROS** simulator requires.
+
+
+
+### Step 7 — Install Unity Editor 2022.3.62f2
 
 > **Important:** Use exactly version **2022.3.62f2**. Other versions may be incompatible with the project packages.
 
-1. Open Unity Hub → **Installs** → **Install Editor**
-2. Search for version `2022.3.62f2` (use the archive tab if not listed)
-3. Install with the **Linux Build Support** module
+1. In Unity Hub, go to **Installs** → **Install Editor** → **Archive** tab.
 
-Alternatively, install from the command line:
-```bash
-unityhub --headless install --version 2022.3.62f2 --changeset <changeset_id>
-```
+2. In the section that says *Visit our download archive*, open the **download archive** link.
 
----
+3. A window should have opened in your default browser at: https://unity.com/releases/editor/archive. Navigate to the year **2022** and look for version **2022.3.62f2**. Click the **Install** button, and you will be redirected to Unity Hub.
 
-### Step 7 — Open the Unity project
+4. You only need to add the **Linux Build Support** module to be able to download the project's executable files.
 
-1. Open Unity Hub → **Projects** → **Open**
-2. Navigate to `UNetyEmu/UNetyEmuROS/` and select that folder
-3. Unity will import all packages automatically on first open (this may take several minutes)
+5. Start the installation and wait for it to finish (it may take a few minutes).
+
+
+
+
+
+
+
+
+### Step 8 — Open the Unity project
+
+1. In Unity Hub, go to **Projects** → **Add** → **Add project from disk**.
+
+2. Navigate to `UNetyEmu/UNetyEmuROS/` and select that folder.
+
+3. Unity will import all packages automatically on first open (this may take a few minutes)
+
+> If this is the first time you open a `Unity` project, you will notice that `Unity Editor` contains important toolbars and windows. On the left side is the `Hierarchy`, in the center are the `Scene` and `Game` windows, while on the right side is the `Inspector`. Also, at the bottom left are the `Project` folders, and to the right is the `Console` where messages will be displayed.
+
+4. In the `Project` window, find the `Assets / Scenes` folder and open scene “SmallCity1” by double-clicking.
+
+
+
+
+
 
 > **Note:** The ROS-TCP-Connector package is already included in the Unity project's `Packages/` folder. No separate installation is needed.
 
----
 
-### Step 8 — Configure the ROS2 connection in Unity
+
+
+
+
+
+### Step 9 — Configure the ROS2 connection in Unity
 
 Once the project is open in Unity Editor:
 
@@ -188,6 +243,9 @@ Once the project is open in Unity Editor:
 3. Press **Play** in Unity Editor to start the simulation
 
 > The ROS-TCP-Endpoint must be running on the ROS2 side before pressing Play. See [Minimum Test](SBRC26-Minimum-Test) for the correct startup order.
+
+
+
 
 ---
 
