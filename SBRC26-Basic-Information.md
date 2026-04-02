@@ -144,7 +144,7 @@ cd $PWD
 ./runROS.sh;
 ```
 
-3a. If you want to use the **Pre-built Unity executable** file, run the following:
+&nbsp;3a. If you want to use the **Pre-built Unity executable** file, run the following:
 
 ```bash
 python3 loadUNetyEmu.py;
