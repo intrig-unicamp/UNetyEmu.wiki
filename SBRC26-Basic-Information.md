@@ -26,11 +26,12 @@ On this page, you will find the following information:
 
 ## Demo Scenario
 
-To validate both contributions of UNetyEmuROS, the demo uses an urban delivery scenario that simultaneously tests the flight dynamics engine and the ROS2 sensor integration. The scene represents a simple urban environment with roads, buildings, and trees, in which **4 ground vehicles** and **3 drones** of different types operate simultaneously within the same Unity scene.
+To validate both contributions from UNetyEmuROS, we designed an urban delivery scenario that simultaneously tests the flight dynamics engine and the ROS2 sensor integration. The scene represents a simple urban environment with roads, buildings, and trees, in which **4 ground vehicles and 3 drones** of different types operate simultaneously within the same Unity scene. 
 
-The first three ground vehicles are parked and remain stationary, using their dynamic components to interact with the scene (they respond physically to collisions). The fourth ground vehicle is teleoperated from ROS2 using keyboard inputs.
+The first ground vehicle is teleoperated from ROS2 using keyboard inputs. The other three ground vehicles are parked and remain stationary, using their dynamic components to interact with the scene (they respond physically to collisions).
 
 [↑ Back to top](#)
+
 
 
 
