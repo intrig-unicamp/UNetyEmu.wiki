@@ -120,6 +120,5 @@ The `ros_tcp_endpoint` node should be listed.
 
 
 
-## Next Steps
 
 Once the demo is running, proceed to [Experiments](SBRC26-Experiments) to run the four interactive experiments.
