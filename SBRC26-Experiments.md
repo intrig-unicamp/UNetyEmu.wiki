@@ -5,10 +5,25 @@ On this page, you will find the following information:
 | Table of Contents |
 |------|
 | [Adding ROS2 to your `.bashrc`](#operating-system) |
-| [Experiment 1 — Autonomous Delivery with 360-LiDAR (Drone 1)](#operating-system) |
+| [Experiment 1 — Autonomous Delivery with 360-LiDAR (Drone 1)]() |
 | [What happens]() |
 | [How to run]() |
-| []() |
+| [What to observe]() |
+| [Experiment 2 — Depth Camera and Position Control (Drone 2)]() |
+| [What happens]() |
+| [How to run]() |
+| [What to observe]() |
+| [Experiment 3 — RGB Camera, Object Detection, and Teleoperation (Drone 3)]() |
+| [What happens]() |
+| [How to run]() |
+| [What to observe]() |
+| [Experiment 4 — Ground Vehicle Teleoperation (Car 1)]() |
+| [What happens]() |
+| [How to run]() |
+| [What to observe]() |
+| [Running Multiple Experiments Simultaneously]() |
+
+
 
 
 ## Adding ROS2 to your `.bashrc`
@@ -21,6 +36,8 @@ First, add ROS2 to your `.bashrc` so that **RViz2** works in any terminal:
 echo "source /opt/ros/humble/setup.bash" >> ~/.bashrc
 source ~/.bashrc
 ```
+
+[↑ Back to top](#)
 
 
 
@@ -60,10 +77,12 @@ ros2 run examplePackage missionPublisher drone001Lidar
 
 > **Important:** Run this command **only once** during a session. The mission will start automatically after a 1-second delay for topic discovery.
 
-### What to observe in RViz2
+### What to observe
 
 The `PointCloud2` panel in RViz2 shows the 360-LiDAR point cloud updating in real time as the drone flies through the urban scene. Buildings, trees, and ground vehicles appear as point clusters at their respective distances from the sensor.
 
+
+[↑ Back to top](#)
 
 
 
@@ -111,7 +130,7 @@ Enter waypoints as 5 space-separated numbers:
 
 > **Note on coordinate system:** In Unity, Y is altitude (up), X is longitude (right), Z is latitude (forward). The coordinate origin is the initial spawn point of the scene.
 
-### What to observe in RViz2
+### What to observe
 
 The `Image (32FC1)` panel shows the depth camera stream in real time. Closer objects appear darker (lower depth value), farther objects appear lighter. The image updates at 10 fps.
 
@@ -119,7 +138,13 @@ To display the depth camera in RViz2 (if not already showing):
 1. In RViz2, click **Add** → **By topic** → select `/drone002Camera_depth_camera`
 2. Set **Image Transport** to `raw`
 
----
+
+[↑ Back to top](#)
+
+
+
+
+
 
 ## Experiment 3 — RGB Camera, Object Detection, and Teleoperation (Drone 3)
 
@@ -176,7 +201,12 @@ A window will open showing the RGB camera feed with bounding boxes drawn around 
 - Detection runs in real time on the live camera feed at 10 fps
 - Fly Drone 3 toward trees and parked vehicles to observe detection accuracy
 
----
+
+
+[↑ Back to top](#)
+
+
+
 
 ## Experiment 4 — Ground Vehicle Teleoperation (Car 1)
 
@@ -223,27 +253,37 @@ ros2 topic echo /car001_GPS
 ros2 topic echo /car001_IMU
 ```
 
----
+[↑ Back to top](#)
+
+
+
+
 
 ## Running Multiple Experiments Simultaneously
 
 All four experiments can run at the same time. Each vehicle has its own independent ROS2 topic namespace derived from its `GameObject` name, so there are no conflicts:
 
 ```bash
-# Terminal A: Drone 1 mission
+# Terminal 1: Drone 1 mission
 ros2 run examplePackage missionPublisher drone001Lidar
-
-# Terminal B: Drone 2 waypoints
-ros2 run examplePackage waypointPublisher drone002Camera
-
-# Terminal C: Drone 3 teleoperation
-ros2 run examplePackage droneKeyboardControl drone003Camera
-
-# Terminal D: Drone 3 YOLO detection
-ros2 run examplePackage yolo_detector drone003Camera
-
-# Terminal E: Car 1 teleoperation
-ros2 run examplePackage carKeyboardControl car001
 ```
 
-All vehicles, sensors, and control loops operate concurrently within the same Unity scene.
+```bash
+# Terminal 2: Drone 2 waypoints
+ros2 run examplePackage waypointPublisher drone002Camera
+```
+
+```bash
+# Terminal 3: Drone 3 teleoperation
+ros2 run examplePackage droneKeyboardControl drone003Camera
+```
+
+```bash
+# Terminal 4: Drone 3 YOLO detection
+ros2 run examplePackage yolo_detector drone003Camera
+```
+
+```bash
+# Terminal 5: Car 1 teleoperation
+ros2 run examplePackage carKeyboardControl car001
+```
