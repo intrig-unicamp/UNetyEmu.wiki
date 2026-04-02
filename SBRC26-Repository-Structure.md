@@ -4,33 +4,34 @@ This page describes the file and folder layout of the UNetyEmuROS project.
 
 ```
 UNetyEmu-main/
-├── UNetyEmuROS/                                  # Unity project root
+├── UNetyEmuROS/                                           # Unity project root
 │   └── Assets/Scripts/
-│       ├── CameraView/                           # Follow camera and HUD scripts
-│       ├── Classes/                              # Shared utility classes (PID, VectorPID, RatePD, SetLogs)
+│       ├── CameraView/                                    # Follow camera and HUD scripts
+│       ├── Classes/                                       # Shared utility classes (PID, VectorPID, RatePD, SetLogs)
 │       ├── Components/
 │       │   ├── Car/
 │       │   │   ├── Dynamic/
-│       │   │   │   └── CarDynamics.cs            # Wheel forces and steering physics
+│       │   │   │   └── CarDynamics.cs                     # Wheel forces and steering physics
 │       │   │   ├── Inputs/
-│       │   │   │   └── MoveCarKeyboard.cs        # Manual car control from Unity keyboard
+│       │   │   │   └── MoveCarKeyboard.cs                 # Manual car control from Unity keyboard
 │       │   │   └── SaveLogs/
-│       │   │       └── SaveCarLogs.cs            # CSV telemetry logging for cars
+│       │   │       └── SaveCarLogs.cs                     # CSV telemetry logging for cars
 │       │   └── Drone/
-│       │       ├── Actuator/                     ← Visual and mechanical actuators
-│       │       │   ├── DronePickUpPackage.cs     # Animates the gripping arm mechanism
-│       │       │   └── DronePropellersRotation.cs # Rotates propellers proportional to motor force
-│       │       ├── Controller/                   ← Layer 2 and Layer 3
-│       │       │   ├── DroneStabilizationController.cs  # PID/Rate-PD attitude control (Layer 2)
+│       │       ├── Actuator/                              ← Visual and mechanical actuators
+│       │       │   ├── DronePickUpPackage.cs              # Animates the gripping arm mechanism
+│       │       │   └── DronePropellersRotation.cs         # Rotates propellers proportional to motor force
+│       │       ├── Controller/                            ← Layer 2 and Layer 3
+│       │       │   ├── DroneStabilizationController.cs    # PID/Rate-PD attitude control (Layer 2)
 │       │       │   └── DronePositionVelocityController.cs # Cascaded PID + Pure Pursuit (Layer 3)
-│       │       ├── Dynamic/                      ← KEY CONTRIBUTION 1
-│       │       │   └── DroneDynamics.cs          # Per-motor physics via PhysX (Layer 1)
+│       │       ├── Dynamic/                         ← KEY CONTRIBUTION 1
+│       │       │   └── DroneDynamics.cs                   # Per-motor physics via PhysX (Layer 1)
 │       │       ├── EnergyConsumption/
 │       │       │   └── DroneEnergyConsumption.cs # Actuator disk power model
 │       │       ├── Inputs/
 │       │       │   ├── DroneControlInputs.cs     # Central command bus (throttle/pitch/roll/yaw)
 │       │       │   ├── DroneSetTarget.cs         # Waypoint data structure
 │       │       │   └── MoveDroneKeyboard.cs      # Manual drone control from Unity keyboard
+│       │       │   └── MoveDroneKeyboardWithPackage
 │       │       ├── Interaction/
 │       │       │   └── AttachObject.cs           # FixedJoint payload coupling
 │       │       ├── Planning/
