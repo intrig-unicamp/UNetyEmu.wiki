@@ -4,8 +4,8 @@ On this page, you will find the following information:
 
 | Table of Contents |
 |------|
-| [Full UNetyEmuROS Repository structure](#running-the-quick-demo) | 
-| [Key Directories Explained](#running-the-quick-demo) | 
+| [Full UNetyEmuROS Repository structure](#full-unetyemuros-repository-structure) | 
+| [Key Directories Explained](#key-directories-explained) | 
 
 
 
@@ -86,18 +86,18 @@ UNetyEmu-main/
 │   │           ├── missionPublisher.py                    # Send JSON mission plan to drone
 │   │           ├── waypointPublisher.py                   # Send individual waypoints interactively
 │   │           └── missions/
-│   │               └── mission.json                       # Mission definition for the demo delivery scenario
+│   │               └── mission.json                       # Mission definition for the delivery scenario
 │   ├── config/
-│   │   └── unity_ros2_visualTest.rviz                     # RViz2 configuration for sensor visualization
+│   │   └── unity_ros2_visualTest.rviz                     # RViz2 config for testing the sensor visualization
 │   └── connect.sh                                         # Sources ROS2 setup and launches ros_tcp_endpoint
 │
 ├── rviz/
 │   └── UNetyEmuROS_sensors.rviz                           # RViz2 config with all sensor topics pre-loaded
 │
-├── launchDemo.sh                                          # Launches the complete demo (3 terminals)
+├── launchDemo.sh                                          # Launches the complete demo with the pre-built Unity executable (3 terminals)
 ├── runROS.sh                                              # Starts the ROS2–Unity TCP bridge only
 ├── buildWorkspace.sh                                      # Builds the ROS2 workspace with colcon
-├── requirements.txt                                       # Python dependencies (ultralytics, readchar, numpy)
+├── requirements.txt                                       # To install the Python dependencies (ultralytics, readchar, numpy)
 └── loadUNetyEmu.py                                        # Downloads and launches the pre-built Unity executable
 ```
 
@@ -110,14 +110,13 @@ UNetyEmu-main/
 ## Key Directories Explained
 
 ### `UNetyEmuROS/Assets/Scripts/Components/Drone/Dynamic/`
-Contains `DroneDynamics.cs`, the core of the physically-grounded flight simulation. This is the script that applies independent forces per motor to Unity's `Rigidbody` via PhysX. See [System Architecture](SBRC26-System-Architecture) for details.
+Contains `DroneDynamics.cs`, the core of the physically-grounded flight simulation. This is the script that applies independent forces per motor to Unity's `Rigidbody` via PhysX. See [System Architecture](SBRC26-System-Architecture) for more details.
 
 ### `UNetyEmuROS/Assets/Scripts/ROS2/`
 Contains all publisher and subscriber components. Each script is a self-contained `MonoBehaviour` that registers its own ROS2 topic automatically when attached to a vehicle. See [ROS2-Interface](SBRC26-ROS2-Interface) for the full topic reference.
 
 ### `ros2_ws/src/examplePackage/`
-Contains the Python ROS2 nodes used in the four demo experiments. Each node is executable independently with `ros2 run examplePackage <node_name> <vehicle_id>`. See [Experiments](SBRC26-Experiments) for usage.
+Contains the Python ROS2 nodes used in the demo experiments. Each node is executable independently with `ros2 run examplePackage <node_name> <vehicle_id>`. See [Experiments](SBRC26-Experiments) for usage.
 
 ### `missions/mission.json`
-Defines the step sequence for the autonomous delivery mission executed by Drone 1 in the demo. See [Experiments](SBRC26-Experiments) for the full mission breakdown.
-
+Defines the step sequence for the autonomous delivery mission executed by **drone001** in the demo. See [Experiments](SBRC26-Experiments) for the full mission breakdown.
