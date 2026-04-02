@@ -6,14 +6,22 @@ On this page, you will find the following information:
 | Table of Contents |
 |------|
 | [Demo Scenario](#running-the-quick-demo) | 
-Vehicle Configurations
-Execution Modes
-Hardware Requirements
-Operating System
-In-Scene Keyboard Shortcuts (Unity)
-Running the Demo
-
-
+| [Vehicle Configurations]() | 
+| - [Drone 1 — Autonomous delivery with 360-LiDAR]() |
+| - [Drone 2 — Depth camera and position control]() |
+| - [Drone 3 — RGB camera, object detection, and teleoperation]() |
+| - [Car 1 — Ground vehicle teleoperation]() |
+| [Execution Modes]() |
+| [Hardware Requirements]() |
+| [Operating System]() |
+| [In-Scene Keyboard Shortcuts (Unity)]() |
+| - [Change Camera View]() |
+| - [Camera Navigation in City View Mode]() |
+| - [Drone Movement using Keyboard]() |
+| - [Car Movement using Keyboard]() |
+| [Running the Demo]() |
+| - [Using the Pre-built Unity executable]() |
+| - [Using the Unity Editor]() |
 
 
 ## Demo Scenario
@@ -102,14 +110,45 @@ sudo apt install gnome-terminal
 
 Once the Unity scene is running, press the **menu button** in the bottom-right corner of the Unity window to display available shortcuts. Key shortcuts include:
 
+### Change Camera View
 | Key | Action |
 |-----|--------|
-| `C` | Cycle camera to the next vehicle |
-| `V` | Cycle camera to the previous vehicle |
-| Menu button | Show / hide the keyboard shortcut panel |
+| `C` | Cycle camera to the next player/vehicle |
+| `V` | Cycle camera to the previous player/vehicle |
+| `N` | City View Mode |
+| `M` | Player View Mode |
 
-Use `C` or `V` to switch the view to a specific drone or car before running the corresponding ROS2 experiment.
+### Camera Navigation in City View Mode
+| Key | Action |
+|-----|--------|
+| `W` `A` `S` `D` | Navigate (move camera) |
+| `R` | Mouse rotation |
+| `Q` | Move Up |
+| `E` | Move Down |
+| `SHIFT` | Sprint (faster movement) |
 
+### Drone Movement using Keyboard
+| Key | Action |
+|-----|--------|
+| `T` | Throttle Up |
+| `G` | Throttle Down |
+| `F` | Yaw Left |
+| `H` | Yaw Right |
+| `I` | Pitch Forward |
+| `K` | Pitch Backward |
+| `J` | Roll Left |
+| `L` | Roll Right |
+
+### Car Movement using Keyboard
+| Key | Action |
+|-----|--------|
+| `▲` (Up Arrow) | Drive Forward |
+| `▼` (Down Arrow) | Drive Backward |
+| `◄` (Left Arrow) | Steer Left |
+| `►` (Right Arrow) | Steer Right |
+| `SPACE` | Brake |
+
+> Use `C` or `V` to switch the view to a specific drone or car before running the corresponding ROS2 [Experiment](SBRC26-Experiments).
 
 [↑ Back to top](#)
 
@@ -139,6 +178,7 @@ This bash script will build the ROS 2 workspace and open 3 terminals:
 In summary, the connection between ROS and Unity has been established, and you will see both the Unity scene window and the rviz window, where you can view the sensor output.
 
 Once the demo is running, proceed to [Experiments](SBRC26-Experiments) to run the four interactive experiments.
+
 
 
 ### Using the Unity Editor
