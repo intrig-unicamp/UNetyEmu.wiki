@@ -20,8 +20,8 @@ On this page, you will find the following information:
 | - [Drone Movement using Keyboard](#drone-movement-using-keyboard) |
 | - [Car Movement using Keyboard](#car-movement-using-keyboard) |
 | [Running the Demo](#running-the-demo) |
-| - [Using the Pre-built Unity executable and the `launchDemo` bash file](#using-the-pre-built-unity-executable) |
-| - [Using the Unity Editor](#using-the-unity-editor) |
+| - [Execute everything using the`./launchDemo` bash file](#using-the-pre-built-unity-executable-and-the-launchdemo-bash-file) |
+| - [Execute stages separately](#using-the-unity-editor) |
 
 
 ## Demo Scenario
@@ -170,9 +170,9 @@ Once the Unity scene is running, press the **menu button** in the bottom-right c
 
 ## Running the Demo
 
-### Using the Pre-built Unity executable and the `launchDemo` bash file
+### Execute everything using the`./launchDemo` bash file
 
-To run the quick demo, make sure you're in the project root directory `UNetyEmu`, and execute the following: 
+To run the quick demo using the Pre-built Unity executable, make sure you're in the project root directory `UNetyEmu`, and execute the following: 
 
 ```bash
 ./launchDemo.sh
@@ -184,21 +184,25 @@ This bash script will build the ROS 2 workspace and open 3 terminals:
 - **Terminal 2** — Run ROS-Unity bridge
 - **Terminal 3** — Launch RViz
 
-In summary, the connection between ROS and Unity has been established, and you will see both the Unity scene window and the rviz window, where you can view the sensor output.
+In summary, the connection between ROS and Unity has been established, and you will see both the Unity scene window and the RViz window, where you can view the sensor output.
 
-Once the demo is running, proceed to [Experiments](SBRC26-Experiments) to run the four interactive experiments.
+Check out the [Minimum Test](SBRC26-Minimum-Test) page to understand what you're seeing, or skip ahead to the [Experiments](SBRC26-Experiments) to run the four interactive experiments.
 
 
 
-### Using the Unity Editor
 
-1. Open a terminal, go to the project root directory `UNetyEmu`, and build the ROS2 workspace:
+
+### Execute stages separately
+
+To run the demo step by step, whether using the **Pre-built Unity executable** or the **Unity Editor**, do the following:
+
+1. Open a new terminal, go to the project root directory `UNetyEmu`, and build the ROS2 workspace:
 
 ```bash
 ./buildWorkspace.sh
 ```
 
-2. Then, start ROS-TCP-Endpoint:
+2. Open a new terminal and start ROS-TCP-Endpoint:
 
 ```bash
 fuser -k $TCP_PORT/tcp || true
@@ -208,7 +212,16 @@ cd $PWD
 ./runROS.sh;
 ```
 
-3. Open the scene in the [Unity project](SBRC26-Installation#step-8--open-the-unity-project) and start the simulation by pressing the **Play** button in `Unity Editor`.
+3a. If you want to use the **Pre-built Unity executable** file, run the following:
+
+```bash
+python3 loadUNetyEmu.py;
+```
+On the first run, the build is downloaded from the [GitHub Release](https://github.com/intrig-unicamp/UNetyEmu/releases/tag/sbrc26-release) and extracted to `built_up_UNetyEmuROS/`. After that, delete the downloaded file and open the executable from the extracted folder.
+
+> You can modify the Unity project and create your own executable from within the **Unity Editor** by going to `File / Build Settings` and clicking the `Build` button. If you don't change the name, the executable will overwrite the existing one, and you can use this same `loadUNetyEmu.py` script to open the new executable.
+
+3b. If you want to use the **Unity Editor**, open the scene in the [Unity project](SBRC26-Installation#step-8--open-the-unity-project) and start the simulation by pressing the **Play** button.
 
 4. Finally, Start RViz2:
 
@@ -220,4 +233,4 @@ source install/setup.bash;
 rviz2 -d ../$RVIZ_CONFIG;
 ```
 
-Once the demo is running, proceed to [Experiments](SBRC26-Experiments) to run the four interactive experiments.
+Check out the [Minimum Test](SBRC26-Minimum-Test) page to understand what you're seeing, or skip ahead to the [Experiments](SBRC26-Experiments) to run the four interactive experiments.
