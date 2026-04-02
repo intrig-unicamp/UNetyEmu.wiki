@@ -219,10 +219,9 @@ Car 1 is teleoperated in real time via keyboard commands sent through ROS2. Its 
 
 ### How to run
 
-Switch the Unity view to Car 1:
-- Click inside the Unity window, press `C` or `V` to cycle until Car 1 appears.
+First, in the Unity window, switch the [camera view](SBRC26-Basic-Information#in-scene-keyboard-shortcuts-unity) to Car 1.
 
-Open a new terminal and run:
+Open a new terminal. Go to the root folder of our project `UNetyEmu`, and run the following:
 
 ```bash
 cd ros2_ws
@@ -230,29 +229,31 @@ source install/setup.bash
 ros2 run examplePackage carKeyboardControl car001
 ```
 
-**Car keyboard controls:**
+This will allow you to enable remote control of `car001`. Please refer to [Basic Information](SBRC26-Basic-Information#in-scene-keyboard-shortcuts-unity) page to see the Car keyboard controls.
 
-| Key | Action |
-|-----|--------|
-| `↑` (Up arrow) | Accelerate forward |
-| `↓` (Down arrow) | Accelerate backward / reverse |
-| `→` (Right arrow) | Steer right |
-| `←` (Left arrow) | Steer left |
-| `Space` | Brake (sets throttle and steering to zero) |
-| `Q` | Exit / stop publishing |
+> **How controls work:** Throttle increments by 0.1 per keypress (capped at ±1.0) and smoothly interpolates toward the target using a factor of 5.0. Pressing the opposite direction first resets the target to 0 before incrementing. Steering snaps to ±0.5 and returns to 0 when released, also interpolated at 5.0. A key-held state is auto-released after 0.6 s if no new keypress is detected. The brake immediately zeroes throttle, steering, and both targets, publishing [0, 1, 0].
 
-> **How controls work:** Throttle increments by 0.1 per keypress and smoothly interpolates toward zero when no key is held. Steering snaps to ±0.5 and returns to 0 when released. The brake immediately zeroes all commands.
+
 
 ### What to observe
 
 - The car moves realistically through the urban scene, responding to buildings and terrain
-- GPS and IMU topics publish continuously — verify with:
+- GPS and IMU topics publish continuously.
+
+To view the output from the GPS sensor, open a new terminal and run:
+
 ```bash
 ros2 topic echo /car001_GPS
+```
+
+To view the output from the IMU sensor, open a new terminal and run:
+
+```bash
 ros2 topic echo /car001_IMU
 ```
 
 [↑ Back to top](#)
+
 
 
 
