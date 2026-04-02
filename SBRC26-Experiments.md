@@ -48,6 +48,8 @@ source ~/.bashrc
 **Sensor published:** `PointCloud2` on topic `drone001Lidar_lidar`  
 **Control method:** `LoadMission()` — full mission plan sent from ROS2 as JSON
 
+
+
 ### What happens
 
 Drone 1 receives a complete 8-step mission plan and executes it autonomously:
@@ -56,18 +58,21 @@ Drone 1 receives a complete 8-step mission plan and executes it autonomously:
 |------|------|-------------|
 | 0 | `PickingUpPackage` | Activates gripping arm, attaches package (waits 2 s after) |
 | 1 | `Takeoff` | Climbs to y = 10 m at 3 m/s |
-| 2 | `Cruise` | Flies through 3 waypoints to (44.2, 30, −10.2) at 3 m/s |
-| 3 | `Landing` | Descends to y = 21 m over the delivery point (hovers, waits 5 s) |
+| 2 | `Cruise` | Flies through 3 waypoints to (44.2, 30, −10.2) at 3 m/s (waits 1 s after) |
+| 3 | `Landing` | Descends to y = 21 m over the delivery point (waits 5 s) |
 | 4 | `DeliveringPackage` | Releases package (waits 1 s before, 2 s after) |
-| 5 | `Takeoff` | Climbs back to y = 25 m |
-| 6 | `Cruise` | Returns to (−28.3, 25, −32.1) at 5 m/s ← faster without load |
-| 7 | `Landing` | Descends to y = 0 at the origin point |
+| 5 | `Takeoff` | Climbs back to y = 25 m at (44.2, 25, −10.2) (waits 1 s after) |
+| 6 | `Cruise` | Returns through 2 waypoints to (−28.3, 25, −32.1) at 5 m/s |
+| 7 | `Landing` | Descends to y = 0 at (−28.3, 0, −32.1) (waits 3 s after) |
 
-> **Key physical observation:** In steps 1–3 (with package), the drone is heavier — the altitude PID must increase throttle to maintain the climb rate, and attitude changes are slower due to increased inertia. In steps 6–7 (without package), the drone responds faster and flies at 5 m/s instead of 3 m/s. This difference is **emergent** — no controller parameters are changed between the two legs.
+> **Key physical observation:** In steps 1–3 (with package), the drone is heavier — the altitude PID must increase throttle to maintain the climb rate, and attitude changes are slower due to increased inertia. In steps 6–7 (without package), the drone responds faster.
+
+
+
 
 ### How to run
 
-Open a new terminal, navigate to the project root, and run:
+Open a new terminal. Go to the root folder of our project `UNetyEmu`, and run the following:
 
 ```bash
 cd ros2_ws
@@ -75,7 +80,9 @@ source install/setup.bash
 ros2 run examplePackage missionPublisher drone001Lidar
 ```
 
-> **Important:** Run this command **only once** during a session. The mission will start automatically after a 1-second delay for topic discovery.
+> **Important:** Run this command **only once** during a session. The mission will start automatically.
+
+
 
 ### What to observe
 
