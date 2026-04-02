@@ -1,5 +1,13 @@
 [Wiki Documentation Home](Home) > [SBRC26 Home](SBRC26-Home) > Dependencies
 
+On this page, you will find the following information:
+
+| Table of Contents |
+|------|
+| [Required — Quick Demo (pre-built Unity executable)](#running-the-quick-demo) | 
+
+
+
 
 ## Required — Quick Demo (pre-built Unity executable)
 
@@ -23,6 +31,8 @@ These dependencies are sufficient to run the full demo without opening the Unity
 | `readchar` | Single-keypress capture for real-time keyboard teleoperation |
 
 To install all these dependencies correctly, refer to the [Installation](SBRC26-Installation) page.
+
+[↑ Back to top](#)
 
 
 
