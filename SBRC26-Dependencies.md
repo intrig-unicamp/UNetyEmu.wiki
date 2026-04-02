@@ -66,39 +66,3 @@ These packages are already included in the `ros2_ws/src/` workspace and do not r
 See the [Installation](SBRC26-Installation#step-5--install-unity-hub) page for step-by-step instructions on installing Unity Hub and Unity Editor.
 
 Also, refer to the [System Architecture](SBRC26-System-Architecture) page for a better understanding of how the simulator works and how to configure the scene
-
-[↑ Back to top](#)
-
-
-
-
-
-
-## ROS2 Humble Installation
-
-If ROS2 Humble is not yet installed on your system, follow the official guide or use the step-by-step instructions in [Installation](SBRC26-Installation).
-
-A quick reference:
-```bash
-# Add ROS2 apt repository
-sudo apt install software-properties-common
-sudo add-apt-repository universe
-sudo apt update && sudo apt install curl -y
-sudo curl -sSL https://raw.githubusercontent.com/ros/rosdistro/master/ros.key \
-    -o /usr/share/keyrings/ros-archive-keyring.gpg
-echo "deb [arch=$(dpkg --print-architecture) \
-    signed-by=/usr/share/keyrings/ros-archive-keyring.gpg] \
-    http://packages.ros.org/ros2/ubuntu \
-    $(. /etc/os-release && echo $UBUNTU_CODENAME) main" \
-    | sudo tee /etc/apt/sources.list.d/ros2.list > /dev/null
-
-# Install ROS2 Desktop (includes RViz2)
-sudo apt update
-sudo apt install ros-humble-desktop python3-colcon-common-extensions
-```
-
-After installation, add ROS2 to your shell:
-```bash
-echo "source /opt/ros/humble/setup.bash" >> ~/.bashrc
-source ~/.bashrc
-```
