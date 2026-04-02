@@ -101,16 +101,21 @@ The `PointCloud2` panel in RViz2 shows the 360-LiDAR point cloud updating in rea
 **Sensor published:** `Image (32FC1)` on topic `drone002Camera_depth_camera`  
 **Control method:** `SetTarget()` — individual waypoints sent interactively from terminal
 
+
+
 ### What happens
 
-Drone 2 waits for position targets sent from a ROS2 terminal. Each target is a 5-value command: `X Y Z Orientation Speed`. The drone flies autonomously to each received position using the cascaded PID controller.
+Drone 2 waits for position targets sent from a ROS2 terminal. The drone flies autonomously to each received position using the cascaded PID controller. Each target is a 5-value command:
+```
+>> X Y Z Orientation Speed
+```
+
 
 ### How to run
 
-First, switch the Unity view to Drone 2:
-- Click inside the Unity window, then press `C` once to switch to Drone 2's camera.
+First, in the Unity window, switch the [camera view](SBRC26-Basic-Information#in-scene-keyboard-shortcuts-unity) to Drone 2.
 
-Open a new terminal and run:
+Open a new terminal. Go to the root folder of our project `UNetyEmu`, and run the following:
 
 ```bash
 cd ros2_ws
@@ -118,33 +123,24 @@ source install/setup.bash
 ros2 run examplePackage waypointPublisher drone002Camera
 ```
 
-The terminal will stay open and prompt for input:
-```
->> 
-```
+This terminal will stay open to send new target positions to `drone002`. For example:
 
-Enter waypoints as 5 space-separated numbers:
-```
->> X Y Z Orientation Speed
-```
-
-**Examples:**
 ```bash
 >> 5 10 5 90 3        # Fly to x=5, y=10, z=5 facing 90° at 3 m/s
 >> 20 15 -10 0 5      # Fly to x=20, y=15, z=-10 facing 0° at 5 m/s
 >> 0 10 0 0 3         # Return toward origin at altitude y=10
 ```
 
-> **Note on coordinate system:** In Unity, Y is altitude (up), X is longitude (right), Z is latitude (forward). The coordinate origin is the initial spawn point of the scene.
+> **Note on coordinate system:** In Unity, Y is altitude (up), X is longitude (right), Z is latitude (forward). The coordinate origin is the starting position of drone001.
+
+
+
 
 ### What to observe
 
 The `Image (32FC1)` panel shows the depth camera stream in real time. Closer objects appear darker (lower depth value), farther objects appear lighter. The image updates at 10 fps.
 
-To display the depth camera in RViz2 (if not already showing):
-1. In RViz2, click **Add** → **By topic** → select `/drone002Camera_depth_camera`
-2. Set **Image Transport** to `raw`
-
+Refer to the [Minimum Tests](SBRC26-Minimum-Test#adding-the-visualization-of-both-cameras-in-rviz) page to display the depth camera in **RViz2** (if not already showing).
 
 [↑ Back to top](#)
 
