@@ -1,6 +1,6 @@
 [Wiki Documentation Home](Home) > SBRC26 Home
 
-# UNetyEmuROS
+# UNetyEmuROS: A Unity-Based Multi-Vehicle Simulator with Physically-Grounded Dynamics and ROS2 Sensor Integration
 
 > **Paper submitted:** "UNetyEmuROS: A Unity-Based Multi-Vehicle Simulator with Physically-Grounded Dynamics and ROS2 Sensor Integration"  
 > **Venue:** SBRC 2026 — Salão de Ferramentas
