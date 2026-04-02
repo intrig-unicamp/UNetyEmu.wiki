@@ -65,5 +65,3 @@ These packages are already included in the `ros2_ws/src/` workspace and do not r
 | ROS-TCP-Connector | Included in Unity packages | Unity-side TCP bridge package (already in the project) |
 
 See the [Installation](SBRC26-Installation#step-5--install-unity-hub) page for step-by-step instructions on installing Unity Hub and Unity Editor.
-
-Also, refer to the [System Architecture](SBRC26-System-Architecture) page for a better understanding of how the simulator works and how to configure the scene
