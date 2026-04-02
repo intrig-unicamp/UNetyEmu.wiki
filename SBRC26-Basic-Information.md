@@ -5,15 +5,14 @@ On this page, you will find the following information:
 
 | Table of Contents |
 |------|
+| [Operating System](#operating-system) |
+| [Hardware Requirements](#hardware-requirements) |
 | [Demo Scenario](#demo-scenario) | 
 | [Vehicle Configurations](#vehicle-configurations) | 
 | - [Drone 1 — Autonomous delivery with 360-LiDAR](#drone-1--autonomous-delivery-with-360-lidar) |
 | - [Drone 2 — Depth camera and position control](#drone-2--depth-camera-and-position-control) |
 | - [Drone 3 — RGB camera, object detection, and teleoperation](#drone-3--rgb-camera-object-detection-and-teleoperation) |
 | - [Car 1 — Ground vehicle teleoperation](#car-1--ground-vehicle-teleoperation) |
-| [Execution Modes](#execution-modes) |
-| [Hardware Requirements](#hardware-requirements) |
-| [Operating System](#operating-system) |
 | [Running the Demo](#running-the-demo) |
 | - [Execute everything using the`./launchDemo` bash file](#execute-everything-using-thelaunchdemo-bash-file) |
 | - [Execute stages separately](#execute-stages-separately) |
@@ -22,6 +21,40 @@ On this page, you will find the following information:
 | - [Camera Navigation in City View Mode](#camera-navigation-in-city-view-mode) |
 | - [Drone Movement using Keyboard](#drone-movement-using-keyboard) |
 | - [Car Movement using Keyboard](#car-movement-using-keyboard) |
+
+
+
+
+## Operating System
+
+- **Ubuntu 22.04 LTS (Linux x86_64)**
+- `gnome-terminal` must be available, as `launchDemo.sh` uses it to open separate terminal windows. Refer to the [Installation](SBRC26-Installation) page for more details.
+
+
+[↑ Back to top](#)
+
+
+
+
+
+
+## Hardware Requirements
+
+| Component | Minimum | Recommended |
+|-----------|---------|-------------|
+| CPU | 4 cores | 8 cores |
+| RAM | 8 GB | 16 GB |
+| GPU | Integrated | Dedicated (NVIDIA or AMD) |
+| Disk | 5 GB free | 10 GB free |
+
+> A dedicated GPU is recommended (but not mandatory) for smooth rendering of the Unity scene with multiple active vehicles and sensors running concurrently.
+
+
+[↑ Back to top](#)
+
+
+
+
 
 
 
@@ -48,10 +81,10 @@ The first ground vehicle is teleoperated from ROS2 using keyboard inputs. The ot
 | **Car 1** | Medium | GPS + IMU | Keyboard teleop | `NavSatFix, Imu` |
 
 ### Drone 1 — Autonomous delivery with 360-LiDAR
-A medium-sized blue quadcopter that receives a complete mission plan via `LoadMission()` from a ROS2 node. The mission consists of: picking up a package, taking off, cruising through waypoints, landing at the delivery point, delivering the package, flying back, and landing at the origin. Payload pickup is the key physical demonstration: when the drone picks up the package, the increase in total mass reduces vertical acceleration, and the altitude PID compensates by increasing the throttle as an emergent behavior of the physical motor. Simultaneously, the LiDAR sensor publishes a `PointCloud2` stream visualized live in RViz2.
+A medium-sized blue quadcopter that receives a complete mission plan via `LoadMission()` from a ROS2 node. The mission consists of a series of tasks to be completed, such as picking up a package, taking off, cruising through waypoints, landing at the delivery point, and delivering the package. Payload pickup is the key physical demonstration: when the drone picks up the package, the increase in total mass reduces vertical acceleration, and the altitude PID compensates by increasing the throttle as an emergent behavior of the physical motor. Simultaneously, the LiDAR sensor publishes a `PointCloud2` stream visualized live in **RViz2**.
 
 ### Drone 2 — Depth camera and position control
-A large, heavier green quadcopter that receives individual position targets via `SetTarget()` from a ROS2 terminal. Its greater mass results in a noticeably slower attitude response compared to the other drones, perceived as a more gradual turn between targets. Its depth camera streams `32FC1` frames in real time to RViz2.
+A large, heavier green quadcopter that receives individual position targets via `SetTarget()` from a ROS2 terminal. Its greater mass results in a noticeably slower attitude response compared to the other drones, perceived as a more gradual turn between targets. Its depth camera streams `32FC1` frames in real time to **RViz2**.
 
 ### Drone 3 — RGB camera, object detection, and teleoperation
 A small, lightweight brown quadcopter without a package-carrying mechanism, controlled through ROS2 using keyboard teleoperation. Its low mass gives it the highest acceleration response of the three drones. The RGB camera stream is processed by a YOLOv8 node trained on a custom dataset of 470 simulated images of trees and ground vehicles (mAP50 = 0.986 over 100 training epochs). Detection results are visualized in real-time.
@@ -63,53 +96,6 @@ A medium-sized blue truck equipped with GPS and IMU sensors publishing `sensor_m
 [↑ Back to top](#)
 
 
-
-
-
-
-## Execution Modes
-
-| Mode | Description | Unity Editor required? |
-|------|-------------|----------------------|
-| **Quick demo** | Uses a pre-built Linux executable downloaded automatically on first run | No |
-| **Full project** | Opens the Unity project for editing and recompiling | Yes — Unity 2022.3.62f2 |
-
-
-[↑ Back to top](#)
-
-
-
-
-
-## Hardware Requirements
-
-| Component | Minimum | Recommended |
-|-----------|---------|-------------|
-| CPU | 4 cores | 8 cores |
-| RAM | 8 GB | 16 GB |
-| GPU | Integrated | Dedicated (NVIDIA or AMD) |
-| Disk | 5 GB free | 10 GB free |
-
-> A dedicated GPU is recommended for smooth rendering of the Unity scene with multiple active vehicles and sensors running concurrently.
-
-
-[↑ Back to top](#)
-
-
-
-
-
-## Operating System
-
-- **Ubuntu 22.04 LTS (Linux x86_64)**
-- `gnome-terminal` must be available, as `launchDemo.sh` uses it to open separate terminal windows.
-
-```bash
-sudo apt update
-sudo apt install gnome-terminal
-```
-
-[↑ Back to top](#)
 
 
 
