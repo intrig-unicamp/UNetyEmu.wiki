@@ -144,7 +144,7 @@ cd $PWD
 ./runROS.sh;
 ```
 
-3a. If you want to use the **Pre-built Unity executable** file, run the following:
+3.a. If you want to use the **Pre-built Unity executable** file, run the following:
 
 ```bash
 python3 loadUNetyEmu.py;
@@ -153,7 +153,7 @@ On the first run, the build is downloaded from the [GitHub Release](https://gith
 
 > You can modify the Unity project and create your own executable from within the **Unity Editor** by going to `File / Build Settings` and clicking the `Build` button. If you don't change the name, the executable will overwrite the existing one, and you can use this same `loadUNetyEmu.py` script to open the new executable.
 
-3b. If you want to use the **Unity Editor**, open the scene in the [Unity project](SBRC26-Installation#step-8--open-the-unity-project) and start the simulation by pressing the **Play** button.
+3.b. If you want to use the **Unity Editor**, open the scene in the [Unity project](SBRC26-Installation#step-8--open-the-unity-project) and start the simulation by pressing the **Play** button.
 
 4. Finally, Start RViz2:
 
