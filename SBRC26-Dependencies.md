@@ -11,8 +11,6 @@ On this page, you will find the following information:
 
 ## Required — Quick Demo (pre-built Unity executable)
 
-These dependencies are sufficient to run the full demo without opening the Unity Editor.
-
 | Dependency | Version | Purpose |
 |------------|---------|---------|
 | Ubuntu | 22.04 LTS | Operating system |
@@ -30,7 +28,9 @@ These dependencies are sufficient to run the full demo without opening the Unity
 | `numpy` | Array operations for image and point cloud processing |
 | `readchar` | Single-keypress capture for real-time keyboard teleoperation |
 
-To install all these dependencies correctly, refer to the [Installation](SBRC26-Installation) page.
+These dependencies are sufficient to run the full demo without opening the Unity Editor.
+
+To install all of this correctly, refer to the [Installation](SBRC26-Installation) page.
 
 [↑ Back to top](#)
 
