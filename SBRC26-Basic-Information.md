@@ -20,7 +20,7 @@ On this page, you will find the following information:
 | - [Drone Movement using Keyboard](#drone-movement-using-keyboard) |
 | - [Car Movement using Keyboard](#car-movement-using-keyboard) |
 | [Running the Demo](#running-the-demo) |
-| - [Using the Pre-built Unity executable](#using-the-pre-built-unity-executable) |
+| - [Using the Pre-built Unity executable and the `launchDemo` bash file](#using-the-pre-built-unity-executable) |
 | - [Using the Unity Editor](#using-the-unity-editor) |
 
 
@@ -170,7 +170,7 @@ Once the Unity scene is running, press the **menu button** in the bottom-right c
 
 ## Running the Demo
 
-### Using the Pre-built Unity executable
+### Using the Pre-built Unity executable and the `launchDemo` bash file
 
 To run the quick demo, make sure you're in the project root directory `UNetyEmu`, and execute the following: 
 
