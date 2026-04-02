@@ -14,12 +14,12 @@ All topic names are derived automatically from the Unity `GameObject` name of th
 
 **Examples for the demo vehicles:**
 
-| Vehicle GameObject name | LiDAR topic | Camera topic | IMU topic |
+| Vehicle GameObject name | LiDAR topic | Camera topic | GPS topic | IMU topic |
 |------------------------|-------------|-------------|-----------|
-| `drone001Lidar` | `drone001Lidar_lidar` | — | — |
-| `drone002Camera` | — | `drone002Camera_depth_camera` | — |
-| `drone003Camera` | — | `drone003Camera_camera` | — |
-| `car001` | — | — | `car001_IMU` |
+| `drone001Lidar` | `drone001Lidar_lidar` | — | — | — |
+| `drone002Camera` | — | `drone002Camera_depth_camera` | — | — |
+| `drone003Camera` | — | `drone003Camera_camera` | — | — |
+| `car001` | — | — | `car001_GPS` | `car001_IMU` |
 
 This means no configuration file is needed — rename the Unity `GameObject` and all topics update automatically.
 
