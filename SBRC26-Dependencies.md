@@ -1,5 +1,6 @@
 [Wiki Documentation Home](Home) > [SBRC26 Home](SBRC26-Home) > Dependencies
 
+
 ## Required — Quick Demo (pre-built Unity executable)
 
 These dependencies are sufficient to run the full demo without opening Unity Editor.
@@ -7,11 +8,13 @@ These dependencies are sufficient to run the full demo without opening Unity Edi
 | Dependency | Version | Purpose |
 |------------|---------|---------|
 | Ubuntu | 22.04 LTS | Operating system |
-| ROS2 | Humble Hawksbill | Robot middleware and topic system |
+| ROS2 | Humble | Robot middleware and topic system |
 | RViz2 | Included with ROS2 Desktop | Sensor data visualization |
 | Python | 3.10+ | ROS2 node scripts |
-| gnome-terminal | Any | Used by `launchDemo.sh` to open separate windows |
+| gnome-terminal | Any | Used by `./launchDemo.sh` to open separate windows |
 | pip | 22.0.0+ | Python package manager |
+
+
 
 ### Python packages (installed via `requirements.txt`)
 
@@ -32,7 +35,10 @@ pip install -r requirements.txt
 > source ~/.bashrc
 > ```
 
----
+
+
+
+
 
 ## Internal ROS2 Packages (included in the workspace)
 
