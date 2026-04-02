@@ -1,12 +1,30 @@
 [Wiki Documentation Home](Home) > [SBRC26 Home](SBRC26-Home) > Basic Information
 
+
+On this page, you will find the following information:
+
+| Table of Contents |
+|------|
+| [Demo Scenario](#running-the-quick-demo) | 
+Vehicle Configurations
+Execution Modes
+Hardware Requirements
+Operating System
+In-Scene Keyboard Shortcuts (Unity)
+
+
+
+
 ## Demo Scenario
 
 To validate both contributions of UNetyEmuROS, the demo uses an urban delivery scenario that simultaneously tests the flight dynamics engine and the ROS2 sensor integration. The scene represents a simple urban environment with roads, buildings, and trees, in which **4 ground vehicles** and **3 drones** of different types operate simultaneously within the same Unity scene.
 
 The first three ground vehicles are parked and remain stationary, using their dynamic components to interact with the scene (they respond physically to collisions). The fourth ground vehicle is teleoperated from ROS2 using keyboard inputs.
 
----
+
+
+
+
 
 ## Vehicle Configurations
 
@@ -29,7 +47,10 @@ A small, lightweight brown quadcopter without a package-carrying mechanism, cont
 ### Car 1 — Ground vehicle teleoperation
 A medium-sized blue truck equipped with GPS and IMU sensors publishing `sensor_msgs/NavSatFix` and `sensor_msgs/Imu` to ROS2. It is teleoperated in real-time via keyboard commands, demonstrating that the same sensor and control pipeline available for drones also applies to ground vehicles.
 
----
+
+
+
+
 
 ## Execution Modes
 
@@ -38,7 +59,11 @@ A medium-sized blue truck equipped with GPS and IMU sensors publishing `sensor_m
 | **Quick demo** | Uses a pre-built Linux executable downloaded automatically on first run | No |
 | **Full project** | Opens the Unity project for editing and recompiling | Yes — Unity 2022.3.62f2 |
 
----
+
+
+
+
+
 
 ## Hardware Requirements
 
@@ -51,7 +76,11 @@ A medium-sized blue truck equipped with GPS and IMU sensors publishing `sensor_m
 
 > A dedicated GPU is recommended for smooth rendering of the Unity scene with multiple active vehicles and sensors running concurrently.
 
----
+
+
+
+
+
 
 ## Operating System
 
@@ -63,7 +92,10 @@ sudo apt update
 sudo apt install gnome-terminal
 ```
 
----
+
+
+
+
 
 ## In-Scene Keyboard Shortcuts (Unity)
 
@@ -78,25 +110,45 @@ Once the Unity scene is running, press the **menu button** in the bottom-right c
 Use `C` or `V` to switch the view to a specific drone or car before running the corresponding ROS2 experiment.
 
 
+[↑ Back to top](#)
 
 
 
 
 
 
----
 
-## Startup Order
 
-If you're going to run the project from the Unity Editor, we recommend starting the components in this order:
+## Running the Demo
 
-1. Build the ROS2 workspace:
+### Using the Pre-built Unity executable
+
+To run the quick demo, make sure you're in the project root directory `UNetyEmu`, and execute the following: 
+
+```bash
+./launchDemo.sh
+```
+
+This bash script will build the ROS 2 workspace and open 3 terminals:
+
+- **Terminal 1** — Download and launch the Unity executable
+- **Terminal 2** — Run ROS-Unity bridge
+- **Terminal 3** — Launch RViz
+
+In summary, the connection between ROS and Unity has been established, and you will see both the Unity scene window and the rviz window, where you can view the sensor output.
+
+Once the demo is running, proceed to [Experiments](SBRC26-Experiments) to run the four interactive experiments.
+
+
+### Using the Unity Editor
+
+1. Open a terminal, go to the project root directory `UNetyEmu`, and build the ROS2 workspace:
 
 ```bash
 ./buildWorkspace.sh
 ```
 
-2. Start ROS-TCP-Endpoint
+2. Then, start ROS-TCP-Endpoint:
 
 ```bash
 fuser -k $TCP_PORT/tcp || true
@@ -106,9 +158,9 @@ cd $PWD
 ./runROS.sh;
 ```
 
-3. Start Unity simulation: Press the **Play** button in `Unity Editor`.
+3. Open the scene in the [Unity project](SBRC26-Installation#step-8--open-the-unity-project) and start the simulation by pressing the **Play** button in `Unity Editor`.
 
-4. Start RViz2:
+4. Finally, Start RViz2:
 
 ```bash
 source /opt/ros/humble/setup.bash
@@ -117,3 +169,5 @@ cd $PWD/$ROS_WS
 source install/setup.bash;
 rviz2 -d ../$RVIZ_CONFIG;
 ```
+
+Once the demo is running, proceed to [Experiments](SBRC26-Experiments) to run the four interactive experiments.
