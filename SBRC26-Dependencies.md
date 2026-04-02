@@ -5,6 +5,8 @@ On this page, you will find the following information:
 | Table of Contents |
 |------|
 | [Required — Quick Demo (pre-built Unity executable)](#required--quick-demo-pre-built-unity-executable) | 
+Internal ROS2 Packages (included in the workspace)
+Optional — Unity Editor (to modify the scene settings)
 
 
 
@@ -24,9 +26,9 @@ On this page, you will find the following information:
 
 | Package | Purpose |
 |---------|---------|
-| `ultralytics` | YOLOv8 model inference for object detection (`applyYolo.py`) |
-| `numpy` | Array operations for image and point cloud processing |
-| `readchar` | Single-keypress capture for real-time keyboard teleoperation |
+| ultralytics | YOLOv8 model inference for object detection (`applyYolo.py`) |
+| numpy | Array operations for image and point cloud processing |
+| readchar | Single-keypress capture for real-time keyboard teleoperation |
 
 These dependencies are sufficient to run the full demo without opening the Unity Editor.
 
@@ -40,28 +42,37 @@ To install all of this correctly, refer to the [Installation](SBRC26-Installatio
 
 ## Internal ROS2 Packages (included in the workspace)
 
-These packages are already included in `ros2_ws/src/` and do not require separate installation.
+These packages are already included in the `ros2_ws/src/` workspace and do not require separate installation.
 
 | Package | Description |
 |---------|-------------|
-| `ROS-TCP-Endpoint` | TCP bridge node that connects Unity to ROS2. Maintained by Unity Technologies. |
-| `examplePackage` | All Python ROS2 nodes: keyboard control, mission publisher, waypoint publisher, camera receiver, and YOLOv8 detection. |
+| ROS-TCP-Endpoint | TCP bridge node that connects Unity to ROS2 |
+| examplePackage | All Python ROS2 nodes: keyboard control, mission publisher, waypoint publisher, camera receiver, and YOLOv8 detection |
 
----
+[↑ Back to top](#)
 
-## Optional — Unity Editor (to modify the project)
 
-Only needed if you want to open, edit, or recompile the Unity scene.
+
+
+
+## Optional — Unity Editor (to modify the scene settings)
 
 | Dependency | Version | Notes |
 |------------|---------|-------|
-| Unity Hub | Latest | Required to manage Unity installations |
+| Unity Hub | Latest | Required to manage Unity Editor installations |
 | Unity Editor | **2022.3.62f2** | Must be this exact version for compatibility |
 | ROS-TCP-Connector | Included in Unity packages | Unity-side TCP bridge package (already in the project) |
 
-> See [Installation](SBRC26-Installation) for step-by-step instructions on installing Unity Hub and Unity Editor.
+See the [Installation](SBRC26-Installation#step-5--install-unity-hub) page for step-by-step instructions on installing Unity Hub and Unity Editor.
 
----
+Also, refer to the [System Architecture](SBRC26-System-Architecture) page for a better understanding of how the simulator works and how to configure the scene
+
+[↑ Back to top](#)
+
+
+
+
+
 
 ## ROS2 Humble Installation
 
