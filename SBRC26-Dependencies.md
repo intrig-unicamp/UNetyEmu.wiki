@@ -4,7 +4,7 @@ On this page, you will find the following information:
 
 | Table of Contents |
 |------|
-| [Required — Quick Demo (pre-built Unity executable)](#running-the-quick-demo) | 
+| [Required — Quick Demo (pre-built Unity executable)](#required--quick-demo-pre-built-unity-executable) | 
 
 
 
