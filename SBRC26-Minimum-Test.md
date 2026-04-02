@@ -43,13 +43,13 @@ This script will:
 
 After running `launchDemo.sh`, two main windows will open:
 
-**Unity window (right side of Figure below):**
+1. **Unity window (right side of Figure below):**
 - The urban scene with 3 drones and 4 ground vehicles
 - Click the **menu button** (bottom-right) to see available keyboard shortcuts
 - Use `C` / `V` keys to switch the camera between vehicles
 - All vehicles are idle, waiting for commands from ROS2
 
-**RViz2 window (left side of Figure below):**
+2. **RViz2 window (left side of Figure below):**
 - The pre-configured layout shows panels for PointCloud2 (360-Lidar), Image (rgb8), and Image (32FC1)
 
 <p align="center">
@@ -63,11 +63,17 @@ After running `launchDemo.sh`, two main windows will open:
 
 ## Adding the visualization of both cameras in RViz
 
-**RViz2** typically displays only one `Image` when you open the layout (even if both images are saved in the **Displays**).
+**RViz2** typically displays only one `Image` when you open the layout (even if both images are saved in the **Displays**). To view both images simultaneously, follow these steps:
 
-Browse the list of **Displays** and identify which `Image` you are currently viewing (it could be just the RGB camera or just the depth camera). Click on the one you cannot see and remove it. Then, create a new visualization by clicking **Add / By display type** and search for `Image` in the `rviz_default_plugins` folder, then press **OK**.
+1. Browse the list of **Displays** and identify which `Image` you are currently viewing (it could be just the RGB camera or just the depth camera), click on the one you cannot see, and remove it. 
 
-Now, in the **Displays**, locate the newly created Image, open its internal options, and locate **Topic**. Select the missing camera (it could be either `/drone003Camera_camera` or `/drone002Camera_depth_camera`). After that, you'll be able to view the output from both cameras at the same time in **RViz**, along with the point clouds from the 360-Lidar sensor.
+2. Create a new visualization by clicking **Add / By display type** and search for `Image` in the `rviz_default_plugins` folder, then press **OK**.
+
+3. In the **Displays**, locate the newly created `Image`, open its internal options, and locate **Topic**. 
+
+4. Select the missing camera (it could be either `/drone003Camera_camera` or `/drone002Camera_depth_camera`). 
+
+After that, you'll be able to view the output from both **cameras** at the same time in **RViz**, along with the point clouds from the **360-Lidar** sensor.
 
 [↑ Back to top](#)
 
