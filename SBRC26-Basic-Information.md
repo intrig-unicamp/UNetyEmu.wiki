@@ -20,8 +20,8 @@ On this page, you will find the following information:
 | - [Drone Movement using Keyboard](#drone-movement-using-keyboard) |
 | - [Car Movement using Keyboard](#car-movement-using-keyboard) |
 | [Running the Demo](#running-the-demo) |
-| - [Execute everything using the`./launchDemo` bash file](#using-the-pre-built-unity-executable-and-the-launchdemo-bash-file) |
-| - [Execute stages separately](#using-the-unity-editor) |
+| - [Execute everything using the`./launchDemo` bash file](#execute-everything-using-thelaunchdemo-bash-file) |
+| - [Execute stages separately](#execute-stages-separately) |
 
 
 ## Demo Scenario
