@@ -6,21 +6,21 @@ On this page, you will find the following information:
 |------|
 | [Adding ROS2 to your `.bashrc`](#operating-system) |
 | [Experiment 1 — Autonomous Delivery with 360-LiDAR (Drone 1)]() |
-| [What happens]() |
-| [How to run]() |
-| [What to observe]() |
+| - [What happens]() |
+| - [How to run]() |
+| - [What to observe]() |
 | [Experiment 2 — Depth Camera and Position Control (Drone 2)]() |
-| [What happens]() |
-| [How to run]() |
-| [What to observe]() |
+| - [What happens]() |
+| - [How to run]() |
+| - [What to observe]() |
 | [Experiment 3 — RGB Camera, Object Detection, and Teleoperation (Drone 3)]() |
-| [What happens]() |
-| [How to run]() |
-| [What to observe]() |
+| - [What happens]() |
+| - [How to run]() |
+| - [What to observe]() |
 | [Experiment 4 — Ground Vehicle Teleoperation (Car 1)]() |
-| [What happens]() |
-| [How to run]() |
-| [What to observe]() |
+| - [What happens]() |
+| - [How to run]() |
+| - [What to observe]() |
 | [Running Multiple Experiments Simultaneously]() |
 
 
