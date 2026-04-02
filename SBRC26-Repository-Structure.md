@@ -113,7 +113,7 @@ UNetyEmu-main/
 Contains `DroneDynamics.cs`, the core of the physically-grounded flight simulation. This is the script that applies independent forces per motor to Unity's `Rigidbody` via PhysX.
 
 ### `UNetyEmuROS/Assets/Scripts/ROS2/`
-Contains all publisher and subscriber components. Each script is a self-contained `MonoBehaviour` that registers its own ROS2 topic automatically when attached to a vehicle. See [ROS2-Interface](SBRC26-ROS2-Interface) for the full topic reference.
+Contains all publisher and subscriber components. Each script is a self-contained `MonoBehaviour` that registers its own ROS2 topic automatically when attached to a vehicle.
 
 ### `ros2_ws/src/examplePackage/`
 Contains the Python ROS2 nodes used in the demo experiments. Each node is executable independently with `ros2 run examplePackage <node_name> <vehicle_id>`. See [Experiments](SBRC26-Experiments) for usage.
