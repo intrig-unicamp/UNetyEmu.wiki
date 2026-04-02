@@ -5,8 +5,8 @@ On this page, you will find the following information:
 | Table of Contents |
 |------|
 | [Required — Quick Demo (pre-built Unity executable)](#required--quick-demo-pre-built-unity-executable) | 
-Internal ROS2 Packages (included in the workspace)
-Optional — Unity Editor (to modify the scene settings)
+| [Internal ROS2 Packages (included in the workspace)](#internal-ros2-packages-included-in-the-workspace |
+| [Optional — Unity Editor (to modify the scene settings)](#optional--unity-editor-to-modify-the-scene-settings |
 
 
 
