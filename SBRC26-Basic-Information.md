@@ -14,14 +14,16 @@ On this page, you will find the following information:
 | [Execution Modes](#execution-modes) |
 | [Hardware Requirements](#hardware-requirements) |
 | [Operating System](#operating-system) |
+| [Running the Demo](#running-the-demo) |
+| - [Execute everything using the`./launchDemo` bash file](#execute-everything-using-thelaunchdemo-bash-file) |
+| - [Execute stages separately](#execute-stages-separately) |
 | [In-Scene Keyboard Shortcuts (Unity)](#in-scene-keyboard-shortcuts-unity) |
 | - [Change Camera View](#change-camera-view) |
 | - [Camera Navigation in City View Mode](#camera-navigation-in-city-view-mode) |
 | - [Drone Movement using Keyboard](#drone-movement-using-keyboard) |
 | - [Car Movement using Keyboard](#car-movement-using-keyboard) |
-| [Running the Demo](#running-the-demo) |
-| - [Execute everything using the`./launchDemo` bash file](#execute-everything-using-thelaunchdemo-bash-file) |
-| - [Execute stages separately](#execute-stages-separately) |
+
+
 
 
 ## Demo Scenario
@@ -114,6 +116,78 @@ sudo apt install gnome-terminal
 
 
 
+## Running the Demo
+
+### Execute everything using the`./launchDemo` bash file
+
+To run the quick demo using the Pre-built Unity executable, make sure you're in the project root directory `UNetyEmu`, and execute the following: 
+
+```bash
+./launchDemo.sh
+```
+
+This bash script will build the ROS 2 workspace and open 3 terminals:
+
+- **Terminal 1** — Download and launch the Unity executable
+- **Terminal 2** — Run ROS-Unity bridge
+- **Terminal 3** — Launch RViz
+
+In summary, the connection between ROS and Unity has been established, and you will see both the Unity scene window and the RViz window, where you can view the sensor output.
+
+Check out the [Minimum Test](SBRC26-Minimum-Test) page to understand what you're seeing, or skip ahead to the [Experiments](SBRC26-Experiments) to run the four interactive experiments.
+
+
+
+### Execute stages separately
+
+To run the demo step by step, whether using the **Pre-built Unity executable** or the **Unity Editor**, do the following:
+
+1. Open a new terminal, go to the project root directory `UNetyEmu`, and build the ROS2 workspace:
+
+```bash
+./buildWorkspace.sh
+```
+
+2. Open a new terminal and start ROS-TCP-Endpoint:
+
+```bash
+fuser -k $TCP_PORT/tcp || true
+source /opt/ros/humble/setup.bash
+source $PWD/$ROS_WS/install/setup.bash
+cd $PWD
+./runROS.sh;
+```
+
+3a. If you want to use the **Pre-built Unity executable** file, run the following:
+
+```bash
+python3 loadUNetyEmu.py;
+```
+On the first run, the build is downloaded from the [GitHub Release](https://github.com/intrig-unicamp/UNetyEmu/releases/tag/sbrc26-release) and extracted to `built_up_UNetyEmuROS/`. After that, delete the downloaded file and open the executable from the extracted folder.
+
+> You can modify the Unity project and create your own executable from within the **Unity Editor** by going to `File / Build Settings` and clicking the `Build` button. If you don't change the name, the executable will overwrite the existing one, and you can use this same `loadUNetyEmu.py` script to open the new executable.
+
+3b. If you want to use the **Unity Editor**, open the scene in the [Unity project](SBRC26-Installation#step-8--open-the-unity-project) and start the simulation by pressing the **Play** button.
+
+4. Finally, Start RViz2:
+
+```bash
+source /opt/ros/humble/setup.bash
+source $PWD/$ROS_WS/install/setup.bash
+cd $PWD/$ROS_WS
+source install/setup.bash;
+rviz2 -d ../$RVIZ_CONFIG;
+```
+
+Check out the [Minimum Test](SBRC26-Minimum-Test) page to understand what you're seeing, or skip ahead to the [Experiments](SBRC26-Experiments) to run the four interactive experiments.
+
+[↑ Back to top](#)
+
+
+
+
+
+
 
 ## In-Scene Keyboard Shortcuts (Unity)
 
@@ -162,75 +236,3 @@ Once the Unity scene is running, press the **menu button** in the bottom-right c
 [↑ Back to top](#)
 
 
-
-
-
-
-
-
-## Running the Demo
-
-### Execute everything using the`./launchDemo` bash file
-
-To run the quick demo using the Pre-built Unity executable, make sure you're in the project root directory `UNetyEmu`, and execute the following: 
-
-```bash
-./launchDemo.sh
-```
-
-This bash script will build the ROS 2 workspace and open 3 terminals:
-
-- **Terminal 1** — Download and launch the Unity executable
-- **Terminal 2** — Run ROS-Unity bridge
-- **Terminal 3** — Launch RViz
-
-In summary, the connection between ROS and Unity has been established, and you will see both the Unity scene window and the RViz window, where you can view the sensor output.
-
-Check out the [Minimum Test](SBRC26-Minimum-Test) page to understand what you're seeing, or skip ahead to the [Experiments](SBRC26-Experiments) to run the four interactive experiments.
-
-
-
-
-
-### Execute stages separately
-
-To run the demo step by step, whether using the **Pre-built Unity executable** or the **Unity Editor**, do the following:
-
-1. Open a new terminal, go to the project root directory `UNetyEmu`, and build the ROS2 workspace:
-
-```bash
-./buildWorkspace.sh
-```
-
-2. Open a new terminal and start ROS-TCP-Endpoint:
-
-```bash
-fuser -k $TCP_PORT/tcp || true
-source /opt/ros/humble/setup.bash
-source $PWD/$ROS_WS/install/setup.bash
-cd $PWD
-./runROS.sh;
-```
-
-3a. If you want to use the **Pre-built Unity executable** file, run the following:
-
-```bash
-python3 loadUNetyEmu.py;
-```
-On the first run, the build is downloaded from the [GitHub Release](https://github.com/intrig-unicamp/UNetyEmu/releases/tag/sbrc26-release) and extracted to `built_up_UNetyEmuROS/`. After that, delete the downloaded file and open the executable from the extracted folder.
-
-> You can modify the Unity project and create your own executable from within the **Unity Editor** by going to `File / Build Settings` and clicking the `Build` button. If you don't change the name, the executable will overwrite the existing one, and you can use this same `loadUNetyEmu.py` script to open the new executable.
-
-3b. If you want to use the **Unity Editor**, open the scene in the [Unity project](SBRC26-Installation#step-8--open-the-unity-project) and start the simulation by pressing the **Play** button.
-
-4. Finally, Start RViz2:
-
-```bash
-source /opt/ros/humble/setup.bash
-source $PWD/$ROS_WS/install/setup.bash
-cd $PWD/$ROS_WS
-source install/setup.bash;
-rviz2 -d ../$RVIZ_CONFIG;
-```
-
-Check out the [Minimum Test](SBRC26-Minimum-Test) page to understand what you're seeing, or skip ahead to the [Experiments](SBRC26-Experiments) to run the four interactive experiments.
