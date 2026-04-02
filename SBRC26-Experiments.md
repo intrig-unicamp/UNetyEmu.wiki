@@ -1,15 +1,29 @@
 [Wiki Documentation Home](Home) > [SBRC26 Home](SBRC26-Home) > Experiments
 
-This page describes the four interactive experiments available in the UNetyEmuROS demo. All experiments run with the demo already started via `./launchDemo.sh` (see [Minimum Test](SBRC26-Minimum-Test)).
+On this page, you will find the following information:
 
-Before running any experiment, add ROS2 to your `.bashrc` so that RViz2 and `ros2 run` work in any terminal:
+| Table of Contents |
+|------|
+| [Adding ROS2 to your `.bashrc`](#operating-system) |
+| [Experiment 1 — Autonomous Delivery with 360-LiDAR (Drone 1)](#operating-system) |
+| [What happens]() |
+| [How to run]() |
+| []() |
+
+
+## Adding ROS2 to your `.bashrc`
+
+In this demonstration, you can perform 4 different experiments in which various drones and cars interact within the same scene. 
+
+First, add ROS2 to your `.bashrc` so that **RViz2** works in any terminal:
 
 ```bash
 echo "source /opt/ros/humble/setup.bash" >> ~/.bashrc
 source ~/.bashrc
 ```
 
----
+
+
 
 ## Experiment 1 — Autonomous Delivery with 360-LiDAR (Drone 1)
 
@@ -50,7 +64,10 @@ ros2 run examplePackage missionPublisher drone001Lidar
 
 The `PointCloud2` panel in RViz2 shows the 360-LiDAR point cloud updating in real time as the drone flies through the urban scene. Buildings, trees, and ground vehicles appear as point clusters at their respective distances from the sensor.
 
----
+
+
+
+
 
 ## Experiment 2 — Depth Camera and Position Control (Drone 2)
 
