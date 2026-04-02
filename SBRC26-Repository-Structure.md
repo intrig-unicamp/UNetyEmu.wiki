@@ -110,7 +110,7 @@ UNetyEmu-main/
 ## Key Directories Explained
 
 ### `UNetyEmuROS/Assets/Scripts/Components/Drone/Dynamic/`
-Contains `DroneDynamics.cs`, the core of the physically-grounded flight simulation. This is the script that applies independent forces per motor to Unity's `Rigidbody` via PhysX. See [System Architecture](SBRC26-System-Architecture) for more details.
+Contains `DroneDynamics.cs`, the core of the physically-grounded flight simulation. This is the script that applies independent forces per motor to Unity's `Rigidbody` via PhysX.
 
 ### `UNetyEmuROS/Assets/Scripts/ROS2/`
 Contains all publisher and subscriber components. Each script is a self-contained `MonoBehaviour` that registers its own ROS2 topic automatically when attached to a vehicle. See [ROS2-Interface](SBRC26-ROS2-Interface) for the full topic reference.
