@@ -161,33 +161,26 @@ Drone 3 is controlled in real time via keyboard commands sent through ROS2. A se
 
 ### How to run
 
-Switch the Unity view to Drone 3:
-- Click inside the Unity window, press `C` or `V` to cycle until Drone 3 appears.
+First, in the Unity window, switch the [camera view](SBRC26-Basic-Information#in-scene-keyboard-shortcuts-unity) to Drone 3.
 
-**Terminal 1 — Keyboard teleoperation:**
+For this experiment, you will need to open two terminals. 
+
+In the first terminal, go to the root folder of our project `UNetyEmu`, and run the following:
+
 ```bash
 cd ros2_ws
 source install/setup.bash
 ros2 run examplePackage droneKeyboardControl drone003Camera
 ```
-
-**Drone keyboard controls:**
-
-| Key | Action |
-|-----|--------|
-| `T` | Throttle up (climb) |
-| `G` | Throttle down (descend) |
-| `I` | Pitch forward |
-| `K` | Pitch backward |
-| `L` | Roll right |
-| `J` | Roll left |
-| `H` | Yaw right |
-| `F` | Yaw left |
-| `Q` | Exit / stop publishing |
+This will allow you to enable remote control of `drone003`. Please refer to [Basic Information](SBRC26-Basic-Information#in-scene-keyboard-shortcuts-unity) page to see the Drone keyboard controls.
 
 > **How controls work:** Throttle accumulates with each keypress and returns slowly to zero when released — simulating real RC throttle behavior. Pitch, roll, and yaw use a spring model: they ramp up while the key is held and return to zero quickly when released.
 
-**Terminal 2 — YOLOv8 object detection:**
+
+
+In the second terminal, go to the root folder of our project `UNetyEmu`, and run the following:
+
+
 ```bash
 cd ros2_ws
 source install/setup.bash
@@ -198,15 +191,18 @@ A window will open showing the RGB camera feed with bounding boxes drawn around 
 
 > **Note:** The YOLO node runs on CPU to avoid GPU/CUDA compatibility issues during the demo.
 
+
+
 ### What to observe
 
-- The YOLOv8 window shows colored bounding boxes with class labels (`tree`, `car`, etc.) and confidence scores
+- The YOLOv8 window shows colored bounding boxes with class labels (`tree` and `car`) and confidence scores
 - Detection runs in real time on the live camera feed at 10 fps
 - Fly Drone 3 toward trees and parked vehicles to observe detection accuracy
 
 
 
 [↑ Back to top](#)
+
 
 
 
