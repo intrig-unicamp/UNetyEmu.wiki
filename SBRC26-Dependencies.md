@@ -3,7 +3,7 @@
 
 ## Required — Quick Demo (pre-built Unity executable)
 
-These dependencies are sufficient to run the full demo without opening Unity Editor.
+These dependencies are sufficient to run the full demo without opening the Unity Editor.
 
 | Dependency | Version | Purpose |
 |------------|---------|---------|
@@ -14,9 +14,7 @@ These dependencies are sufficient to run the full demo without opening Unity Edi
 | gnome-terminal | Any | Used by `./launchDemo.sh` to open separate windows |
 | pip | 22.0.0+ | Python package manager |
 
-
-
-### Python packages (installed via `requirements.txt`)
+### Python packages
 
 | Package | Purpose |
 |---------|---------|
@@ -24,17 +22,7 @@ These dependencies are sufficient to run the full demo without opening Unity Edi
 | `numpy` | Array operations for image and point cloud processing |
 | `readchar` | Single-keypress capture for real-time keyboard teleoperation |
 
-Install all Python dependencies with:
-```bash
-pip install -r requirements.txt
-```
-
-> **Note:** If pip warns that executables were installed to a path not in `PATH`, add it:
-> ```bash
-> echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.bashrc
-> source ~/.bashrc
-> ```
-
+To install all these dependencies correctly, refer to the [Installation](SBRC26-Installation) page.
 
 
 
