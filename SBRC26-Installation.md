@@ -108,7 +108,26 @@ sudo apt install gnome-terminal python3-pip
 
 
 
-### Step 3 — Clone the repository
+### Step 3 — Install Python libraries
+
+This will install all dependencies with their required versions:
+
+```bash
+pip install numpy==1.26.4
+pip install opencv-python==4.8.1.78 --no-deps
+pip install ultralytics --no-deps
+pip install readchar
+```
+
+> **Note:** If you see a warning that the install path is not in `PATH`:
+> ```bash
+> echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.bashrc
+> source ~/.bashrc
+> ```
+
+
+
+### Step 4 — Clone the repository
 
 ```bash
 git clone https://github.com/intrig-unicamp/UNetyEmu.git
@@ -117,24 +136,7 @@ cd UNetyEmu
 
 Alternatively, download the [zipped project](https://github.com/intrig-unicamp/UNetyEmu/archive/refs/heads/main.zip) and navigate to the project's root folder `UNetyEmu-main/`.
 
-[↑ Back to top](#)
 
-
-
-
-### Step 4 — Install Python libraries
-
-```bash
-pip install -r requirements.txt
-```
-
-This installs: `ultralytics` (YOLOv8), `numpy`, and `readchar`.
-
-> **Note:** If you see a warning that the install path is not in `PATH`:
-> ```bash
-> echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.bashrc
-> source ~/.bashrc
-> ```
 
 The installation is now complete for the quick demo. Proceed to [Minimum Test](SBRC26-Minimum-Test) to run `launchDemo.sh`.
 
