@@ -124,7 +124,7 @@ Check out the [Minimum Test](SBRC26-Minimum-Test) page to understand what you're
 
 
 
-### Execute stages separately
+### Execute stages separately (Pre-built Unity executable or Unity Editor)
 
 To run the demo step by step, whether using the **Pre-built Unity executable** or the **Unity Editor**, do the following:
 
