@@ -25,11 +25,14 @@ On this page, you will find the following information:
 
 ### Python packages
 
-| Package | Purpose |
-|---------|---------|
-| ultralytics | YOLOv8 model inference for object detection (`applyYolo.py`) |
-| numpy | Array operations for image and point cloud processing |
-| readchar | Single-keypress capture for real-time keyboard teleoperation |
+| Package | Version | Purpose |
+|---------|--------|---------|
+| numpy | 1.26.4 | Required for compatibility with PyTorch and Ultralytics |
+| opencv-python | 4.8.1.78 | Image processing and visualization (compatible with NumPy 1.x) |
+| ultralytics | 8.4.36 | YOLOv8 model inference for object detection (`applyYolo.py`) |
+| readchar | Latest | Single-keypress capture for real-time keyboard teleoperation |
+
+
 
 These dependencies are sufficient to run the full demo without opening the Unity Editor.
 
