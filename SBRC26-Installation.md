@@ -115,7 +115,7 @@ This will install all dependencies with their required versions:
 ```bash
 pip install numpy==1.26.4
 pip install opencv-python==4.8.1.78 --no-deps
-pip install ultralytics --no-deps
+pip install ultralytics==8.4.36 --no-deps
 pip install readchar
 ```
 
