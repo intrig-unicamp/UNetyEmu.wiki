@@ -15,7 +15,7 @@ On this page, you will find the following information:
 | - [Car 1 — Ground vehicle teleoperation](#car-1--ground-vehicle-teleoperation) |
 | [Running the Demo](#running-the-demo) |
 | - [Execute everything using the`./launchDemo` bash file](#execute-everything-using-thelaunchdemo-bash-file) |
-| - [Execute stages separately](#execute-stages-separately) |
+| - [Execute stages separately (Pre-built Unity executable or Unity Editor)](#execute-stages-separately-pre-built-unity-executable-or-unity-editor) |
 | [In-Scene Keyboard Shortcuts (Unity)](#in-scene-keyboard-shortcuts-unity) |
 | - [Change Camera View](#change-camera-view) |
 | - [Camera Navigation in City View Mode](#camera-navigation-in-city-view-mode) |
