@@ -26,9 +26,12 @@ On this page, you will find the following information:
 
 
 
-## Adding ROS2 to your `.bashrc`
+## Initialization
 
 In this demonstration, you can perform 4 different experiments in which various drones and cars interact within the same scene. 
+
+
+### Adding ROS2 to your `.bashrc`
 
 First, add ROS2 to your `.bashrc` so that **RViz2** works in any terminal:
 
@@ -37,7 +40,16 @@ echo "source /opt/ros/humble/setup.bash" >> ~/.bashrc
 source ~/.bashrc
 ```
 
+
+### Use the Pre-built Unity executable or Unity Editor
+
+To run the experiments, you need to have the scene open in Unity and communication with ROS2 established. To do this, check the [running options](SBRC26-Basic-Information#execute-stages-separately-pre-built-unity-executable-or-unity-editor) depending on whether you are using the .
+
+
 [↑ Back to top](#)
+
+
+
 
 
 
