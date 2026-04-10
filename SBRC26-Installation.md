@@ -9,7 +9,6 @@ On this page, you will find the following information:
 | - [Step 2 — Install gnome-terminal and pip](#step-2--install-gnome-terminal-and-pip) | 
 | - [Step 3 — Install Python libraries](#step-3--install-python-libraries) | 
 | - [Step 4 — Clone the repository](#step-4--clone-the-repository) | 
-
 | [Full Project Installation (with Unity Editor)](#full-project-installation-with-unity-editor) | 
 | - [Step 5 — Install Unity Hub](#step-5--install-unity-hub) | 
 | - [Step 6 — Creating a new user and activating the license](#step-6--creating-a-new-user-and-activating-the-license) | 
