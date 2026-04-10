@@ -4,7 +4,9 @@ On this page, you will find the following information:
 
 | Table of Contents |
 |------|
-| [Adding ROS2 to your `.bashrc`](#adding-ros2-to-your-bashrc) |
+| [Initialization](#adding-ros2-to-your-bashrc) |
+| - [Adding ROS2 to your `.bashrc`](#adding-ros2-to-your-bashrc) |
+| - [Use the Pre-built Unity executable or Unity Editor](#adding-ros2-to-your-bashrc) |
 | [Experiment 1 — Autonomous Delivery with 360-LiDAR (Drone 1)](#experiment-1--autonomous-delivery-with-360-lidar-drone-1) |
 | - [What happens](#what-happens) |
 | - [How to run](#how-to-run) |
@@ -43,7 +45,7 @@ source ~/.bashrc
 
 ### Use the Pre-built Unity executable or Unity Editor
 
-To run the experiments, you need to have the scene open in Unity and communication with ROS2 established. To do this, check the [running options](SBRC26-Basic-Information#execute-stages-separately-pre-built-unity-executable-or-unity-editor) depending on whether you are using the .
+To run the experiments, you need to have the scene open in Unity and communication with ROS2 established. To do this, check the [running options](SBRC26-Basic-Information#running-the-demo) depending on whether you are using the Pre-built Unity executable or Unity Editor.
 
 
 [↑ Back to top](#)
