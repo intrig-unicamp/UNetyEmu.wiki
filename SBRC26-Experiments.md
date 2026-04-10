@@ -4,9 +4,9 @@ On this page, you will find the following information:
 
 | Table of Contents |
 |------|
-| [Initialization](#adding-ros2-to-your-bashrc) |
+| [Initialization](#initialization) |
 | - [Adding ROS2 to your `.bashrc`](#adding-ros2-to-your-bashrc) |
-| - [Use the Pre-built Unity executable or Unity Editor](#adding-ros2-to-your-bashrc) |
+| - [Use the Pre-built Unity executable or Unity Editor](#use-the-pre-built-unity-executable-or-unity-editor) |
 | [Experiment 1 — Autonomous Delivery with 360-LiDAR (Drone 1)](#experiment-1--autonomous-delivery-with-360-lidar-drone-1) |
 | - [What happens](#what-happens) |
 | - [How to run](#how-to-run) |
