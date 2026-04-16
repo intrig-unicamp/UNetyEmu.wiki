@@ -39,9 +39,9 @@
 - [Dependencies](SBRC25-Dependencies)
 - [Installation](SBRC25-Installation)
 - [Download First and Second Scenarios](SBRC25-Download-First-and-Second-Scenarios)
-- [Download Preconfigured Virtual Machines](SBRC25-Download-Preconfigured-Virtual-Machines)
 - [Minimum Test](SBRC25-Minimum-Test)
 - [Experiments](SBRC25-Experiments)
+<!-- - [Download Preconfigured Virtual Machines](SBRC25-Download-Preconfigured-Virtual-Machines) -->
 
 ### VIDEOS AND TUTORIALS
 
