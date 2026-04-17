@@ -137,11 +137,11 @@ To run the demo step by step, whether using the **Pre-built Unity executable** o
 2. Open a new terminal and start ROS-TCP-Endpoint:
 
 ```bash
-fuser -k $TCP_PORT/tcp || true
+fuser -k 10000/tcp || true
 source /opt/ros/humble/setup.bash
-source $PWD/$ROS_WS/install/setup.bash
-cd $PWD
-./runROS.sh;
+source $HOME/git/UNetyEmu/ros2_ws/install/setup.bash
+cd $HOME/git/UNetyEmu
+./runROS.sh
 ```
 
 &nbsp;&nbsp;&nbsp;&nbsp;3a. If you want to use the **Pre-built Unity executable** file, run the following:
