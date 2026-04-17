@@ -34,6 +34,8 @@ On this page, you will find the following information:
 
 ### Other Python packages — For the demo with object detection using YOLO
 
+| Package | Version | Purpose |
+|---------|--------|---------|
 | torch | 2.11.0+cpu | Deep learning framework required by YOLOv8 for model inference |
 | torchvision | 0.26.0+cpu | Image utilities companion to PyTorch |
 | ultralytics | 8.4.36 | YOLOv8 model inference for object detection (`applyYolo.py`) |
