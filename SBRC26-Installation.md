@@ -205,7 +205,7 @@ or launch from Applications menu.
 
 Unity Hub requires a **Unity account** to install and run the editor. You can create a free Unity Personal license during the first login. If you already have an account, **Sign in** and proceed to Step 7.
 
-1. Click the **Create account** button in the **Unity Hub** welcome screen and continue with the account creation process. If you encounter any issues, you can refer to the [Unity documentation](https://docs.unity.com/en-us/cloud/accounts/create-account). After that, go back to **Unity Hub** and **Sign in** with your account.
+1. Click the **Create account** button in the **Unity Hub** welcome screen and continue with the account creation process. If you encounter any issues, you can refer to the [Unity documentation](https://docs.unity.com/en-us/cloud/accounts/create-account). After that, go back to **Unity Hub** and **Sign in** with your account;
 
 2. If this is your first time in `Unity Hub`, you will probably see a recommendation to install the latest version of Unity that we don't need it, therefore, simply select `Skip installation`;
 
