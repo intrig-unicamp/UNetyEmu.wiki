@@ -96,11 +96,11 @@ source ~/.bashrc
 
 ### Step 2 — Install gnome-terminal and pip
 
-`./launchDemo.sh` uses `gnome-terminal` to open separate windows for Unity, the ROS2 bridge, and RViz2. Then, install these packages with the following command:
+`./launchDemo.sh` uses `gnome-terminal` to open separate terminal windows for Unity, the ROS2 bridge, and RViz2. Then, install these packages with the following command (xterm is the fallback if gnome-terminal fails, recommended for VMs):
 
 ```bash
 sudo apt update
-sudo apt install gnome-terminal python3-pip
+sudo apt install gnome-terminal xterm python3-pip
 ```
 
 [↑ Back to top](#)
@@ -110,16 +110,26 @@ sudo apt install gnome-terminal python3-pip
 
 ### Step 3 — Install Python libraries
 
-This will install all dependencies with their required versions:
+This will install all dependencies with their required versions.
+
+- Simulator core:
 
 ```bash
 pip install numpy==1.26.4
 pip install opencv-python==4.8.1.78 --no-deps
-pip install ultralytics==8.4.36 --no-deps
 pip install readchar
 ```
 
-> **Note:** If you see a warning that the install path is not in `PATH`:
+- For the demo with object detection using YOLO:
+
+```bash
+pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+pip install ultralytics==8.4.36 --no-deps
+pip install polars ultralytics-thop
+```
+
+
+> **Note:** `ultralytics` is installed with `--no-deps` to avoid version conflicts with `numpy` and `opencv`. `torch` and its companions are installed separately for the same reason. In addition, if you see a warning that the install path is not in `PATH`:
 > ```bash
 > echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.bashrc
 > source ~/.bashrc
