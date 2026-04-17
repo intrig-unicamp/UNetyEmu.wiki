@@ -94,9 +94,9 @@ source ~/.bashrc
 
 
 
-### Step 2 — Install gnome-terminal and pip
+### Step 2 — Install gnome-terminal, xterm, and pip
 
-`./launchDemo.sh` uses `gnome-terminal` to open separate terminal windows for Unity, the ROS2 bridge, and RViz2. Then, install these packages with the following command (xterm is the fallback if gnome-terminal fails, recommended for VMs):
+`./launchDemo.sh` uses `gnome-terminal` to open separate terminal windows for Unity, the ROS2 bridge, and RViz2. Then, install these packages with the following command (`xterm` is just the fallback if gnome-terminal fails, recommended for VMs):
 
 ```bash
 sudo apt update
