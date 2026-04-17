@@ -6,7 +6,7 @@ On this page, you will find the following information:
 |------|
 | [Required — Quick Demo (pre-built Unity executable)](#required--quick-demo-pre-built-unity-executable) | 
 | - [Python packages — Simulator core](#python-packages--simulator-core) |
-| - [Python packages — Simulator core](#python-packages--simulator-core) |
+| - [Other Python packages — For the demo with object detection using YOLO — Simulator core](#other-python-packages--for-the-demo-with-object-detection-using-yolo) |
 | [Internal ROS2 Packages (included in the workspace)](#internal-ros2-packages-included-in-the-workspace) |
 | [Optional — Unity Editor (to modify the scene settings)](#optional--unity-editor-to-modify-the-scene-settings) |
 
