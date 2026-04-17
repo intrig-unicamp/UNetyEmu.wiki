@@ -28,7 +28,6 @@ On this page, you will find the following information:
 ## Operating System
 
 - **Ubuntu 22.04 LTS (Linux x86_64)**
-- `gnome-terminal` must be available, as `launchDemo.sh` uses it to open separate terminal windows. Refer to the [Installation](SBRC26-Installation) page for more details.
 
 
 [↑ Back to top](#)
