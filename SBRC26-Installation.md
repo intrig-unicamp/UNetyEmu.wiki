@@ -6,7 +6,7 @@ On this page, you will find the following information:
 |------|
 | [Quick Demo Installation (no Unity Editor required)](#quick-demo-installation-no-unity-editor-required) | 
 | - [Step 1 — Install ROS2 Humble](#step-1--install-ros2-humble) | 
-| - [Step 2 — Install gnome-terminal and pip](#step-2--install-gnome-terminal-and-pip) | 
+| - [Step 2 — Install gnome-terminal, xterm, and pip](#step-2--install-gnome-terminal-xterm-and-pip) | 
 | - [Step 3 — Install Python libraries](#step-3--install-python-libraries) | 
 | - [Step 4 — Clone the repository](#step-4--clone-the-repository) | 
 | [Full Project Installation (with Unity Editor)](#full-project-installation-with-unity-editor) | 
