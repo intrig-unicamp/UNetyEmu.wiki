@@ -159,11 +159,11 @@ On the first run, the build is downloaded from the [GitHub Release](https://gith
 
 ```bash
 source /opt/ros/humble/setup.bash
-source $PWD/ros2_ws/install/setup.bash
-cd $PWD/$ROS_WS
-source install/setup.bash;
-rviz2 -d ../rviz/UNetyEmuROS_sensors.rviz;
+source $HOME/git/UNetyEmu/ros2_ws/install/setup.bash
+rviz2 -d $HOME/git/UNetyEmu/rviz/UNetyEmuROS_sensors.rviz
 ```
+
+
 
 Check out the [Minimum Test](SBRC26-Minimum-Test) page to understand what you're seeing, or skip ahead to the [Experiments](SBRC26-Experiments) to run the four interactive experiments.
 
