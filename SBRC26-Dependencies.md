@@ -20,21 +20,28 @@ On this page, you will find the following information:
 | ROS2 | Humble | Robot middleware and topic system |
 | RViz2 | Included with ROS2 Desktop | Sensor data visualization |
 | Python | 3.10+ | ROS2 node scripts |
-| gnome-terminal | Any | Used by `./launchDemo.sh` to open separate windows |
+| gnome-terminal + xterm | Any | Used by `./launchDemo.sh` to open separate terminal windows |
 | pip | 22.0.0+ | Python package manager |
 
-### Python packages
+### Python packages — Simulator core
 
 | Package | Version | Purpose |
 |---------|--------|---------|
 | numpy | 1.26.4 | Required for compatibility with PyTorch and Ultralytics |
 | opencv-python | 4.8.1.78 | Image processing and visualization (compatible with NumPy 1.x) |
-| ultralytics | 8.4.36 | YOLOv8 model inference for object detection (`applyYolo.py`) |
 | readchar | Latest | Single-keypress capture for real-time keyboard teleoperation |
 
+### Other Python packages — For the demo with object detection using YOLO
+
+| torch | 2.11.0+cpu | Deep learning framework required by YOLOv8 for model inference |
+| torchvision | 0.26.0+cpu | Image utilities companion to PyTorch |
+| ultralytics | 8.4.36 | YOLOv8 model inference for object detection (`applyYolo.py`) |
+| polars | Latest | DataFrame library used internally by Ultralytics |
+| ultralytics-thop | Latest | Model complexity profiler required by Ultralytics |
 
 
 These dependencies are sufficient to run the full demo without opening the Unity Editor.
+
 
 To install all of this correctly, refer to the [Installation](SBRC26-Installation) page.
 
