@@ -155,7 +155,7 @@ On the first run, the build is downloaded from the [GitHub Release](https://gith
 
 &nbsp;&nbsp;&nbsp;&nbsp;3b. If you want to use the **Unity Editor**, open the scene in the [Unity project](SBRC26-Installation#step-8--open-the-unity-project) and start the simulation by pressing the **Play** button.
 
-4. Finally, Start RViz2:
+4. Finally, open a new terminal and Start RViz2:
 
 ```bash
 source /opt/ros/humble/setup.bash
