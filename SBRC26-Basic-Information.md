@@ -134,7 +134,7 @@ To run the demo step by step, whether using the **Pre-built Unity executable** o
 ./buildWorkspace.sh
 ```
 
-2. Open a new terminal and start ROS-TCP-Endpoint:
+2. Start ROS-TCP-Endpoint:
 
 ```bash
 fuser -k 10000/tcp || true
@@ -144,7 +144,7 @@ cd $HOME/git/UNetyEmu
 ./runROS.sh
 ```
 
-&nbsp;&nbsp;&nbsp;&nbsp;3a. If you want to use the **Pre-built Unity executable** file, run the following:
+&nbsp;&nbsp;&nbsp;&nbsp;3a. If you want to use the **Pre-built Unity executable** file, open a new terminal and run the following:
 
 ```bash
 python3 loadUNetyEmu.py;
