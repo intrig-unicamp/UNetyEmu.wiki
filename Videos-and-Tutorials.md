@@ -3,7 +3,24 @@ Below are a series of videos and tutorials to help better understand the configu
 
 ## SBRC26 – UNetyEmuROS: A Unity-Based Multi-Vehicle Simulator with Physically-Grounded Dynamics and ROS2 Sensor Integration
 
-*Coming soon: Videos demonstrating ROS2 sensor integration and physically-grounded drone dynamics.*
+### Linux Virtual Machine Demo
+
+This video demonstrates UNetyEmuROS running with a virtual machine and a Linux host PC, showcasing the ROS2 integration and sensor capabilities:
+
+[![SBRC26 Linux VM Demo Video](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/ROSLinuxVMSceneVideo.png)](https://drive.google.com/file/d/19ct8M2-sqczItQ2TZdp4kqjZ_a_o3P5C/view?usp=sharing)
+
+
+### Windows Virtual Machine Demo
+
+This video demonstrates UNetyEmuROS running with a virtual machine and a Windows host PC, showcasing the ROS2 integration and sensor capabilities:
+
+[![SBRC26 Windows VM Demo Video](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/ROSWindowsVMSceneVideo.png)](https://drive.google.com/file/d/16eZd3RY_Jqp6BsiawOAUA2dEgE6dLQwM/view?usp=sharing)
+
+
+### Native Linux Installation Demo
+This video shows UNetyEmuROS running natively on a Linux host PC with full ROS2 sensor integration:
+
+[![SBRC26 Native Linux Demo Video](https://raw.githubusercontent.com/intrig-unicamp/UNetyEmu/refs/heads/main/ImagesDoc/ROSSceneVideo.png)](https://drive.google.com/file/d/1gpIf4WcmUgy2mHfvK1nK5p3RFkuYJnNF/view?usp=sharing)
 
 
 
