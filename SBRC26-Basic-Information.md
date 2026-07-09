@@ -138,8 +138,7 @@ To run the demo step by step, whether using the **Pre-built Unity executable** o
 ```bash
 fuser -k 10000/tcp || true
 source /opt/ros/humble/setup.bash
-source $HOME/git/UNetyEmu/ros2_ws/install/setup.bash
-cd $HOME/git/UNetyEmu
+source ros2_ws/install/setup.bash
 ./runROS.sh
 ```
 
@@ -158,8 +157,8 @@ On the first run, the build is downloaded from the [GitHub Release](https://gith
 
 ```bash
 source /opt/ros/humble/setup.bash
-source $HOME/git/UNetyEmu/ros2_ws/install/setup.bash
-rviz2 -d $HOME/git/UNetyEmu/rviz/UNetyEmuROS_sensors.rviz
+source ros2_ws/install/setup.bash
+rviz2 -d rviz/UNetyEmuROS_sensors.rviz
 ```
 
 
